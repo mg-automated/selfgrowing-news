@@ -3469,6 +3469,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "skipped",
+        "explanation": "No new prediction was created. The defensible expectation in today's verified European Security Outlook—continued reciprocal long-range attacks without a comprehensive settlement—substantially duplicates recently completed European Security and Russia ceasefire predictions, while the scheduled OSCE meeting is a process event rather than a distinct uncertain outcome.",
+        "additionalLookups": 0
       }
     }
   ]
