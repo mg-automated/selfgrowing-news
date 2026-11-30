@@ -3456,6 +3456,20 @@
         "explanation": "Reliable reporting through the end of November 27 documented continued large-scale reciprocal attacks and no comprehensive nationwide ceasefire. On November 27, Ukrainian air defences reported 155 Russian drones, with strikes across nine regions, while Russia reported intercepting 318 Ukrainian drones; Reuters also reported that an earlier limited energy ceasefire had broken down. This covers the full forecast window and satisfies the original success condition.",
         "additionalLookups": 2
       }
+    },
+    {
+      "id": "2026-11-30:creation:European-Security.md",
+      "date": "2026-11-30",
+      "kind": "creation",
+      "topicFile": "European-Security.md",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
