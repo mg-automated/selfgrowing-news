@@ -75,8 +75,8 @@
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-11-27",
-      "mentions": 13,
+      "lastSeen": "2026-12-01",
+      "mentions": 14,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
@@ -107,8 +107,8 @@
     },
     "Defence-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-30",
-      "mentions": 19,
+      "lastSeen": "2026-12-01",
+      "mentions": 20,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -227,24 +227,24 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-24",
-      "mentions": 47,
+      "lastSeen": "2026-12-01",
+      "mentions": 48,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-30",
-      "mentions": 54,
+      "lastSeen": "2026-12-01",
+      "mentions": 55,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Safety.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-30",
-      "mentions": 36,
+      "lastSeen": "2026-12-01",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-30",
-      "mentions": 23,
+      "lastSeen": "2026-12-01",
+      "mentions": 24,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-30",
-      "mentions": 67,
+      "lastSeen": "2026-12-01",
+      "mentions": 68,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -379,8 +379,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-11-30",
-      "mentions": 36,
+      "lastSeen": "2026-12-01",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -419,8 +419,8 @@
     },
     "Swiss-Federal-Elections.md": {
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-11-24",
-      "mentions": 4,
+      "lastSeen": "2026-12-01",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-17"
@@ -459,8 +459,8 @@
     },
     "Canada-European-Relations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-10-31",
-      "mentions": 3,
+      "lastSeen": "2026-12-01",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-29"
@@ -584,24 +584,40 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-29"
+    },
+    "Bolivia.md": {
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-01",
+      "mentions": 2,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-01"
+    },
+    "International-Criminal-Court.md": {
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-01"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-11-29",
-      "materiallyUpdated": "2026-11-29",
-      "validUntil": "2026-12-13",
-      "nextReview": "2026-12-02",
+      "reviewed": "2026-12-01",
+      "materiallyUpdated": "2026-12-01",
+      "validUntil": "2026-12-15",
+      "nextReview": "2026-12-04",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment and investment are likely to keep expanding while governments and companies tighten controls on computing access, model extraction and autonomous-agent security. The College Board breach, in which investigators suspect attackers used the open-source ARTEX tool, adds to evidence from Switzerland that AI-assisted systems are already increasing the speed and reach of attacks against important public-facing services.",
+      "assessment": "AI deployment and investment are likely to keep expanding while governments and companies add stronger controls around frontier-model development, computing access and the reliability of generated answers. Anthropic's six-week training delay and new waiting period show that at least one leading developer is willing to slow its development cycle for safety work, while Apple's publisher partnerships point to greater use of licensed, professionally reported material to ground consumer AI responses.",
       "likelyDevelopments": [
-        "US authorities will continue tightening controls on overseas access to advanced AI chips and large computing clusters.",
-        "Technology providers will expand anti-distillation, identity and runtime controls to protect frontier models and infrastructure.",
-        "Governments and critical-service operators will accelerate defences against AI-assisted tools that discover vulnerabilities and automate account attacks.",
-        "Major breaches attributed to AI tools will intensify pressure for stronger authentication, incident disclosure and model safeguards."
+        "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
+        "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
+        "Consumer AI products will increasingly use licensed or curated information sources to improve answer reliability.",
+        "Regulators and critical-service operators will accelerate responses to AI-assisted cyber risks and concentration in cloud infrastructure."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -964,23 +980,35 @@
         {
           "label": "College Board breach linked preliminarily to open-source AI attack tool",
           "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
+        },
+        {
+          "label": "Anthropic delays next model training for additional safety work",
+          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+        },
+        {
+          "label": "Apple partners with news publishers for Siri AI responses",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+        },
+        {
+          "label": "EU prepares cloud gatekeeper designations for AWS and Azure",
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-11-30",
-      "materiallyUpdated": "2026-11-29",
-      "validUntil": "2026-12-07",
-      "nextReview": "2026-12-01",
+      "reviewed": "2026-12-01",
+      "materiallyUpdated": "2026-12-01",
+      "validUntil": "2026-12-08",
+      "nextReview": "2026-12-02",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Ukraine expands long-range drone operations deep inside Russia and Moscow sustains attacks on Ukrainian infrastructure. Russia’s claim that it intercepted 1,246 drones overnight, including hundreds aimed at Moscow, points to growing pressure on air defences and a continuing risk of wider spillover while diplomacy remains limited.",
+      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukrainian energy infrastructure and Ukraine continues long-range operations against Russian targets. The launch of the Defence, Security and Resilience Bank creates a new financing mechanism for allied defence production, but its limited initial capital and the absence of several major European powers mean that near-term capacity will still depend heavily on existing national, EU and NATO channels.",
       "likelyDevelopments": [
-        "Russia will sustain drone and missile attacks against Ukrainian cities and infrastructure, with Ukraine continuing large long-range strikes on Russian military and industrial targets.",
-        "Russia will disperse assets and reinforce air defences around Moscow, industrial regions, military facilities and overseas logistics.",
-        "NATO members will reinforce surveillance, air defence and protection of critical infrastructure while seeking to prevent spillover.",
+        "Russia will sustain drone and missile attacks against Ukrainian cities and infrastructure, with Ukraine continuing long-range strikes on Russian military and industrial targets.",
+        "European and NATO governments will keep negotiating security guarantees and reinforcing air defence and critical-infrastructure protection.",
+        "The new defence bank will seek additional founding members and capital before the end of January 2027, while existing EU and NATO financing channels remain central.",
         "Diplomatic contacts will continue, but reciprocal attacks and disputed security guarantees will keep escalation risk high."
       ],
       "upcomingEvents": [
@@ -1352,16 +1380,28 @@
         {
           "label": "Russia and Ukraine intensify aerial attacks despite talks",
           "url": "https://anewz.tv/world/world-news/27449/russia-and-ukraine-exchange-deadly-aerial-attacks/news"
+        },
+        {
+          "label": "Russia targets Ukrainian energy sites before EU and NATO meetings",
+          "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+        },
+        {
+          "label": "Nine countries launch the Defence, Security and Resilience Bank",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        },
+        {
+          "label": "Canada signs the defence bank founding agreement",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-11-30",
+      "reviewed": "2026-12-01",
       "materiallyUpdated": "2026-11-29",
-      "validUntil": "2026-12-07",
-      "nextReview": "2026-12-01",
+      "validUntil": "2026-12-08",
+      "nextReview": "2026-12-02",
       "horizon": "the next 30 days",
       "confidence": "medium",
       "assessment": "Russia is likely to sustain long-range attacks on Ukraine while strengthening and dispersing air-defence, military, energy and logistics assets against a growing Ukrainian drone campaign. Moscow’s claim that it intercepted 1,246 drones overnight, including hundreds directed toward the capital, suggests that pressure on rear-area defences will remain intense; selective diplomacy is unlikely to produce a comprehensive settlement during the forecast period.",
@@ -1771,16 +1811,28 @@
         {
           "label": "Russia and Ukraine intensify aerial attacks despite talks",
           "url": "https://anewz.tv/world/world-news/27449/russia-and-ukraine-exchange-deadly-aerial-attacks/news"
+        },
+        {
+          "label": "Russia targets Ukrainian energy sites before security meetings",
+          "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+        },
+        {
+          "label": "Ukraine warns of planned Russian attacks on bridges and logistics",
+          "url": "https://www.investing.com/news/world-news/ukraines-zelenskiy-warns-of-new-russian-attacks-5056512"
+        },
+        {
+          "label": "Russia proposes local ceasefire for Zaporizhzhia power-line repairs",
+          "url": "https://www.investing.com/news/commodities-news/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant-5057057"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-11-30",
+      "reviewed": "2026-12-01",
       "materiallyUpdated": "2026-11-30",
-      "validUntil": "2026-12-07",
-      "nextReview": "2026-12-01",
+      "validUntil": "2026-12-08",
+      "nextReview": "2026-12-02",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "The US–Iran conflict is likely to continue through maritime enforcement, economic pressure, proxy activity and mediated diplomacy rather than a near-term settlement. Saudi Arabia's public offer to end the Yemen war through a UN-backed plan, paired with Houthi threats against Saudi Red Sea ports, creates a narrow diplomatic opening but also a clear route to broader attacks on energy and shipping infrastructure.",
@@ -2134,6 +2186,10 @@
         {
           "label": "Saudi coalition offers UN-backed route to end Yemen war",
           "url": "https://hk.marketscreener.com/news/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudi-led-coalition-official-says-ce7851ded88af625"
+        },
+        {
+          "label": "Iran warns of renewed conflict costs as Gaza force plans advance",
+          "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
         }
       ]
     },

@@ -1859,6 +1859,427 @@
           }
         ]
       }
+    },
+    {
+      "id": "european-security-2026-12-01-russian-energy-strike",
+      "kind": "event",
+      "topicFile": "European-Security.md",
+      "created": "2026-12-01",
+      "deadline": "2026-12-08",
+      "statement": "At least one Russian drone or missile attack will damage or disrupt Ukrainian energy infrastructure by 2026-12-08.",
+      "successCondition": "Reliable reporting confirms that a Russian drone or missile attack damages an energy facility or causes an attack-related electricity, heating or fuel-supply disruption in Ukraine on or before 2026-12-08.",
+      "failureCondition": "No qualifying Russian attack on Ukrainian energy infrastructure or resulting attack-related energy disruption is reliably reported by the end of 2026-12-08.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "label": "Russia targets Ukrainian energy sites before security meetings",
+          "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+        },
+        {
+          "label": "Ukraine warns of planned Russian attacks on bridges and logistics",
+          "url": "https://www.investing.com/news/world-news/ukraines-zelenskiy-warns-of-new-russian-attacks-5056512"
+        }
+      ],
+      "outlookSnapshot": {
+        "topic": "Topics/European-Security.md",
+        "volatility": "high",
+        "reviewed": "2026-12-01",
+        "materiallyUpdated": "2026-12-01",
+        "validUntil": "2026-12-08",
+        "nextReview": "2026-12-02",
+        "horizon": "the next 30 days",
+        "confidence": "medium",
+        "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukrainian energy infrastructure and Ukraine continues long-range operations against Russian targets. The launch of the Defence, Security and Resilience Bank creates a new financing mechanism for allied defence production, but its limited initial capital and the absence of several major European powers mean that near-term capacity will still depend heavily on existing national, EU and NATO channels.",
+        "likelyDevelopments": [
+          "Russia will sustain drone and missile attacks against Ukrainian cities and infrastructure, with Ukraine continuing long-range strikes on Russian military and industrial targets.",
+          "European and NATO governments will keep negotiating security guarantees and reinforcing air defence and critical-infrastructure protection.",
+          "The new defence bank will seek additional founding members and capital before the end of January 2027, while existing EU and NATO financing channels remain central.",
+          "Diplomatic contacts will continue, but reciprocal attacks and disputed security guarantees will keep escalation risk high."
+        ],
+        "upcomingEvents": [
+          {
+            "date": "2026-12-03",
+            "description": "The OSCE Ministerial Council is scheduled to meet in Lugano on 3–4 December, with agreement on future chairpersonships still requiring consensus.",
+            "source": {
+              "label": "Swiss proposal for future OSCE chairpersonships",
+              "url": "https://www.admin.ch/en/newnsb/FdToHy268dEJ"
+            }
+          }
+        ],
+        "changeSignals": [
+          "Confirmed attribution of attacks on NATO territory or shipping to a state actor",
+          "New EU or NATO measures protecting airspace, ports, undersea infrastructure or commercial navigation",
+          "Additional sanctions or coordinated responses to hybrid operations",
+          "A sustained reduction in cross-border drone, cyber or sabotage incidents",
+          "Direct military contact between Russian and NATO forces"
+        ],
+        "sources": [
+          {
+            "label": "Drone attacks on commercial ships in Bulgaria's economic zone",
+            "url": "https://www.reuters.com/world/drones-strike-two-ships-bulgarias-black-sea-zone-president-2026-10-06/"
+          },
+          {
+            "label": "NATO assessment of intensified Russian hybrid actions",
+            "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-russia"
+          },
+          {
+            "label": "EU policy on hybrid threats",
+            "url": "https://www.consilium.europa.eu/en/policies/hybrid-threats/"
+          },
+          {
+            "label": "European Council provisional agenda",
+            "url": "https://data.consilium.europa.eu/doc/document/CM-6-2026-INIT/en/pdf"
+          },
+          {
+            "label": "EU envoys approve new Russia sanctions listings",
+            "url": "https://www.reuters.com/business/aerospace-defense/eu-envoys-approve-new-russia-sanctions-listings-diplomats-say-2026-10-07/"
+          },
+          {
+            "label": "UK–Germany partnership against sabotage and cyberattacks",
+            "url": "https://www.reuters.com/world/uk/uk-germany-launch-new-partnership-counter-sabotage-cyberattacks-2026-10-07/"
+          },
+          {
+            "label": "British sanctions on Russia's shadow fleet and financial channels",
+            "url": "https://www.reuters.com/world/uk/uk-announces-new-round-russia-sanctions-targeting-financial-services-shadow-2026-10-08/"
+          },
+          {
+            "label": "US–Russian discussions about investment in Nord Stream",
+            "url": "https://www.reuters.com/business/energy/us-russia-explore-gas-sale-europe-amid-ukraine-war-say-sources-2026-10-08/"
+          },
+          {
+            "label": "US, Ukrainian and European talks on a unified peace proposal",
+            "url": "https://www.reuters.com/world/europe/us-ukraine-european-negotiators-meet-miami-trump-announces-diesel-deal-with-2026-10-10/"
+          },
+          {
+            "label": "European responses to US diesel agreement",
+            "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-diesel-228ccf74b2848c1ff0ac23f038b37512"
+          },
+          {
+            "label": "US–Ukrainian dispute after the Zaporizhzhia strike",
+            "url": "https://www.reuters.com/business/aerospace-defense/russian-attack-ukraines-zaporizhzhia-kills-seven-governor-says-2026-10-10/"
+          },
+          {
+            "label": "Unconfirmed Russia–Ukraine energy ceasefire announcement",
+            "url": "https://www.reuters.com/world/europe/ukraine-will-halt-strikes-refineries-if-russia-stops-energy-attacks-zelenskiy-2026-10-11/"
+          },
+          {
+            "label": "NATO commander's deterrence warning",
+            "url": "https://www.reuters.com/world/nato-general-sets-out-tough-military-response-any-foolish-russian-attack-2026-10-12/"
+          },
+          {
+            "label": "German and Czech warnings about Russian hybrid operations",
+            "url": "https://www.reuters.com/world/germany-faces-shadow-war-that-goes-beyond-cold-war-threats-interior-minister-2026-10-12/"
+          },
+          {
+            "label": "Disclosed terms of US–Russia diesel diplomacy",
+            "url": "https://www.reuters.com/business/energy/us-hopes-diesel-deal-can-soften-moscow-peace-talks-sources-say-2026-10-12/"
+          },
+          {
+            "label": "Russian missiles strike Kyiv energy infrastructure",
+            "url": "https://www.reuters.com/world/russian-missile-attack-kyiv-kills-one-2026-10-13/"
+          },
+          {
+            "label": "EU leaders prepare for long-term budget dispute",
+            "url": "https://www.reuters.com/business/eu-leaders-clash-over-long-term-budget-no-quick-deal-sight-2026-10-14/"
+          },
+          {
+            "label": "Russia and China coordinate on Ukraine and Iran",
+            "url": "https://www.reuters.com/world/china/russias-lavrov-chinas-wang-discuss-cooperation-ukraine-iran-asia-security-2026-10-14/"
+          },
+          {
+            "label": "US discusses denuclearization with Russia and China",
+            "url": "https://www.reuters.com/world/china/trump-says-he-is-talking-russia-china-about-denuclearization-2026-10-16/"
+          },
+          {
+            "label": "EU leaders back Ukraine amid dispute with Washington",
+            "url": "https://www.reuters.com/world/europe/eu-leaders-rally-around-zelenskiy-trump-calls-ukrainian-strikes-russia-disgrace-2026-10-16/"
+          },
+          {
+            "label": "Russian drones crash in Moldova",
+            "url": "https://www.reuters.com/world/moldova-condemns-russia-after-five-drones-crash-its-territory-2026-10-16/"
+          },
+          {
+            "label": "US waives major Russia-related sanctions",
+            "url": "https://www.reuters.com/world/europe/trump-waives-many-russia-related-sanctions-tariffs-before-they-were-take-effect-2026-10-17/"
+          },
+          {
+            "label": "US begins 60-day review of waived Russia sanctions",
+            "url": "https://www.reuters.com/world/us/rubio-says-trump-take-up-60-days-weigh-russia-sanctions-2026-10-18/"
+          },
+          {
+            "label": "Delegates walk out during Russia's IMF remarks",
+            "url": "https://www.reuters.com/world/china/delegates-walked-out-imf-steering-committee-meeting-when-russian-official-spoke-2026-10-17/"
+          },
+          {
+            "label": "United States resumes intelligence-sharing with Ukraine",
+            "url": "https://www.reuters.com/legal/government/us-resumes-intelligence-sharing-with-ukraine-after-pause-zelenskiy-says-2026-10-18/"
+          },
+          {
+            "label": "Ukrainian drones may have entered Lithuanian airspace",
+            "url": "https://www.reuters.com/world/ukraine-regrets-possible-diversion-its-drones-over-lithuania-foreign-ministry-2026-10-18/"
+          },
+          {
+            "label": "US plans talks in Oslo and Moscow",
+            "url": "https://www.reuters.com/world/europe/us-officials-plan-travel-norway-ukraine-talks-sources-say-2026-10-19/"
+          },
+          {
+            "label": "Spyware targets Serbian opposition figures",
+            "url": "https://www.reuters.com/technology/two-serbian-opposition-figures-targeted-with-spyware-research-group-says-2026-10-19/"
+          },
+          {
+            "label": "Oslo talks and planned Witkoff–Putin meeting",
+            "url": "https://www.reuters.com/business/media-telecom/zelenskiy-meet-witkoff-trump-praises-russia-rebukes-ukraine-2026-10-20/"
+          },
+          {
+            "label": "Russian strikes during peace diplomacy",
+            "url": "https://www.reuters.com/world/europe/four-killed-russian-strikes-ukraine-prime-minister-says-2026-10-21/"
+          },
+          {
+            "label": "Serbian election-violence arrests",
+            "url": "https://www.reuters.com/world/serbia-arrests-six-people-suspected-plotting-election-day-violence-2026-10-21/"
+          },
+          {
+            "label": "European sites taken offline over PHP flaws",
+            "url": "https://www.reuters.com/world/asia-pacific/eu-agency-warns-websites-may-need-be-taken-offline-php-prepares-patches-2026-10-21/"
+          },
+          {
+            "label": "Ukrainian strikes on Russian industrial facilities",
+            "url": "https://www.reuters.com/business/aerospace-defense/russia-says-drone-attack-damages-togliatti-facilities-ukraine-says-petrochemical-2026-10-24/"
+          },
+          {
+            "label": "US restores ballistic warnings and Starshield performance for Ukraine",
+            "url": "https://www.reuters.com/business/media-telecom/zelenskiy-says-us-warnings-ballistic-strikes-have-fully-resumed-2026-10-25/"
+          },
+          {
+            "label": "Serbian student list wins historic election",
+            "url": "https://www.reuters.com/world/europe/serbias-vucic-concedes-defeat-student-led-movement-parliamentary-election-2026-10-25/"
+          },
+          {
+            "label": "Swedish coalition talks return to the parliament speaker",
+            "url": "https://www.reuters.com/world/swedens-centre-leader-hands-task-forming-government-back-parliament-speaker-2026-10-26/"
+          },
+          {
+            "label": "Oleshky humanitarian ceasefire begins",
+            "url": "https://theprint.in/world/russia-ukraine-begin-oleshky-ceasefire-but-keep-up-strikes-elsewhere/3082565/"
+          },
+          {
+            "label": "Finnish and Norwegian leaders contact Putin",
+            "url": "https://www.investing.com/news/world-news/two-nordic-leaders-urge-putin-to-end-ukraine-war-in-rare-direct-contact-by-europeans-4976434"
+          },
+          {
+            "label": "Kremlin casts doubt on November Ukraine talks",
+            "url": "https://www.reuters.com/world/next-round-ukraine-talks-depends-middle-east-other-factors-kremlin-aide-says-2026-10-28/"
+          },
+          {
+            "label": "Putin offers better European ties while warning against confrontation",
+            "url": "https://www.reuters.com/world/europe/putin-says-moscow-seeks-better-european-ties-conflict-will-produce-no-winners-2026-10-29/"
+          },
+          {
+            "label": "Greece calls for a Black Sea shipping truce",
+            "url": "https://www.reuters.com/world/europe/greek-pm-calls-turkey-libya-maritime-deal-void-calls-global-truce-after-black-2026-10-29/"
+          },
+          {
+            "label": "G20 divisions over Russia and Ukraine",
+            "url": "https://www.reuters.com/world/china/rifts-over-wars-ukraine-middle-east-loom-over-g20-meeting-us-2026-10-30/"
+          },
+          {
+            "label": "Poland calls for a Black Sea shipping ceasefire",
+            "url": "https://www.reuters.com/world/europe/polands-sikorski-calls-rapid-ceasefire-black-sea-allow-food-shipments-2026-10-31/"
+          },
+          {
+            "label": "US and Canada discuss broader support for a limited Black Sea ceasefire",
+            "url": "https://www.reuters.com/world/us-sees-growing-interest-limited-ceasefire-black-sea-2026-10-31/"
+          },
+          {
+            "label": "Oleshky ceasefire concludes after civilian evacuations",
+            "url": "https://www.reuters.com/world/europe/ukraine-evacuates-civilians-parts-kherson-region-expiry-oleshky-ceasefire-nears-2026-11-01/"
+          },
+          {
+            "label": "Russian strikes cut power across Ukrainian regions",
+            "url": "https://www.reuters.com/world/europe/russian-strikes-cut-power-thousands-ukraine-drones-damage-russian-facility-2026-11-01/"
+          },
+          {
+            "label": "Trump meets Russian envoy without parallel Ukrainian meeting",
+            "url": "https://apnews.com/article/3ae35835dbc87ab348478c62c6c25ee3"
+          },
+          {
+            "label": "Air attacks continue before renewed security talks",
+            "url": "https://apnews.com/article/0b975a30f862731346e7e1d098a8d538"
+          },
+          {
+            "label": "US midterm result may improve prospects for future Ukraine aid",
+            "url": "https://www.reuters.com/legal/government/can-us-democrats-blue-wave-election-sweep-buoy-ukraine-2026-11-06/"
+          },
+          {
+            "label": "Poland begins national mourning after Krakow mass shooting",
+            "url": "https://www.reuters.com/world/europe/two-kiled-least-10-injured-shooting-polish-city-krakow-tvn24-reports-2026-11-07/"
+          },
+          {
+            "label": "Italy investigates leak of foreign minister's personal data",
+            "url": "https://www.reuters.com/world/italy-foreign-minister-says-he-has-been-targeted-by-pro-russian-hackers-over-2026-11-07/"
+          },
+          {
+            "label": "Russia names senior delegation for Abu Dhabi talks",
+            "url": "https://www.reuters.com/world/europe/russian-aide-military-intelligence-chief-attend-talks-with-us-ukraine-kremlin-2026-11-07/"
+          },
+          {
+            "label": "European governments secure a role in Abu Dhabi Ukraine talks",
+            "url": "https://www.reuters.com/world/europe/europeans-will-join-ukraine-talks-abu-dhabi-french-foreign-minister-says-2026-11-08/"
+          },
+          {
+            "label": "G7 ministers prepare to discuss Ukraine and European security",
+            "url": "https://www.reuters.com/world/americas/g7-allies-assess-impact-trumps-midterm-setback-paris-talks-2026-11-09/"
+          },
+          {
+            "label": "Competing security guarantees ahead of Abu Dhabi talks",
+            "url": "https://apnews.com/article/81537cce8daf84b24bf73a91addb6e9b"
+          },
+          {
+            "label": "First day of renewed Russia–Ukraine talks",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-meet-us-backed-talks-after-trump-says-broad-deal-possible-2026-11-10/"
+          },
+          {
+            "label": "Prisoner-exchange agreement and unresolved peace issues",
+            "url": "https://www.reuters.com/world/europe/us-russia-ukraine-start-second-day-abu-dhabi-peace-talks-2026-11-11/"
+          },
+          {
+            "label": "Russia accepts European participation in future talks",
+            "url": "https://www.reuters.com/world/europe/us-envoys-arrive-moscow-latest-round-ukrainian-peace-talks-with-putin-2026-11-12/"
+          },
+          {
+            "label": "Planned EU Russia sanctions",
+            "url": "https://www.reuters.com/world/europe/eu-approve-more-sanctions-russia-monday-france-says-2026-11-12/"
+          },
+          {
+            "label": "EU leaders discuss Ukraine and possible security guarantees",
+            "url": "https://www.reuters.com/world/china/eu-leaders-seek-tackle-challenges-first-ever-ai-summit-2026-11-13/"
+          },
+          {
+            "label": "Planned Trump-Xi-Putin nuclear talks",
+            "url": "https://www.reuters.com/world/china/trump-hold-summit-with-xi-putin-shenzhen-thursday-ny-post-reports-2026-11-13/"
+          },
+          {
+            "label": "US proposal links Donbas withdrawal and NATO membership",
+            "url": "https://www.reuters.com/world/europe/us-floated-idea-ukraine-ceding-donbas-nato-membership-zelenskiy-says-2026-11-14/"
+          },
+          {
+            "label": "Divergent goals for proposed US-China-Russia meeting",
+            "url": "https://www.reuters.com/world/china/new-yalta-trump-putin-push-meeting-that-xi-is-wary-hosting-2026-11-14/"
+          },
+          {
+            "label": "Gagauzia election proceeds to a Russia-friendly runoff",
+            "url": "https://www.reuters.com/world/restive-pro-russian-moldovan-region-holds-elections-2026-11-15/"
+          },
+          {
+            "label": "Trump begins Asia trip ahead of meetings with Xi and Putin",
+            "url": "https://apnews.com/article/30ac0f6937301f36904808f278b79b1e"
+          },
+          {
+            "label": "EU sanctions Russian financial institutions and rejects new Russian demands",
+            "url": "https://apnews.com/article/cde686fba0e452b10ca613b3517e884e"
+          },
+          {
+            "label": "Ukraine strikes and severely damages the Kerch Bridge",
+            "url": "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+          },
+          {
+            "label": "Russian aircraft activity around Japan and Taiwan",
+            "url": "https://www.reuters.com/business/aerospace-defense/taiwan-says-two-russian-military-aircraft-detected-off-its-east-coast-2026-11-17/"
+          },
+          {
+            "label": "Switzerland supports Ukraine demining projects",
+            "url": "https://www.swissinfo.ch/eng/foreign-affairs/129000-square-kilometres-in-ukraine-are-potentially-mined/92399345"
+          },
+          {
+            "label": "Russia invites European envoys to Moscow",
+            "url": "https://www.reuters.com/world/china/putin-says-russia-invited-europeans-moscow-clarify-position-ukraine-talks-2026-11-19/"
+          },
+          {
+            "label": "Swiss proposal for future OSCE chairpersonships",
+            "url": "https://www.admin.ch/en/newnsb/FdToHy268dEJ"
+          },
+          {
+            "label": "Large Russian attack on Ukraine and reported Polish airspace violations",
+            "url": "https://www.reuters.com/world/europe/fire-broke-out-ukraines-kyiv-after-missile-strike-mayor-says-2026-11-20/"
+          },
+          {
+            "label": "Denmark attributes a foiled assassination plot to Russian intelligence",
+            "url": "https://www.reuters.com/world/europe/two-danes-suspected-being-hired-by-russia-kill-us-ukrainian-rapper-2026-11-20/"
+          },
+          {
+            "label": "Zelenskyy questions Russian willingness to compromise",
+            "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/"
+          },
+          {
+            "label": "Suspected drone attack sinks Russian warship in Libya",
+            "url": "https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/"
+          },
+          {
+            "label": "Drone-damaged Russian cargo ship towed from Finnish waters",
+            "url": "https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/"
+          },
+          {
+            "label": "NATO deploys AWACS aircraft to Poland",
+            "url": "https://www.reuters.com/business/aerospace-defense/nato-send-early-warning-system-aircraft-poland-after-missiles-incident-2026-11-23/"
+          },
+          {
+            "label": "Ukraine acknowledges Libya naval strike",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-ukraine-sank-russian-corvette-near-libyas-coast-hit-cargo-ship-2026-11-23/"
+          },
+          {
+            "label": "Russian strike on Zaporizhzhia and Ukrainian reinforcement plans",
+            "url": "https://apnews.com/article/bfff959fb4c7415f9473b34e78a4f750"
+          },
+          {
+            "label": "Ukraine defends Libya naval strike as self-defence",
+            "url": "https://www.reuters.com/world/europe/ukraine-insists-attack-russian-ships-libya-was-self-defence-2026-11-24/"
+          },
+          {
+            "label": "Ukraine reports five Russian aircraft damaged at Savasleyka",
+            "url": "https://www.reuters.com/business/aerospace-defense/ukraine-says-it-struck-major-russian-air-base-damaging-five-planes-2026-11-25/"
+          },
+          {
+            "label": "Trump and NATO chief urge Russia not to widen the war",
+            "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/"
+          },
+          {
+            "label": "Ukraine warns Russia is preparing another mass strike",
+            "url": "https://www.reuters.com/world/zelenskiy-says-russia-preparing-new-mass-strike-coming-days-2026-11-26/"
+          },
+          {
+            "label": "Trump asks Putin to pull back military aggression across Europe",
+            "url": "https://www.reuters.com/world/europe/trump-says-hed-like-see-putin-pull-back-military-aggression-europe-2026-11-26/"
+          },
+          {
+            "label": "EU leaders target December agreement on long-term budget",
+            "url": "https://www.reuters.com/world/eu-leaders-aim-budget-deal-before-end-year-merz-says-2026-11-26/"
+          },
+          {
+            "label": "Russian military convoy turns away from Libya after naval strike",
+            "url": "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/"
+          },
+          {
+            "label": "Russia reports exceptionally large Ukrainian drone barrage",
+            "url": "https://www.reuters.com/business/aerospace-defense/russia-says-it-downed-1246-ukrainian-drones-overnight-2026-11-28/"
+          },
+          {
+            "label": "Russia and Ukraine intensify aerial attacks despite talks",
+            "url": "https://anewz.tv/world/world-news/27449/russia-and-ukraine-exchange-deadly-aerial-attacks/news"
+          },
+          {
+            "label": "Russia targets Ukrainian energy sites before EU and NATO meetings",
+            "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+          },
+          {
+            "label": "Nine countries launch the Defence, Security and Resilience Bank",
+            "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+          },
+          {
+            "label": "Canada signs the defence bank founding agreement",
+            "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html"
+          }
+        ]
+      }
     }
   ],
   "attempts": [
@@ -3488,6 +3909,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "skipped",
+        "explanation": "The verified sources supported a broad continuation of pressure and shipping risk but not a sufficiently specific, measurable expectation that improved on the existing Outlook.",
+        "additionalLookups": 0
       }
     },
     {
@@ -3502,6 +3928,12 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "created",
+        "predictionId": "european-security-2026-12-01-russian-energy-strike",
+        "explanation": "Prediction recorded from existing verified Outlook research.",
+        "additionalLookups": 0
       }
     }
   ]
