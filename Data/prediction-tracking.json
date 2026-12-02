@@ -3935,6 +3935,34 @@
         "explanation": "Prediction recorded from existing verified Outlook research.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-02:assessment:european-security-2026-12-01-russian-energy-strike",
+      "date": "2026-12-02",
+      "kind": "assessment",
+      "predictionId": "european-security-2026-12-01-russian-energy-strike",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
+    },
+    {
+      "id": "2026-12-02:creation:Iran.md",
+      "date": "2026-12-02",
+      "kind": "creation",
+      "topicFile": "Iran.md",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
