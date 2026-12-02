@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-30",
-      "mentions": 37,
+      "lastSeen": "2026-12-02",
+      "mentions": 38,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -227,16 +227,16 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-01",
-      "mentions": 48,
+      "lastSeen": "2026-12-02",
+      "mentions": 49,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-01",
-      "mentions": 55,
+      "lastSeen": "2026-12-02",
+      "mentions": 56,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-01",
-      "mentions": 24,
+      "lastSeen": "2026-12-02",
+      "mentions": 25,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-30",
-      "mentions": 46,
+      "lastSeen": "2026-12-02",
+      "mentions": 47,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -331,8 +331,8 @@
     },
     "Swiss-Direct-Democracy.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-30",
-      "mentions": 22,
+      "lastSeen": "2026-12-02",
+      "mentions": 23,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -347,8 +347,8 @@
     },
     "Swiss-Security-Policy.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-30",
-      "mentions": 25,
+      "lastSeen": "2026-12-02",
+      "mentions": 26,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-01",
-      "mentions": 68,
+      "lastSeen": "2026-12-02",
+      "mentions": 69,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -379,8 +379,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-01",
-      "mentions": 37,
+      "lastSeen": "2026-12-02",
+      "mentions": 38,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -403,8 +403,8 @@
     },
     "European-Migration.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-26",
-      "mentions": 9,
+      "lastSeen": "2026-12-02",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-12"
@@ -451,8 +451,8 @@
     },
     "United-Kingdom.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-29",
-      "mentions": 4,
+      "lastSeen": "2026-12-02",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
@@ -998,17 +998,17 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-01",
-      "materiallyUpdated": "2026-12-01",
-      "validUntil": "2026-12-08",
-      "nextReview": "2026-12-02",
+      "reviewed": "2026-12-02",
+      "materiallyUpdated": "2026-12-02",
+      "validUntil": "2026-12-09",
+      "nextReview": "2026-12-03",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukrainian energy infrastructure and Ukraine continues long-range operations against Russian targets. The launch of the Defence, Security and Resilience Bank creates a new financing mechanism for allied defence production, but its limited initial capital and the absence of several major European powers mean that near-term capacity will still depend heavily on existing national, EU and NATO channels.",
+      "assessment": "European security risks are likely to remain acute as Russia escalates attacks on Ukrainian energy and transport infrastructure and Western governments consider more maritime boardings to disrupt Russia's shadow fleet. The measures could increase pressure on Moscow's war financing, but limited naval capacity and the possibility of direct encounters with Russian forces constrain enforcement while Ukraine's air-defence shortages leave cities vulnerable.",
       "likelyDevelopments": [
-        "Russia will sustain drone and missile attacks against Ukrainian cities and infrastructure, with Ukraine continuing long-range strikes on Russian military and industrial targets.",
-        "European and NATO governments will keep negotiating security guarantees and reinforcing air defence and critical-infrastructure protection.",
-        "The new defence bank will seek additional founding members and capital before the end of January 2027, while existing EU and NATO financing channels remain central.",
+        "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
+        "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
+        "Western allies will consider more coordinated boardings, flag enforcement and sanctions against Russia's shadow fleet.",
         "Diplomatic contacts will continue, but reciprocal attacks and disputed security guarantees will keep escalation risk high."
       ],
       "upcomingEvents": [
@@ -1392,23 +1392,31 @@
         {
           "label": "Canada signs the defence bank founding agreement",
           "url": "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html"
+        },
+        {
+          "label": "Russian barrage hits Ukrainian energy and transport infrastructure",
+          "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/"
+        },
+        {
+          "label": "Western allies consider more boardings of Russia shadow-fleet vessels",
+          "url": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-01",
-      "materiallyUpdated": "2026-11-29",
-      "validUntil": "2026-12-08",
-      "nextReview": "2026-12-02",
+      "reviewed": "2026-12-02",
+      "materiallyUpdated": "2026-12-02",
+      "validUntil": "2026-12-09",
+      "nextReview": "2026-12-03",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to sustain long-range attacks on Ukraine while strengthening and dispersing air-defence, military, energy and logistics assets against a growing Ukrainian drone campaign. Moscow’s claim that it intercepted 1,246 drones overnight, including hundreds directed toward the capital, suggests that pressure on rear-area defences will remain intense; selective diplomacy is unlikely to produce a comprehensive settlement during the forecast period.",
+      "assessment": "Russia is likely to sustain large missile and drone attacks on Ukrainian cities, energy systems and transport links while strengthening defences against Ukraine's long-range campaign. The December 1 strike on Kyiv and a Dnipro bridge demonstrates Moscow's effort to exploit Ukraine's shortage of interceptors, while planned Western action against the shadow fleet will increase pressure on Russian oil logistics without making a comprehensive settlement likely.",
       "likelyDevelopments": [
-        "Russian drone, missile and glide-bomb attacks against Ukrainian cities, energy systems and front-line regions will continue.",
-        "Russia will reinforce air defences and alter movements around Moscow, industrial sites, air bases, refineries and overseas logistics.",
-        "Ukraine will continue attempting large, geographically dispersed strikes intended to overwhelm Russian defences.",
+        "Russian drone, missile and glide-bomb attacks against Ukrainian cities, energy systems and bridges will continue.",
+        "Russia will reinforce air defences and alter movements around industrial sites, air bases, refineries and overseas logistics.",
+        "Western governments will consider more coordinated maritime inspections and sanctions against Russia's shadow fleet.",
         "Reciprocal attacks and incompatible security demands will prevent a comprehensive settlement during the forecast period."
       ],
       "upcomingEvents": [],
@@ -1823,24 +1831,32 @@
         {
           "label": "Russia proposes local ceasefire for Zaporizhzhia power-line repairs",
           "url": "https://www.investing.com/news/commodities-news/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant-5057057"
+        },
+        {
+          "label": "Russian barrage hits Ukrainian energy and transport infrastructure",
+          "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/"
+        },
+        {
+          "label": "Western allies consider more boardings of Russia shadow-fleet vessels",
+          "url": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-01",
-      "materiallyUpdated": "2026-11-30",
-      "validUntil": "2026-12-08",
-      "nextReview": "2026-12-02",
+      "reviewed": "2026-12-02",
+      "materiallyUpdated": "2026-12-02",
+      "validUntil": "2026-12-09",
+      "nextReview": "2026-12-03",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US–Iran conflict is likely to continue through maritime enforcement, economic pressure, proxy activity and mediated diplomacy rather than a near-term settlement. Saudi Arabia's public offer to end the Yemen war through a UN-backed plan, paired with Houthi threats against Saudi Red Sea ports, creates a narrow diplomatic opening but also a clear route to broader attacks on energy and shipping infrastructure.",
+      "assessment": "The US–Iran conflict is likely to continue through maritime enforcement, economic pressure, proxy activity and intermittent mediation rather than a near-term settlement. Iran says it will soon implement operational plans against the US blockade and could target American interests, while President Trump says Washington is not seeking a short-term agreement; the UN secretary-general's proposed enrichment-for-navigation trade-off therefore remains a diplomatic possibility rather than an agreed path.",
       "likelyDevelopments": [
         "The United States will continue enforcing its naval blockade and restrictions on sanctioned trade.",
-        "Tehran will maintain restrictions around the Strait of Hormuz while attempting escorts and demanding sanctions relief.",
-        "Saudi pressure and Houthi threats against Red Sea ports will sustain escalation risk even as a UN-backed Yemen plan remains available.",
-        "Mediators will pursue limited operational arrangements, but a comprehensive US–Iran settlement remains unlikely."
+        "Tehran will implement or threaten countermeasures around the Strait of Hormuz while demanding sanctions relief.",
+        "Mediators will explore limited nuclear and navigation arrangements, but a comprehensive settlement remains unlikely during the forecast period.",
+        "Houthi and other proxy activity will continue to create escalation risks for regional energy and shipping infrastructure."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -2190,24 +2206,36 @@
         {
           "label": "Iran warns of renewed conflict costs as Gaza force plans advance",
           "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"
+        },
+        {
+          "label": "Iran says it will implement plans to counter the US blockade",
+          "url": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
+        },
+        {
+          "label": "Trump says the US is not seeking a short-term Iran agreement",
+          "url": "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376"
+        },
+        {
+          "label": "UN secretary-general says a US–Iran deal remains possible",
+          "url": "https://www.reuters.com/world/un-chief-says-trump-attack-iran-was-miscalculation-2026-12-01/"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-11-30",
-      "materiallyUpdated": "2026-11-30",
-      "validUntil": "2026-12-07",
-      "nextReview": "2026-12-01",
+      "reviewed": "2026-12-02",
+      "materiallyUpdated": "2026-12-02",
+      "validUntil": "2026-12-09",
+      "nextReview": "2026-12-03",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran keeps the waterway closed to unauthorised traffic. OPEC+ says roughly 4 million barrels a day of Gulf oil and products still are not reaching the market, while its failure to settle 2027 quotas leaves energy prices and tanker demand unusually sensitive to any further confrontation.",
+      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran prepares operational measures to counter it. Tehran's warning that US military and civilian interests could be targeted, together with President Trump's rejection of a short-term agreement, raises the risk of direct maritime escalation even as the UN secretary-general argues that a limited nuclear-and-navigation deal remains achievable.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
-        "The United States will continue enforcing its blockade while Iran attempts maritime escorts and maintains restrictions on passage.",
-        "OPEC+ will defer major 2027 quota decisions while disrupted Gulf flows obscure the market's underlying supply balance.",
-        "Energy prices and tanker rates will remain highly sensitive to fresh attacks or confrontations involving commercial vessels."
+        "The United States will continue enforcing its blockade while Iran attempts to counter it and maintains restrictions on passage.",
+        "Mediators will continue testing a trade-off involving limited Iranian enrichment and restored navigation, but an immediate agreement is unlikely.",
+        "Energy prices and tanker rates will remain highly sensitive to threats or confrontations involving commercial and military vessels."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -2417,6 +2445,18 @@
         {
           "label": "OPEC+ delays 2027 decisions as Hormuz flows remain restricted",
           "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
+        },
+        {
+          "label": "Iran says it will implement plans to counter the US blockade",
+          "url": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
+        },
+        {
+          "label": "Trump says the US is not seeking a short-term Iran agreement",
+          "url": "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376"
+        },
+        {
+          "label": "UN secretary-general proposes an enrichment-for-navigation trade-off",
+          "url": "https://www.reuters.com/world/un-chief-says-trump-attack-iran-was-miscalculation-2026-12-01/"
         }
       ]
     }
