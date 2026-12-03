@@ -11,8 +11,8 @@
   "candidates": {
     "France.md": {
       "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-10",
-      "mentions": 9,
+      "lastSeen": "2026-12-03",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-06"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-29",
-      "mentions": 53,
+      "lastSeen": "2026-12-03",
+      "mentions": 54,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -235,8 +235,8 @@
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-02",
-      "mentions": 56,
+      "lastSeen": "2026-12-03",
+      "mentions": 57,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-30",
-      "mentions": 36,
+      "lastSeen": "2026-12-03",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -275,7 +275,7 @@
     },
     "Lebanon.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-03",
       "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
@@ -283,16 +283,16 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-02",
-      "mentions": 47,
+      "lastSeen": "2026-12-03",
+      "mentions": 48,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Robotics.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-17",
-      "mentions": 9,
+      "lastSeen": "2026-12-03",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -331,24 +331,24 @@
     },
     "Swiss-Direct-Democracy.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-02",
-      "mentions": 23,
+      "lastSeen": "2026-12-03",
+      "mentions": 24,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Swiss-EU-Relations.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-11-26",
-      "mentions": 11,
+      "lastSeen": "2026-12-03",
+      "mentions": 12,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
     },
     "Swiss-Security-Policy.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
-      "mentions": 26,
+      "lastSeen": "2026-12-03",
+      "mentions": 27,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-02",
-      "mentions": 69,
+      "lastSeen": "2026-12-03",
+      "mentions": 70,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -998,13 +998,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-02",
-      "materiallyUpdated": "2026-12-02",
-      "validUntil": "2026-12-09",
-      "nextReview": "2026-12-03",
+      "reviewed": "2026-12-03",
+      "materiallyUpdated": "2026-12-03",
+      "validUntil": "2026-12-10",
+      "nextReview": "2026-12-04",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Russia escalates attacks on Ukrainian energy and transport infrastructure and Western governments consider more maritime boardings to disrupt Russia's shadow fleet. The measures could increase pressure on Moscow's war financing, but limited naval capacity and the possibility of direct encounters with Russian forces constrain enforcement while Ukraine's air-defence shortages leave cities vulnerable.",
+      "assessment": "European security risks are likely to remain acute after renewed Russian attacks killed at least 17 people across Ukraine and Kyiv again sought more air-defence support. Western governments will keep weighing stronger pressure on Russia, including action against its shadow fleet, while Ukraine's interceptor shortages and the prospect of direct encounters constrain both deterrence and enforcement.",
       "likelyDevelopments": [
         "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
         "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
@@ -1400,19 +1400,23 @@
         {
           "label": "Western allies consider more boardings of Russia shadow-fleet vessels",
           "url": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398"
+        },
+        {
+          "label": "Russian attacks kill at least 17 across Ukraine",
+          "url": "https://new.streetinsider.com/Reuters?before_id=27425371"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-02",
-      "materiallyUpdated": "2026-12-02",
-      "validUntil": "2026-12-09",
-      "nextReview": "2026-12-03",
+      "reviewed": "2026-12-03",
+      "materiallyUpdated": "2026-12-03",
+      "validUntil": "2026-12-10",
+      "nextReview": "2026-12-04",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to sustain large missile and drone attacks on Ukrainian cities, energy systems and transport links while strengthening defences against Ukraine's long-range campaign. The December 1 strike on Kyiv and a Dnipro bridge demonstrates Moscow's effort to exploit Ukraine's shortage of interceptors, while planned Western action against the shadow fleet will increase pressure on Russian oil logistics without making a comprehensive settlement likely.",
+      "assessment": "Russia is likely to sustain high-volume attacks on Ukrainian cities, transport and energy infrastructure while pursuing localized advances along the front. The latest strikes killed at least 17 people even as Ukraine said it halted a Russian advance in Zaporizhzhia, and pressure on Moscow through sanctions and proposed shadow-fleet inspections is unlikely to produce an immediate reduction in military activity.",
       "likelyDevelopments": [
         "Russian drone, missile and glide-bomb attacks against Ukrainian cities, energy systems and bridges will continue.",
         "Russia will reinforce air defences and alter movements around industrial sites, air bases, refineries and overseas logistics.",
@@ -1839,16 +1843,20 @@
         {
           "label": "Western allies consider more boardings of Russia shadow-fleet vessels",
           "url": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398"
+        },
+        {
+          "label": "Russian attacks kill at least 17 across Ukraine",
+          "url": "https://new.streetinsider.com/Reuters?before_id=27425371"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-03",
       "materiallyUpdated": "2026-12-02",
-      "validUntil": "2026-12-09",
-      "nextReview": "2026-12-03",
+      "validUntil": "2026-12-10",
+      "nextReview": "2026-12-04",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "The US–Iran conflict is likely to continue through maritime enforcement, economic pressure, proxy activity and intermittent mediation rather than a near-term settlement. Iran says it will soon implement operational plans against the US blockade and could target American interests, while President Trump says Washington is not seeking a short-term agreement; the UN secretary-general's proposed enrichment-for-navigation trade-off therefore remains a diplomatic possibility rather than an agreed path.",
@@ -2224,10 +2232,10 @@
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-03",
       "materiallyUpdated": "2026-12-02",
-      "validUntil": "2026-12-09",
-      "nextReview": "2026-12-03",
+      "validUntil": "2026-12-10",
+      "nextReview": "2026-12-04",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran prepares operational measures to counter it. Tehran's warning that US military and civilian interests could be targeted, together with President Trump's rejection of a short-term agreement, raises the risk of direct maritime escalation even as the UN secretary-general argues that a limited nuclear-and-navigation deal remains achievable.",
