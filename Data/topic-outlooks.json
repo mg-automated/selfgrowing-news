@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-04",
-      "mentions": 39,
+      "lastSeen": "2026-12-05",
+      "mentions": 40,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,32 +83,32 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-04",
-      "mentions": 23,
+      "lastSeen": "2026-12-05",
+      "mentions": 24,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-04",
-      "mentions": 55,
+      "lastSeen": "2026-12-05",
+      "mentions": 56,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "Taiwan.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-29",
-      "mentions": 17,
+      "lastSeen": "2026-12-05",
+      "mentions": 18,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
     },
     "Defence-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-04",
-      "mentions": 21,
+      "lastSeen": "2026-12-05",
+      "mentions": 22,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-28",
-      "mentions": 28,
+      "lastSeen": "2026-12-05",
+      "mentions": 29,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -251,16 +251,16 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-04",
-      "mentions": 38,
+      "lastSeen": "2026-12-05",
+      "mentions": 39,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-29",
-      "mentions": 36,
+      "lastSeen": "2026-12-05",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,16 +283,16 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-04",
-      "mentions": 49,
+      "lastSeen": "2026-12-05",
+      "mentions": 50,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Robotics.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-03",
-      "mentions": 10,
+      "lastSeen": "2026-12-05",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -323,8 +323,8 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-11-28",
-      "mentions": 14,
+      "lastSeen": "2026-12-05",
+      "mentions": 15,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-04",
-      "mentions": 71,
+      "lastSeen": "2026-12-05",
+      "mentions": 72,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -379,8 +379,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-04",
-      "mentions": 39,
+      "lastSeen": "2026-12-05",
+      "mentions": 40,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -435,8 +435,8 @@
     },
     "Space-Computing.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-11-21",
-      "mentions": 5,
+      "lastSeen": "2026-12-05",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-21"
@@ -1002,13 +1002,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-04",
-      "materiallyUpdated": "2026-12-04",
-      "validUntil": "2026-12-11",
-      "nextReview": "2026-12-05",
+      "reviewed": "2026-12-05",
+      "materiallyUpdated": "2026-12-05",
+      "validUntil": "2026-12-12",
+      "nextReview": "2026-12-06",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukraine and political divisions weaken multilateral crisis management. The OSCE ministerial meeting in Lugano proceeded without the top US, Russian, British or French diplomats and with no agreed future chair, showing that even institutions preserving contact across the conflict are struggling to act, while Ukraine continues seeking more air-defence support.",
+      "assessment": "European security risks are likely to remain acute as Russia sustains its war against Ukraine and divisions weaken multilateral crisis management. The OSCE meeting ended without agreement on a 2027 chair, threatening institutional paralysis, while around 40 governments agreed to increase coordination and interceptions against Russia's shadow fleet, raising both enforcement pressure and the risk of maritime confrontation.",
       "likelyDevelopments": [
         "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
         "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
@@ -1412,19 +1412,27 @@
         {
           "label": "OSCE meeting in Lugano and leadership deadlock",
           "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/"
+        },
+        {
+          "label": "OSCE summit ends without future chair",
+          "url": "https://www.swissinfo.ch/eng/foreign-affairs/osce-ministerial-council-concludes-without-appointing-a-chair-for-2027/92488165?linkType=guid"
+        },
+        {
+          "label": "Governments agree tougher shadow-fleet action",
+          "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-04",
-      "materiallyUpdated": "2026-12-04",
-      "validUntil": "2026-12-11",
-      "nextReview": "2026-12-05",
+      "reviewed": "2026-12-05",
+      "materiallyUpdated": "2026-12-05",
+      "validUntil": "2026-12-12",
+      "nextReview": "2026-12-06",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to sustain high-volume attacks on Ukrainian cities, transport and energy infrastructure while pursuing localized advances along the front. Moscow's diplomatic isolation at the Lugano OSCE meeting, where Foreign Minister Sergei Lavrov did not attend and no future chair had been agreed, provides little sign of a near-term political opening, while sanctions and proposed shadow-fleet inspections are unlikely to produce an immediate reduction in military activity.",
+      "assessment": "Russia is likely to sustain military pressure on Ukraine while facing stronger Western efforts to disrupt its oil revenue. The OSCE summit ended without a future chair, offering little prospect of near-term institutional diplomacy, while about 40 countries agreed to coordinate more interceptions and inspections of Russia's shadow fleet, a step that may raise enforcement costs but also maritime escalation risk.",
       "likelyDevelopments": [
         "Russian drone, missile and glide-bomb attacks against Ukrainian cities, energy systems and bridges will continue.",
         "Russia will reinforce air defences and alter movements around industrial sites, air bases, refineries and overseas logistics.",
@@ -1859,19 +1867,27 @@
         {
           "label": "OSCE meeting proceeds without Russian foreign minister",
           "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/"
+        },
+        {
+          "label": "OSCE summit ends without future chair",
+          "url": "https://www.swissinfo.ch/eng/foreign-affairs/osce-ministerial-council-concludes-without-appointing-a-chair-for-2027/92488165?linkType=guid"
+        },
+        {
+          "label": "Governments agree tougher shadow-fleet action",
+          "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-04",
-      "materiallyUpdated": "2026-12-04",
-      "validUntil": "2026-12-11",
-      "nextReview": "2026-12-05",
+      "reviewed": "2026-12-05",
+      "materiallyUpdated": "2026-12-05",
+      "validUntil": "2026-12-12",
+      "nextReview": "2026-12-06",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US–Iran conflict is likely to continue through maritime enforcement, economic pressure and proxy activity, but congressional negotiations now introduce a possible constraint on further US military action. Senators discussing a funding agreement expressed openness to language restricting the war, while another reported mine strike in the Strait of Hormuz shows that maritime escalation remains active and could outpace diplomacy.",
+      "assessment": "The US–Iran conflict is likely to continue through maritime enforcement, cyber operations, economic pressure and intermittent mediation rather than a near-term settlement. US forces destroyed another Iranian mine-laying drone in the Strait of Hormuz and an Iran-linked group used compromised US jail systems to send bomb threats, indicating that Tehran-aligned pressure is broadening even as Qatar continues diplomatic contacts.",
       "likelyDevelopments": [
         "The United States will continue enforcing its naval blockade and restrictions on sanctioned trade.",
         "Tehran will implement or threaten countermeasures around the Strait of Hormuz while demanding sanctions relief.",
@@ -2246,19 +2262,27 @@
         {
           "label": "Iran reports another tanker mine strike",
           "url": "https://new.streetinsider.com/Reuters?before_id=27430741"
+        },
+        {
+          "label": "US destroys another Iranian mine-laying sea drone",
+          "url": "https://apnews.com/article/ccff1468a2a8e87631164e28f37b5ffc"
+        },
+        {
+          "label": "Iran-linked hackers target US jails",
+          "url": "https://whtc.com/2026/12/04/exclusive-iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-to-jails/"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-03",
-      "materiallyUpdated": "2026-12-02",
-      "validUntil": "2026-12-10",
-      "nextReview": "2026-12-04",
+      "reviewed": "2026-12-05",
+      "materiallyUpdated": "2026-12-05",
+      "validUntil": "2026-12-12",
+      "nextReview": "2026-12-06",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran prepares operational measures to counter it. Tehran's warning that US military and civilian interests could be targeted, together with President Trump's rejection of a short-term agreement, raises the risk of direct maritime escalation even as the UN secretary-general argues that a limited nuclear-and-navigation deal remains achievable.",
+      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran uses or threatens mine-laying countermeasures. US forces have now destroyed a second Iranian mine-laying sea drone within a week, while Tehran reports further tanker mine incidents, increasing the risk of direct military escalation even as regional mediation continues.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "The United States will continue enforcing its blockade while Iran attempts to counter it and maintains restrictions on passage.",
@@ -2485,6 +2509,10 @@
         {
           "label": "UN secretary-general proposes an enrichment-for-navigation trade-off",
           "url": "https://www.reuters.com/world/un-chief-says-trump-attack-iran-was-miscalculation-2026-12-01/"
+        },
+        {
+          "label": "US destroys another Iranian mine-laying sea drone",
+          "url": "https://apnews.com/article/ccff1468a2a8e87631164e28f37b5ffc"
         }
       ]
     }

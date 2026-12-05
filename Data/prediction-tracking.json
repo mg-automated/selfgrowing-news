@@ -2687,6 +2687,22 @@
             "url": "https://www.reuters.com/world/un-chief-says-trump-attack-iran-was-miscalculation-2026-12-01/"
           }
         ]
+      },
+      "assessment": {
+        "assessed": "2026-12-05",
+        "evidenceThrough": "2026-12-04",
+        "result": "supported",
+        "explanation": "US Central Command reported that an Iranian Shahed-139 sea drone was actively laying mines in an international shipping lane in the Strait of Hormuz before US forces destroyed it on December 4. This was a concrete Iranian maritime operation carried out during the stated counter-blockade campaign and therefore satisfies the prediction's success condition before the deadline.",
+        "sources": [
+          {
+            "label": "Associated Press report on the Iranian mine-laying drone and Strait incidents",
+            "url": "https://apnews.com/article/ccff1468a2a8e87631164e28f37b5ffc"
+          },
+          {
+            "label": "US Central Command release on the mine-laying drone",
+            "url": "https://www.dvidshub.net/news/printable/580363"
+          }
+        ]
       }
     }
   ],
@@ -4395,6 +4411,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "assessed",
+        "explanation": "US Central Command reported that an Iranian Shahed-139 sea drone was actively laying mines in an international shipping lane in the Strait of Hormuz before US forces destroyed it on December 4. This was a concrete Iranian maritime operation carried out during the stated counter-blockade campaign and therefore satisfies the prediction's success condition before the deadline.",
+        "additionalLookups": 0
       }
     }
   ]
