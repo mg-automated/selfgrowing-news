@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-06",
-      "mentions": 41,
+      "lastSeen": "2026-12-07",
+      "mentions": 42,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -67,24 +67,24 @@
     },
     "Pacific-Security.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-11-29",
-      "mentions": 28,
+      "lastSeen": "2026-12-07",
+      "mentions": 29,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-04",
-      "mentions": 15,
+      "lastSeen": "2026-12-07",
+      "mentions": 16,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-05",
-      "mentions": 24,
+      "lastSeen": "2026-12-07",
+      "mentions": 25,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -195,16 +195,16 @@
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-06",
-      "mentions": 26,
+      "lastSeen": "2026-12-07",
+      "mentions": 27,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-06",
-      "mentions": 28,
+      "lastSeen": "2026-12-07",
+      "mentions": 29,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-02",
-      "mentions": 49,
+      "lastSeen": "2026-12-07",
+      "mentions": 50,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -259,16 +259,16 @@
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-05",
-      "mentions": 37,
+      "lastSeen": "2026-12-07",
+      "mentions": 38,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-04",
-      "mentions": 26,
+      "lastSeen": "2026-12-07",
+      "mentions": 27,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-06",
-      "mentions": 73,
+      "lastSeen": "2026-12-07",
+      "mentions": 74,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -419,8 +419,8 @@
     },
     "Swiss-Federal-Elections.md": {
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-01",
-      "mentions": 5,
+      "lastSeen": "2026-12-07",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-17"
@@ -515,8 +515,8 @@
     },
     "South-Africa.md": {
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-09",
-      "mentions": 1,
+      "lastSeen": "2026-12-07",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-09"
@@ -614,13 +614,13 @@
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-04",
-      "materiallyUpdated": "2026-12-04",
-      "validUntil": "2026-12-18",
-      "nextReview": "2026-12-07",
+      "reviewed": "2026-12-07",
+      "materiallyUpdated": "2026-12-07",
+      "validUntil": "2026-12-21",
+      "nextReview": "2026-12-10",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment and investment are likely to keep expanding alongside a faster security response to capabilities that can discover or exploit weaknesses in digital systems. The coordinated call by leading AI and technology companies to accelerate post-quantum encryption, despite limited public detail about the underlying findings, is likely to push governments and large organisations toward migration plans while scrutiny of model safety, infrastructure and generated information continues.",
+      "assessment": "AI deployment and investment are likely to keep expanding alongside tighter government and industry controls on security-sensitive capabilities. The NSA is considering clearance and early-disclosure requirements for private AI cryptography research, reinforcing the expectation that frontier-model access, security evaluations and responses to AI-assisted cyber risks will receive more formal oversight.",
       "likelyDevelopments": [
         "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
         "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
@@ -1004,16 +1004,20 @@
         {
           "label": "Technology companies urge accelerated post-quantum encryption",
           "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        },
+        {
+          "label": "NSA considers controls on AI cryptography research",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-06",
+      "reviewed": "2026-12-07",
       "materiallyUpdated": "2026-12-06",
-      "validUntil": "2026-12-13",
-      "nextReview": "2026-12-07",
+      "validUntil": "2026-12-14",
+      "nextReview": "2026-12-08",
       "horizon": "the next 30 days",
       "confidence": "medium",
       "assessment": "European security risks are likely to remain acute as Russia sustains large missile and drone attacks against Ukraine and diplomatic machinery remains weakened. The latest barrage killed at least 12 people and targeted the Kaniv hydroelectric dam, while the OSCE still lacks agreement on a 2027 chair and Western governments are preparing stronger enforcement against Russia's shadow fleet.",
@@ -1053,7 +1057,7 @@
           "url": "https://www.reuters.com/business/aerospace-defense/eu-envoys-approve-new-russia-sanctions-listings-diplomats-say-2026-10-07/"
         },
         {
-          "label": "UK\u2013Germany partnership against sabotage and cyberattacks",
+          "label": "UK–Germany partnership against sabotage and cyberattacks",
           "url": "https://www.reuters.com/world/uk/uk-germany-launch-new-partnership-counter-sabotage-cyberattacks-2026-10-07/"
         },
         {
@@ -1061,7 +1065,7 @@
           "url": "https://www.reuters.com/world/uk/uk-announces-new-round-russia-sanctions-targeting-financial-services-shadow-2026-10-08/"
         },
         {
-          "label": "US\u2013Russian discussions about investment in Nord Stream",
+          "label": "US–Russian discussions about investment in Nord Stream",
           "url": "https://www.reuters.com/business/energy/us-russia-explore-gas-sale-europe-amid-ukraine-war-say-sources-2026-10-08/"
         },
         {
@@ -1073,11 +1077,11 @@
           "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-diesel-228ccf74b2848c1ff0ac23f038b37512"
         },
         {
-          "label": "US\u2013Ukrainian dispute after the Zaporizhzhia strike",
+          "label": "US–Ukrainian dispute after the Zaporizhzhia strike",
           "url": "https://www.reuters.com/business/aerospace-defense/russian-attack-ukraines-zaporizhzhia-kills-seven-governor-says-2026-10-10/"
         },
         {
-          "label": "Unconfirmed Russia\u2013Ukraine energy ceasefire announcement",
+          "label": "Unconfirmed Russia–Ukraine energy ceasefire announcement",
           "url": "https://www.reuters.com/world/europe/ukraine-will-halt-strikes-refineries-if-russia-stops-energy-attacks-zelenskiy-2026-10-11/"
         },
         {
@@ -1089,7 +1093,7 @@
           "url": "https://www.reuters.com/world/germany-faces-shadow-war-that-goes-beyond-cold-war-threats-interior-minister-2026-10-12/"
         },
         {
-          "label": "Disclosed terms of US\u2013Russia diesel diplomacy",
+          "label": "Disclosed terms of US–Russia diesel diplomacy",
           "url": "https://www.reuters.com/business/energy/us-hopes-diesel-deal-can-soften-moscow-peace-talks-sources-say-2026-10-12/"
         },
         {
@@ -1145,7 +1149,7 @@
           "url": "https://www.reuters.com/technology/two-serbian-opposition-figures-targeted-with-spyware-research-group-says-2026-10-19/"
         },
         {
-          "label": "Oslo talks and planned Witkoff\u2013Putin meeting",
+          "label": "Oslo talks and planned Witkoff–Putin meeting",
           "url": "https://www.reuters.com/business/media-telecom/zelenskiy-meet-witkoff-trump-praises-russia-rebukes-ukraine-2026-10-20/"
         },
         {
@@ -1253,7 +1257,7 @@
           "url": "https://apnews.com/article/81537cce8daf84b24bf73a91addb6e9b"
         },
         {
-          "label": "First day of renewed Russia\u2013Ukraine talks",
+          "label": "First day of renewed Russia–Ukraine talks",
           "url": "https://www.reuters.com/world/europe/russia-ukraine-meet-us-backed-talks-after-trump-says-broad-deal-possible-2026-11-10/"
         },
         {
@@ -1423,16 +1427,20 @@
         {
           "label": "Russian strikes kill 12 and target the Kaniv dam",
           "url": "https://theprint.in/world/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/3118711/"
+        },
+        {
+          "label": "Ukraine reports lower battlefield losses after reinforcement changes",
+          "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-06",
+      "reviewed": "2026-12-07",
       "materiallyUpdated": "2026-12-06",
-      "validUntil": "2026-12-13",
-      "nextReview": "2026-12-07",
+      "validUntil": "2026-12-14",
+      "nextReview": "2026-12-08",
       "horizon": "the next 30 days",
       "confidence": "medium",
       "assessment": "Russia is likely to continue high-intensity attacks on Ukrainian cities, energy and water infrastructure while testing whether Ukraine and its partners can sustain another winter. The December 5 barrage killed at least 12 people and targeted the Kaniv hydroelectric dam, and the CIA director publicly assessed that Moscow is unlikely to end the war this winter despite heavy losses and a strategic stalemate.",
@@ -1464,7 +1472,7 @@
           "url": "https://www.reuters.com/business/aerospace-defense/europeans-warn-rising-russian-sabotage-see-no-imminent-nato-attack-2026-09-23/"
         },
         {
-          "label": "Russia\u2013Germany foreign-minister talks",
+          "label": "Russia–Germany foreign-minister talks",
           "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/26/at-un-russia-and-germany-s-top-diplomats-hold-first-talks-since-2022"
         },
         {
@@ -1540,7 +1548,7 @@
           "url": "https://www.reuters.com/world/uk/uk-announces-new-round-russia-sanctions-targeting-financial-services-shadow-2026-10-08/"
         },
         {
-          "label": "US\u2013Russian discussions about investment in Nord Stream",
+          "label": "US–Russian discussions about investment in Nord Stream",
           "url": "https://www.reuters.com/business/energy/us-russia-explore-gas-sale-europe-amid-ukraine-war-say-sources-2026-10-08/"
         },
         {
@@ -1552,7 +1560,7 @@
           "url": "https://www.reuters.com/world/europe/kremlin-says-putin-phone-call-with-trump-downplays-immediate-ukraine-talks-2026-10-09/"
         },
         {
-          "label": "US\u2013Ukrainian dispute after the Zaporizhzhia strike",
+          "label": "US–Ukrainian dispute after the Zaporizhzhia strike",
           "url": "https://www.reuters.com/business/aerospace-defense/russian-attack-ukraines-zaporizhzhia-kills-seven-governor-says-2026-10-10/"
         },
         {
@@ -1560,7 +1568,7 @@
           "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-diesel-228ccf74b2848c1ff0ac23f038b37512"
         },
         {
-          "label": "Unconfirmed Russia\u2013Ukraine energy ceasefire announcement",
+          "label": "Unconfirmed Russia–Ukraine energy ceasefire announcement",
           "url": "https://www.reuters.com/world/europe/ukraine-will-halt-strikes-refineries-if-russia-stops-energy-attacks-zelenskiy-2026-10-11/"
         },
         {
@@ -1568,7 +1576,7 @@
           "url": "https://www.reuters.com/world/europe/russias-yandex-says-data-centre-vladimir-area-shut-down-after-drone-attack-2026-10-11/"
         },
         {
-          "label": "Disclosed terms of US\u2013Russia diesel diplomacy",
+          "label": "Disclosed terms of US–Russia diesel diplomacy",
           "url": "https://www.reuters.com/business/energy/us-hopes-diesel-deal-can-soften-moscow-peace-talks-sources-say-2026-10-12/"
         },
         {
@@ -1632,7 +1640,7 @@
           "url": "https://www.reuters.com/world/europe/us-officials-plan-travel-norway-ukraine-talks-sources-say-2026-10-19/"
         },
         {
-          "label": "Possible Trump\u2013Xi\u2013Putin meeting",
+          "label": "Possible Trump–Xi–Putin meeting",
           "url": "https://www.reuters.com/world/china/trump-says-he-is-open-joining-trilateral-meeting-with-xi-putin-2026-10-19/"
         },
         {
@@ -1720,7 +1728,7 @@
           "url": "https://apnews.com/article/81537cce8daf84b24bf73a91addb6e9b"
         },
         {
-          "label": "First day of renewed Russia\u2013Ukraine talks",
+          "label": "First day of renewed Russia–Ukraine talks",
           "url": "https://www.reuters.com/world/europe/russia-ukraine-meet-us-backed-talks-after-trump-says-broad-deal-possible-2026-11-10/"
         },
         {
@@ -1882,19 +1890,23 @@
         {
           "label": "CIA assessment of Russia's winter war strategy",
           "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"
+        },
+        {
+          "label": "Ukraine reports lower battlefield losses after reinforcement changes",
+          "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-06",
-      "materiallyUpdated": "2026-12-06",
-      "validUntil": "2026-12-13",
-      "nextReview": "2026-12-07",
+      "reviewed": "2026-12-07",
+      "materiallyUpdated": "2026-12-07",
+      "validUntil": "2026-12-14",
+      "nextReview": "2026-12-08",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US\u2013Iran confrontation is likely to remain centred on blockade pressure, maritime countermeasures and intermittent mediation rather than a near-term settlement. Iran now says five tankers exploded while using unauthorised routes through Hormuz, and its foreign minister warned at the Doha Forum that events could move out of control, even as Tehran keeps its earlier proposal for ending the war on the table.",
+      "assessment": "The US–Iran confrontation is likely to remain centred on blockade enforcement, maritime countermeasures and proxy attacks rather than a near-term settlement. US forces disabled another tanker attempting to breach the blockade, while a Houthi strike hit a landmark tower in Riyadh, showing that pressure is widening across Gulf shipping and regional civilian infrastructure.",
       "likelyDevelopments": [
         "The United States will continue enforcing its naval blockade and restrictions on sanctioned trade.",
         "Tehran will implement or threaten countermeasures around the Strait of Hormuz while demanding sanctions relief.",
@@ -2223,7 +2235,7 @@
           "url": "https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/"
         },
         {
-          "label": "Houthis claim attack on Saudi Arabia\u2019s largest refinery",
+          "label": "Houthis claim attack on Saudi Arabia’s largest refinery",
           "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/"
         },
         {
@@ -2259,7 +2271,7 @@
           "url": "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376"
         },
         {
-          "label": "UN secretary-general says a US\u2013Iran deal remains possible",
+          "label": "UN secretary-general says a US–Iran deal remains possible",
           "url": "https://www.reuters.com/world/un-chief-says-trump-attack-iran-was-miscalculation-2026-12-01/"
         },
         {
@@ -2281,6 +2293,14 @@
         {
           "label": "Iran reports five tanker explosions and warns of escalation",
           "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+        },
+        {
+          "label": "US disables tanker attempting to breach Iran blockade",
+          "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran"
+        },
+        {
+          "label": "Tanker enforcement and Houthi strike on Riyadh",
+          "url": "https://apnews.com/article/a6899749279cb2e7559f0537c5798c50"
         }
       ]
     },
