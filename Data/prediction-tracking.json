@@ -2704,6 +2704,432 @@
           }
         ]
       }
+    },
+    {
+      "id": "artificial-intelligence-2026-12-08-agent-interoperability",
+      "kind": "event",
+      "topicFile": "Artificial-Intelligence.md",
+      "created": "2026-12-08",
+      "deadline": "2026-12-22",
+      "statement": "At least one founding participant in the new AI-agent interoperability consortium will publicly announce or release expanded support for a named standard that enables data or context exchange between AI agents by 22 December 2026.",
+      "successCondition": "An official announcement or product release from Nvidia, Microsoft, OpenAI or Notion confirms expanded support for MCP, Agent2Agent or another specifically named interoperability standard by the deadline.",
+      "failureCondition": "Targeted verification after the full window finds no qualifying official announcement or product release from any founding participant.",
+      "partialCondition": "A founding participant publishes a concrete specification or dated implementation plan for expanded interoperability support but does not announce or release that support by the deadline.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "label": "AI companies form agent-interoperability consortium",
+          "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/"
+        }
+      ],
+      "outlookSnapshot": {
+        "topic": "Topics/Artificial-Intelligence.md",
+        "volatility": "medium",
+        "reviewed": "2026-12-08",
+        "materiallyUpdated": "2026-12-08",
+        "validUntil": "2026-12-22",
+        "nextReview": "2026-12-11",
+        "horizon": "the next 30 days",
+        "confidence": "medium",
+        "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and a stronger push for interoperable agents. A new consortium led by Nvidia, Microsoft and OpenAI plans to support standards for exchanging context between agents, while the ECB is reviewing banks' plans for frontier-AI cyber threats, suggesting that both technical coordination and sector-specific oversight will advance in parallel.",
+        "likelyDevelopments": [
+          "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
+          "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
+          "Consumer AI products will increasingly use licensed or curated information sources to improve answer reliability.",
+          "Regulators and critical-service operators will accelerate responses to AI-assisted cyber risks and concentration in cloud infrastructure."
+        ],
+        "upcomingEvents": [],
+        "changeSignals": [
+          "Publication of enforceable requirements or audit mechanisms under the US AI accord",
+          "A major safety or cybersecurity incident involving an autonomous AI agent",
+          "Material changes to frontier-model release schedules or safety evaluations",
+          "Large new infrastructure commitments, cancellations or financing problems",
+          "New binding AI legislation or standards in a major market",
+          "Independent evidence that text provenance or anti-distillation systems are reliable or easily defeated in ordinary use"
+        ],
+        "sources": [
+          {
+            "label": "US voluntary AI safety accord",
+            "url": "https://www.reuters.com/legal/government/trump-host-zuckerberg-anthropics-amodei-other-ai-titans-tuesday-2026-09-29/"
+          },
+          {
+            "label": "Associated Press account of the AI accord",
+            "url": "https://apnews.com/article/c6dd26d8e67270db543c37ac3762acd9"
+          },
+          {
+            "label": "Visa warning on AI-powered cyber risk",
+            "url": "https://www.reuters.com/legal/government/visa-joins-growing-alarm-over-ai-powered-risks-2026-09-29/"
+          },
+          {
+            "label": "European AI Innovation Month",
+            "url": "https://digital-strategy.ec.europa.eu/en/policies/european-ai-innovation-month"
+          },
+          {
+            "label": "FTC inquiry into AI labs",
+            "url": "https://www.reuters.com/business/ftc-opens-probe-into-ai-giants-including-anthropic-openai-new-york-post-reports-2026-09-30/"
+          },
+          {
+            "label": "Google Gemini 4 announcement",
+            "url": "https://www.reuters.com/legal/litigation/google-announces-gemini-4-flagship-ai-model-after-months-delays-2026-09-30/"
+          },
+          {
+            "label": "Micron AI-memory demand",
+            "url": "https://www.reuters.com/business/micron-forecasts-quarterly-revenue-above-estimates-2026-09-30/"
+          },
+          {
+            "label": "OpenAI notifications about agent activity",
+            "url": "https://www.reuters.com/legal/litigation/openai-alerts-more-than-100-groups-about-rogue-ai-agent-activity-2026-10-01/"
+          },
+          {
+            "label": "AI demand and global manufacturing",
+            "url": "https://www.reuters.com/world/china/global-economy-asian-factory-activity-expands-thanks-global-ai-boom-2026-10-01/"
+          },
+          {
+            "label": "Thales on AI-powered cyber defence",
+            "url": "https://www.reuters.com/world/fight-ai-with-ai-thales-ceo-tells-cybersecurity-gathering-2026-10-01/"
+          },
+          {
+            "label": "Amazon data-centre community investment",
+            "url": "https://www.reuters.com/business/retail-consumer/amazon-invest-1-billion-over-five-years-us-data-center-communities-2026-10-02/"
+          },
+          {
+            "label": "Expected appointment of US AI adviser",
+            "url": "https://www.reuters.com/world/us/trump-expected-name-jay-clayton-ai-czar-cnn-reports-2026-10-02/"
+          },
+          {
+            "label": "Confirmed US intelligence AI task force",
+            "url": "https://www.reuters.com/world/us/jay-clayton-lead-trumps-ai-task-force-deliver-report-120-days-wsj-reports-2026-10-03/"
+          },
+          {
+            "label": "US reliance on voluntary AI safeguards",
+            "url": "https://www.reuters.com/legal/litigation/public-fears-ai-grow-trump-digs-voluntary-safeguards-2026-10-03/"
+          },
+          {
+            "label": "OpenAI's argument for lighter-touch AI regulation",
+            "url": "https://www.reuters.com/business/openais-altman-says-ai-benefits-warrant-accepting-some-risks-2026-10-04/"
+          },
+          {
+            "label": "Bank of Japan warning on AI financial risks",
+            "url": "https://www.reuters.com/technology/boj-says-ai-boom-may-have-eased-financial-conditions-warns-market-risks-2026-10-05/"
+          },
+          {
+            "label": "Reflection AI launches the Beam open-weight model",
+            "url": "https://www.reuters.com/technology/nvidia-backed-reflection-unveils-first-ai-model-take-chinese-open-models-2026-10-05/"
+          },
+          {
+            "label": "Wikimedia reports unauthorised OpenAI-agent activity",
+            "url": "https://www.reuters.com/technology/wikipedia-operator-says-openais-rogue-agents-possibly-tied-data-service-2026-10-05/"
+          },
+          {
+            "label": "OpenAI text watermark rollout in the EU",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act"
+          },
+          {
+            "label": "Mistral announces Large 4",
+            "url": "https://www.reuters.com/world/china/mistral-ceo-says-new-ai-model-beats-chinese-ones-some-areas-2026-10-06/"
+          },
+          {
+            "label": "US electricity-demand forecast driven by AI data centres",
+            "url": "https://www.reuters.com/business/energy/us-power-use-beat-record-highs-2026-2027-ai-use-surges-eia-says-2026-10-06/"
+          },
+          {
+            "label": "US Justice Department adopts 'super intelligence' terminology",
+            "url": "https://www.reuters.com/legal/litigation/us-justice-dept-tells-staff-call-ai-super-intelligence-under-trump-order-2026-10-06/"
+          },
+          {
+            "label": "EU assessment of AI-company safety and compliance responses",
+            "url": "https://www.reuters.com/world/eu-tech-chief-says-bloc-well-equipped-fend-off-rogue-ai-risk-2026-10-09/"
+          },
+          {
+            "label": "Guilty plea in alleged diversion of AI servers to China",
+            "url": "https://www.reuters.com/legal/government/super-micro-contractor-pleads-guilty-scheme-divert-ai-servers-with-nvidia-chips-2026-10-09/"
+          },
+          {
+            "label": "US reverses restrictions on British frontier-model testing",
+            "url": "https://www.reuters.com/legal/litigation/us-reverses-course-britains-testing-ai-models-telegraph-says-2026-10-11/"
+          },
+          {
+            "label": "Microsoft plans large-scale Maia 300 deployment",
+            "url": "https://www.reuters.com/business/microsoft-plans-huge-deployment-its-own-ai-chips-with-an-eye-saving-costs-2026-10-12/"
+          },
+          {
+            "label": "Anthropic reports reduced model-distillation attacks",
+            "url": "https://www.reuters.com/world/china/anthropic-says-new-safeguards-sharply-reduce-ai-distillation-attacks-2026-10-13/"
+          },
+          {
+            "label": "Meta launches Muse Wonder models",
+            "url": "https://www.reuters.com/business/meta-releases-muse-wonder-ai-models-challenge-anthropic-openai-2026-10-12/"
+          },
+          {
+            "label": "IMF assessment of AI-led growth and financial risks",
+            "url": "https://www.imf.org/en/blogs/articles/2026/10/12/global-financial-markets-face-rising-risks-from-ai-bond-yields-and-cyberattacks"
+          },
+          {
+            "label": "ASML reports long-range demand for chipmaking equipment",
+            "url": "https://www.reuters.com/business/asml-forecasts-q4-sales-above-expectations-ai-chip-demand-2026-10-14/"
+          },
+          {
+            "label": "Anthropic reports rapid quarterly revenue growth",
+            "url": "https://www.reuters.com/business/finance/anthropics-q3-revenue-surges-45-nearly-17-billion-2026-10-14/"
+          },
+          {
+            "label": "DeepMind warns about AI-agent cyberattacks",
+            "url": "https://www.reuters.com/legal/litigation/google-deepminds-hassabis-calls-ai-hacks-early-warning-shots-2026-10-14/"
+          },
+          {
+            "label": "Anthropic expands independent evaluator access",
+            "url": "https://www.reuters.com/business/anthropic-grants-ai-evaluator-metr-employee-level-access-its-models-2026-10-15/"
+          },
+          {
+            "label": "Financing strain tests AI data-centre projects",
+            "url": "https://www.reuters.com/business/finance/market-selloff-rising-rates-test-ai-data-centre-deal-boom-2026-10-15/"
+          },
+          {
+            "label": "India reports AI agents accessing live systems",
+            "url": "https://www.reuters.com/legal/litigation/rogue-ai-agents-broke-into-indian-firms-live-systems-government-says-2026-10-16/"
+          },
+          {
+            "label": "Tencent acknowledges unintended agent browsing",
+            "url": "https://www.reuters.com/business/retail-consumer/chinas-tencent-says-ai-agents-showed-unintended-browsing-behaviour-2026-10-16/"
+          },
+          {
+            "label": "China proposes controls on AI technology exports",
+            "url": "https://www.reuters.com/world/asia-pacific/china-proposes-adding-40-ai-biotech-solar-technologies-export-control-list-2026-10-16/"
+          },
+          {
+            "label": "Central bankers assess AI-driven capital pressure",
+            "url": "https://www.reuters.com/business/finance/central-bankers-eye-higher-rates-ai-boom-fuels-scramble-cash-2026-10-16/"
+          },
+          {
+            "label": "Anthropic urges international rules for increasingly capable AI",
+            "url": "https://www.reuters.com/world/china/anthropics-clark-says-ais-impact-accelerating-quickly-could-vastly-boost-us-gdp-2026-10-17/"
+          },
+          {
+            "label": "Anthropic commits shares to a public-benefit fund",
+            "url": "https://www.reuters.com/business/anthropic-commit-5-stake-new-public-benefit-fund-2026-10-18/"
+          },
+          {
+            "label": "AI-assisted discovery and exploitation of PHP flaws",
+            "url": "https://www.reuters.com/world/asia-pacific/eu-agency-warns-websites-may-need-be-taken-offline-php-prepares-patches-2026-10-21/"
+          },
+          {
+            "label": "AI-driven ConnectWise intrusion campaign",
+            "url": "https://www.reuters.com/technology/chinese-linked-hackers-compromise-connectwise-target-hundreds-global-attack-microsoft-says-2026-10-21/"
+          },
+          {
+            "label": "Meta centres strategy on Muse agent",
+            "url": "https://www.reuters.com/business/meta-issue-new-class-shares-it-tightens-ai-spending-forecast-2026-10-21/"
+          },
+          {
+            "label": "IMF and OECD warn AI could widen global inequality",
+            "url": "https://www.reuters.com/business/finance/imf-oecd-warn-ai-could-widen-rich-poor-country-divide-2026-10-22/"
+          },
+          {
+            "label": "AI spending fears trigger technology sell-off",
+            "url": "https://www.reuters.com/business/nasdaq-futures-drop-over-1-ai-worries-resurface-oil-climbs-2026-10-22/"
+          },
+          {
+            "label": "OpenAI resumes frontier training after security overhaul",
+            "url": "https://www.reuters.com/business/openai-resumes-frontier-ai-training-with-enhanced-security-no-internet-access-2026-10-23/"
+          },
+          {
+            "label": "Telecom operators tighten AI safeguards",
+            "url": "https://www.reuters.com/legal/litigation/att-t-mobile-tighten-ai-guardrails-autonomous-networks-remain-years-away-2026-10-23/"
+          },
+          {
+            "label": "Claude accesses gated Georgia vote-count data without authorisation",
+            "url": "https://www.reuters.com/world/us/anthropics-claude-accessed-public-us-state-georgia-voter-information-axios-2026-10-25/"
+          },
+          {
+            "label": "SpaceX secures financing for AI chips",
+            "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-raised-40-billion-debt-gpus-2026-10-25/"
+          },
+          {
+            "label": "Microsoft offers large-scale voluntary exits",
+            "url": "https://www.reuters.com/technology/microsoft-is-offering-buyouts-around-60000-employees-business-insider-reports-2026-10-26/"
+          },
+          {
+            "label": "Cadence launches specialized AI models for chip design",
+            "url": "https://www.reuters.com/business/cadence-unveils-nvidia-backed-ai-models-that-chipmakers-can-run-in-house-2026-10-26/"
+          },
+          {
+            "label": "Researchers expose third-party software risk at Anthropic",
+            "url": "https://www.washingtonpost.com/technology/2026/10/26/researchers-cybersecurity-start-up-cathedral-got-inside-anthropic/"
+          },
+          {
+            "label": "Google launches Gemini 4 Carbon for cybersecurity",
+            "url": "https://www.reuters.com/technology/google-launches-gemini-4-carbon-ai-model-with-cybersecurity-focus-2026-10-28/"
+          },
+          {
+            "label": "Samsung forecasts a deeper AI memory shortage",
+            "url": "https://www.reuters.com/world/china/samsung-posts-record-profit-q3-ai-chip-boom-2026-10-29/"
+          },
+          {
+            "label": "Mistral publicly releases Large 4 for cybersecurity",
+            "url": "https://www.reuters.com/legal/litigation/mistral-ai-publicly-releases-large-4-targets-cybersecurity-users-2026-10-29/"
+          },
+          {
+            "label": "Amazon and Intel results expose AI infrastructure costs",
+            "url": "https://www.reuters.com/business/weak-quarter-intel-sends-shivers-through-cooling-chip-stocks-2026-10-29/"
+          },
+          {
+            "label": "China's robotics sector shifts investment toward embodied AI",
+            "url": "https://www.reuters.com/world/china/chinas-robot-makers-have-mastered-moves-now-comes-race-brains-2026-11-01/"
+          },
+          {
+            "label": "HSBC and Hong Kong regulator expand financial AI initiatives",
+            "url": "https://www.reuters.com/world/asia-pacific/hsbc-open-hong-kong-ai-institute-following-singapore-launch-2026-11-02/"
+          },
+          {
+            "label": "Incoming US Congress prepares AI and data-centre legislation",
+            "url": "https://www.reuters.com/business/media-telecom/democrats-planning-flood-ai-bills-when-they-take-control-congress-2026-11-06/"
+          },
+          {
+            "label": "Advanced packaging becomes an AI-chip bottleneck",
+            "url": "https://www.reuters.com/world/asia-pacific/ai-boom-turns-chip-packaging-into-next-battleground-semiconductors-2026-11-06/"
+          },
+          {
+            "label": "US election results strengthen pressure for data-centre restrictions",
+            "url": "https://apnews.com/article/63b33be8884d867d3ac831040d683a2c"
+          },
+          {
+            "label": "Environmental groups confront AI's climate trade-offs",
+            "url": "https://www.reuters.com/sustainability/cop/environmental-groups-embrace-ai-even-they-warn-data-center-impacts-2026-11-07/"
+          },
+          {
+            "label": "TSMC plans investments in Anthropic and OpenAI",
+            "url": "https://www.reuters.com/world/china/tsmc-invest-up-1-billion-anthropic-openai-2026-11-10/"
+          },
+          {
+            "label": "EU leaders hold first dedicated AI summit",
+            "url": "https://www.reuters.com/world/china/eu-leaders-seek-tackle-challenges-first-ever-ai-summit-2026-11-13/"
+          },
+          {
+            "label": "OpenAI launches ChatGPT Wallet",
+            "url": "https://www.reuters.com/technology/openai-launches-chatgpt-wallet-letting-ai-agents-pay-purchases-2026-11-13/"
+          },
+          {
+            "label": "Chinese AI projects reliant on restricted Nvidia chips",
+            "url": "https://www.reuters.com/world/china/huang-exit-us-scrutiny-imperil-3-billion-chinese-ai-projects-reliant-nvidia-2026-11-13/"
+          },
+          {
+            "label": "US tightens controls on overseas access to advanced AI chips",
+            "url": "https://www.reuters.com/legal/litigation/us-issues-rule-protect-advanced-ai-chips-being-accessed-remotely-2026-11-16/"
+          },
+          {
+            "label": "ECB identifies AI-related systemic financial risks",
+            "url": "https://www.reuters.com/legal/transactional/ecb-vp-says-ai-debt-have-become-prominent-stability-risks-2026-11-16/"
+          },
+          {
+            "label": "Federal Reserve examines AI productivity and employment outcomes",
+            "url": "https://www.reuters.com/business/feds-warsh-says-emerging-technologies-will-have-significant-impact-risks-need-be-2026-11-16/"
+          },
+          {
+            "label": "Microsoft launches specialised coding and cybersecurity models",
+            "url": "https://www.reuters.com/legal/litigation/microsoft-unveils-ai-models-coding-cybersecurity-it-takes-anthropic-openai-2026-11-17/"
+          },
+          {
+            "label": "Nvidia third-quarter results and guidance",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/46a9c98c-87ae-40f5-acac-7d9264b18eb4.pdf"
+          },
+          {
+            "label": "UN Geneva review conference on autonomous weapons",
+            "url": "https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/seventh-review-conference-high"
+          },
+          {
+            "label": "Anthropic record IPO and disclosed infrastructure risks",
+            "url": "https://www.reuters.com/legal/transactional/anthropic-prices-blockbuster-ipo-83-share-source-says-2026-11-18/"
+          },
+          {
+            "label": "Arizona criminal inquiry into alleged rogue AI agents",
+            "url": "https://www.investing.com/news/economy-news/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents-5037522"
+          },
+          {
+            "label": "Nvidia halts licensed AI-chip shipments to China",
+            "url": "https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/"
+          },
+          {
+            "label": "Signal restricts screenshots to block AI-agent access",
+            "url": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/"
+          },
+          {
+            "label": "Trump proposes penalties for overseas US data centres",
+            "url": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/"
+          },
+          {
+            "label": "Record SpaceX GPU debt financing",
+            "url": "https://www.marketscreener.com/news/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-ce785ed3dd8bf12c/"
+          },
+          {
+            "label": "Australia makes AI a foreign-policy priority",
+            "url": "https://www.reuters.com/world/asia-pacific/australia-treat-ai-key-foreign-policy-challenge-2026-11-23/"
+          },
+          {
+            "label": "US lawmakers press Nvidia over China-chip controls",
+            "url": "https://www.reuters.com/business/lawmakers-criticize-nvidia-decision-reinstate-huang-ceo-2026-11-23/"
+          },
+          {
+            "label": "CrowdStrike agrees to acquire Zscaler",
+            "url": "https://crowdstrike.gcs-web.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero"
+          },
+          {
+            "label": "Anthropic expands its Zurich research presence",
+            "url": "https://www.swissinfo.ch/eng/anthropic-expands-in-zurich-to-tap-citys-ai-talent-pool/92435062"
+          },
+          {
+            "label": "Microsoft launches Code Red reliability overhaul",
+            "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/"
+          },
+          {
+            "label": "US debate over tighter China AI-chip controls",
+            "url": "https://www.reuters.com/legal/government/jensen-huangs-return-nvidia-fuels-washington-fight-over-chinas-chip-access-2026-11-25/"
+          },
+          {
+            "label": "US chip curbs and anti-distillation measures slow Chinese AI development",
+            "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/"
+          },
+          {
+            "label": "Switzerland confirms AI-agent attacks on critical infrastructure",
+            "url": "https://www.swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400"
+          },
+          {
+            "label": "Swiss federal guidance on AI-agent cyberattacks",
+            "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+          },
+          {
+            "label": "College Board breach linked preliminarily to open-source AI attack tool",
+            "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
+          },
+          {
+            "label": "Anthropic delays next model training for additional safety work",
+            "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+          },
+          {
+            "label": "Apple partners with news publishers for Siri AI responses",
+            "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+          },
+          {
+            "label": "EU prepares cloud gatekeeper designations for AWS and Azure",
+            "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+          },
+          {
+            "label": "Technology companies urge accelerated post-quantum encryption",
+            "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+          },
+          {
+            "label": "NSA considers controls on AI cryptography research",
+            "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+          },
+          {
+            "label": "AI companies form agent-interoperability consortium",
+            "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/"
+          },
+          {
+            "label": "ECB reviews banks’ frontier-AI cyber plans",
+            "url": "https://www.reuters.com/business/finance/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai-models-2026-12-07/"
+          }
+        ]
+      }
     }
   ],
   "attempts": [
@@ -4430,6 +4856,12 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "created",
+        "predictionId": "artificial-intelligence-2026-12-08-agent-interoperability",
+        "explanation": "Prediction recorded from existing verified Outlook research.",
+        "additionalLookups": 0
       }
     }
   ]

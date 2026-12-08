@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-07",
-      "mentions": 42,
+      "lastSeen": "2026-12-08",
+      "mentions": 43,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-07",
-      "mentions": 25,
+      "lastSeen": "2026-12-08",
+      "mentions": 26,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-05",
-      "mentions": 56,
+      "lastSeen": "2026-12-08",
+      "mentions": 57,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -147,8 +147,8 @@
     },
     "OpenAI.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-06",
-      "mentions": 20,
+      "lastSeen": "2026-12-08",
+      "mentions": 21,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-05",
-      "mentions": 29,
+      "lastSeen": "2026-12-08",
+      "mentions": 30,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-07",
-      "mentions": 50,
+      "lastSeen": "2026-12-08",
+      "mentions": 51,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -339,8 +339,8 @@
     },
     "Swiss-EU-Relations.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-03",
-      "mentions": 12,
+      "lastSeen": "2026-12-08",
+      "mentions": 13,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-07",
-      "mentions": 74,
+      "lastSeen": "2026-12-08",
+      "mentions": 75,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -379,8 +379,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-05",
-      "mentions": 40,
+      "lastSeen": "2026-12-08",
+      "mentions": 41,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -419,8 +419,8 @@
     },
     "Swiss-Federal-Elections.md": {
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-07",
-      "mentions": 6,
+      "lastSeen": "2026-12-08",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-17"
@@ -443,16 +443,16 @@
     },
     "Nigeria.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-06",
-      "mentions": 4,
+      "lastSeen": "2026-12-08",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
     },
     "United-Kingdom.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-04",
-      "mentions": 6,
+      "lastSeen": "2026-12-08",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
@@ -475,8 +475,8 @@
     },
     "Global-Health.md": {
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-30",
-      "mentions": 6,
+      "lastSeen": "2026-12-08",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-01"
@@ -614,13 +614,13 @@
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-07",
-      "materiallyUpdated": "2026-12-07",
-      "validUntil": "2026-12-21",
-      "nextReview": "2026-12-10",
+      "reviewed": "2026-12-08",
+      "materiallyUpdated": "2026-12-08",
+      "validUntil": "2026-12-22",
+      "nextReview": "2026-12-11",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment and investment are likely to keep expanding alongside tighter government and industry controls on security-sensitive capabilities. The NSA is considering clearance and early-disclosure requirements for private AI cryptography research, reinforcing the expectation that frontier-model access, security evaluations and responses to AI-assisted cyber risks will receive more formal oversight.",
+      "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and a stronger push for interoperable agents. A new consortium led by Nvidia, Microsoft and OpenAI plans to support standards for exchanging context between agents, while the ECB is reviewing banks' plans for frontier-AI cyber threats, suggesting that both technical coordination and sector-specific oversight will advance in parallel.",
       "likelyDevelopments": [
         "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
         "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
@@ -1008,19 +1008,27 @@
         {
           "label": "NSA considers controls on AI cryptography research",
           "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
+        },
+        {
+          "label": "AI companies form agent-interoperability consortium",
+          "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/"
+        },
+        {
+          "label": "ECB reviews banks’ frontier-AI cyber plans",
+          "url": "https://www.reuters.com/business/finance/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai-models-2026-12-07/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-07",
-      "materiallyUpdated": "2026-12-06",
-      "validUntil": "2026-12-14",
-      "nextReview": "2026-12-08",
+      "reviewed": "2026-12-08",
+      "materiallyUpdated": "2026-12-08",
+      "validUntil": "2026-12-15",
+      "nextReview": "2026-12-09",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Russia sustains large missile and drone attacks against Ukraine and diplomatic machinery remains weakened. The latest barrage killed at least 12 people and targeted the Kaniv hydroelectric dam, while the OSCE still lacks agreement on a 2027 chair and Western governments are preparing stronger enforcement against Russia's shadow fleet.",
+      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukraine and the continuity of US support becomes entangled with Washington's budget dispute. A Pentagon contingency memo would halt Ukraine assistance and begin withdrawing some US forces from Europe during a government shutdown, increasing pressure on European governments to prepare for abrupt gaps in military support.",
       "likelyDevelopments": [
         "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
         "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
@@ -1431,6 +1439,10 @@
         {
           "label": "Ukraine reports lower battlefield losses after reinforcement changes",
           "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050"
+        },
+        {
+          "label": "Pentagon prepares Ukraine-support halt and European drawdown contingency",
+          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
         }
       ]
     },
@@ -1900,10 +1912,10 @@
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-08",
       "materiallyUpdated": "2026-12-07",
-      "validUntil": "2026-12-14",
-      "nextReview": "2026-12-08",
+      "validUntil": "2026-12-15",
+      "nextReview": "2026-12-09",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "The US–Iran confrontation is likely to remain centred on blockade enforcement, maritime countermeasures and proxy attacks rather than a near-term settlement. US forces disabled another tanker attempting to breach the blockade, while a Houthi strike hit a landmark tower in Riyadh, showing that pressure is widening across Gulf shipping and regional civilian infrastructure.",
@@ -2301,19 +2313,27 @@
         {
           "label": "Tanker enforcement and Houthi strike on Riyadh",
           "url": "https://apnews.com/article/a6899749279cb2e7559f0537c5798c50"
+        },
+        {
+          "label": "US says it is not in major combat after F-16 loss near Hormuz",
+          "url": "https://www.reuters.com/world/vance-us-not-major-combat-operations-with-iran-after-downed-jet-near-hormuz-2026-12-07/"
+        },
+        {
+          "label": "US removes inactive Iran-linked tankers from sanctions list",
+          "url": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-06",
-      "materiallyUpdated": "2026-12-06",
-      "validUntil": "2026-12-13",
-      "nextReview": "2026-12-07",
+      "reviewed": "2026-12-08",
+      "materiallyUpdated": "2026-12-08",
+      "validUntil": "2026-12-15",
+      "nextReview": "2026-12-09",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran threatens or carries out maritime countermeasures. Iran's report that five tankers exploded during ship-to-ship transfers on unauthorised routes, following recent mine-laying incidents, increases uncertainty over transit procedures and the risk of direct escalation.",
+      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran threatens maritime countermeasures. The loss of a US F-16 after apparent incorrect targeting by another American aircraft shows how intensified operations can produce escalation even without a deliberate Iranian strike, while the removal of eight inactive Iran-linked tankers from sanctions is unlikely to ease active enforcement.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "The United States will continue enforcing its blockade while Iran attempts to counter it and maintains restrictions on passage.",
@@ -2548,6 +2568,14 @@
         {
           "label": "Iran reports five tanker explosions in Hormuz",
           "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+        },
+        {
+          "label": "US says it is not in major combat after F-16 loss near Hormuz",
+          "url": "https://www.reuters.com/world/vance-us-not-major-combat-operations-with-iran-after-downed-jet-near-hormuz-2026-12-07/"
+        },
+        {
+          "label": "US removes inactive Iran-linked tankers from sanctions list",
+          "url": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135"
         }
       ]
     }
