@@ -4417,6 +4417,20 @@
         "explanation": "US Central Command reported that an Iranian Shahed-139 sea drone was actively laying mines in an international shipping lane in the Strait of Hormuz before US forces destroyed it on December 4. This was a concrete Iranian maritime operation carried out during the stated counter-blockade campaign and therefore satisfies the prediction's success condition before the deadline.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-08:creation:Artificial-Intelligence.md",
+      "date": "2026-12-08",
+      "kind": "creation",
+      "topicFile": "Artificial-Intelligence.md",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
