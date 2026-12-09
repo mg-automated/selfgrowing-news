@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-08",
-      "mentions": 43,
+      "lastSeen": "2026-12-09",
+      "mentions": 44,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -59,8 +59,8 @@
     },
     "Germany.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-06",
-      "mentions": 14,
+      "lastSeen": "2026-12-09",
+      "mentions": 15,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-08",
-      "mentions": 57,
+      "lastSeen": "2026-12-09",
+      "mentions": 58,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -131,8 +131,8 @@
     },
     "Afghanistan-Pakistan-Relations.md": {
       "firstSeen": "2026-10-02",
-      "lastSeen": "2026-11-17",
-      "mentions": 2,
+      "lastSeen": "2026-12-09",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-08",
-      "mentions": 51,
+      "lastSeen": "2026-12-09",
+      "mentions": 52,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -243,16 +243,16 @@
     },
     "AI-Safety.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-04",
-      "mentions": 38,
+      "lastSeen": "2026-12-09",
+      "mentions": 39,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-05",
-      "mentions": 39,
+      "lastSeen": "2026-12-09",
+      "mentions": 40,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-07",
-      "mentions": 27,
+      "lastSeen": "2026-12-09",
+      "mentions": 28,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-05",
-      "mentions": 50,
+      "lastSeen": "2026-12-09",
+      "mentions": 51,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -363,8 +363,8 @@
     },
     "Ukraine.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-08",
-      "mentions": 75,
+      "lastSeen": "2026-12-09",
+      "mentions": 76,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -603,24 +603,32 @@
     },
     "Pakistan.md": {
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "mentions": 1,
+      "lastSeen": "2026-12-09",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-06"
+    },
+    "Swiss-Judiciary.md": {
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-09"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-08",
-      "materiallyUpdated": "2026-12-08",
-      "validUntil": "2026-12-22",
-      "nextReview": "2026-12-11",
+      "reviewed": "2026-12-09",
+      "materiallyUpdated": "2026-12-09",
+      "validUntil": "2026-12-23",
+      "nextReview": "2026-12-12",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and a stronger push for interoperable agents. A new consortium led by Nvidia, Microsoft and OpenAI plans to support standards for exchanging context between agents, while the ECB is reviewing banks' plans for frontier-AI cyber threats, suggesting that both technical coordination and sector-specific oversight will advance in parallel.",
+      "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and pressure for enforceable safety rules. Anthropic’s restriction on AI-assisted cryptographic attacks and Microsoft’s call for mandatory frontier-model testing and cloud-customer screening indicate that providers are moving toward capability-specific limits while asking governments to make safeguards industry-wide.",
       "likelyDevelopments": [
         "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
         "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
@@ -1016,6 +1024,14 @@
         {
           "label": "ECB reviews banks’ frontier-AI cyber plans",
           "url": "https://www.reuters.com/business/finance/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai-models-2026-12-07/"
+        },
+        {
+          "label": "Anthropic restricts Claude cryptography work",
+          "url": "https://apnews.com/article/d5b36b40e9086d99e62387ff016e37dc"
+        },
+        {
+          "label": "Microsoft calls for mandatory advanced-AI safety testing",
+          "url": "https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/"
         }
       ]
     },
@@ -1449,13 +1465,13 @@
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-07",
-      "materiallyUpdated": "2026-12-06",
-      "validUntil": "2026-12-14",
-      "nextReview": "2026-12-08",
+      "reviewed": "2026-12-09",
+      "materiallyUpdated": "2026-12-09",
+      "validUntil": "2026-12-16",
+      "nextReview": "2026-12-10",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to continue high-intensity attacks on Ukrainian cities, energy and water infrastructure while testing whether Ukraine and its partners can sustain another winter. The December 5 barrage killed at least 12 people and targeted the Kaniv hydroelectric dam, and the CIA director publicly assessed that Moscow is unlikely to end the war this winter despite heavy losses and a strategic stalemate.",
+      "assessment": "Russia is likely to continue high-intensity attacks on Ukrainian cities, energy and transport infrastructure while testing whether Ukraine and its partners can sustain another winter. The December 8 barrage used ballistic and cruise missiles plus nearly 100 drones, killed at least five people according to Ukraine and caused new power and civilian-infrastructure damage, while diplomatic contacts have yet to produce a broad ceasefire.",
       "likelyDevelopments": [
         "Russian drone, missile and glide-bomb attacks against Ukrainian cities, energy systems and bridges will continue.",
         "Russia will reinforce air defences and alter movements around industrial sites, air bases, refineries and overseas logistics.",
@@ -1906,19 +1922,27 @@
         {
           "label": "Ukraine reports lower battlefield losses after reinforcement changes",
           "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050"
+        },
+        {
+          "label": "December 8 Russian barrage and Ukrainian casualty report",
+          "url": "https://news.sky.com/story/ukraine-war-latest-russia-missile-strikes-kyiv-estonia-border-closure-europe-12541713"
+        },
+        {
+          "label": "Winter strikes and planned security talks",
+          "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-08",
-      "materiallyUpdated": "2026-12-07",
-      "validUntil": "2026-12-15",
-      "nextReview": "2026-12-09",
+      "reviewed": "2026-12-09",
+      "materiallyUpdated": "2026-12-09",
+      "validUntil": "2026-12-16",
+      "nextReview": "2026-12-10",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US–Iran confrontation is likely to remain centred on blockade enforcement, maritime countermeasures and proxy attacks rather than a near-term settlement. US forces disabled another tanker attempting to breach the blockade, while a Houthi strike hit a landmark tower in Riyadh, showing that pressure is widening across Gulf shipping and regional civilian infrastructure.",
+      "assessment": "The US–Iran confrontation is likely to remain centred on blockade enforcement, maritime countermeasures and proxy attacks rather than a near-term settlement. Qatar’s accusation that Iran struck the LNG carrier Umm Slal shows that the danger is spreading beyond oil tankers to gas shipping and relations with Gulf states, increasing the risk of wider energy disruption.",
       "likelyDevelopments": [
         "The United States will continue enforcing its naval blockade and restrictions on sanctioned trade.",
         "Tehran will implement or threaten countermeasures around the Strait of Hormuz while demanding sanctions relief.",
@@ -2321,19 +2345,23 @@
         {
           "label": "US removes inactive Iran-linked tankers from sanctions list",
           "url": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135"
+        },
+        {
+          "label": "Qatar accuses Iran of striking the LNG carrier Umm Slal",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-08",
-      "materiallyUpdated": "2026-12-08",
-      "validUntil": "2026-12-15",
-      "nextReview": "2026-12-09",
+      "reviewed": "2026-12-09",
+      "materiallyUpdated": "2026-12-09",
+      "validUntil": "2026-12-16",
+      "nextReview": "2026-12-10",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as the United States enforces its blockade and Iran threatens maritime countermeasures. The loss of a US F-16 after apparent incorrect targeting by another American aircraft shows how intensified operations can produce escalation even without a deliberate Iranian strike, while the removal of eight inactive Iran-linked tankers from sanctions is unlikely to ease active enforcement.",
+      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as attacks and competing transit controls continue. Qatar’s accusation that Iran struck the LNG carrier Umm Slal, after several tankers were reported hit by mines or projectiles, broadens the threat to gas shipping and makes a rapid normalization of insurance and routing conditions unlikely.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "The United States will continue enforcing its blockade while Iran attempts to counter it and maintains restrictions on passage.",
@@ -2576,6 +2604,14 @@
         {
           "label": "US removes inactive Iran-linked tankers from sanctions list",
           "url": "https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135"
+        },
+        {
+          "label": "UKMTO warning on projectile strike in the Strait",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_236_26.pdf?rev=f370d8a7622743068723932ec1a9bda1"
+        },
+        {
+          "label": "Qatar accuses Iran of striking the LNG carrier Umm Slal",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
         }
       ]
     }
