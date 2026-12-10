@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-09",
-      "mentions": 44,
+      "lastSeen": "2026-12-10",
+      "mentions": 45,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-08",
-      "mentions": 26,
+      "lastSeen": "2026-12-10",
+      "mentions": 27,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-09",
-      "mentions": 58,
+      "lastSeen": "2026-12-10",
+      "mentions": 59,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -179,16 +179,16 @@
     },
     "North-Korea.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-26",
-      "mentions": 12,
+      "lastSeen": "2026-12-10",
+      "mentions": 13,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-07"
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-08",
-      "mentions": 30,
+      "lastSeen": "2026-12-10",
+      "mentions": 31,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-09",
-      "mentions": 52,
+      "lastSeen": "2026-12-10",
+      "mentions": 53,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,23 +251,23 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-09",
-      "mentions": 40,
+      "lastSeen": "2026-12-10",
+      "mentions": 41,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-07",
-      "mentions": 38,
+      "lastSeen": "2026-12-10",
+      "mentions": 39,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "mentions": 28,
       "attempts": 0,
       "lastAttempt": null,
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-09",
-      "mentions": 51,
+      "lastSeen": "2026-12-10",
+      "mentions": 52,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -419,8 +419,8 @@
     },
     "Swiss-Federal-Elections.md": {
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-08",
-      "mentions": 7,
+      "lastSeen": "2026-12-10",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-17"
@@ -475,8 +475,8 @@
     },
     "Global-Health.md": {
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-08",
-      "mentions": 7,
+      "lastSeen": "2026-12-10",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-01"
@@ -563,8 +563,8 @@
     },
     "Canada.md": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
-      "mentions": 1,
+      "lastSeen": "2026-12-10",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-28"
@@ -616,19 +616,27 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-09"
+    },
+    "Colombia.md": {
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-10"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-09",
-      "materiallyUpdated": "2026-12-09",
-      "validUntil": "2026-12-23",
-      "nextReview": "2026-12-12",
+      "reviewed": "2026-12-10",
+      "materiallyUpdated": "2026-12-10",
+      "validUntil": "2026-12-24",
+      "nextReview": "2026-12-13",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and pressure for enforceable safety rules. Anthropic’s restriction on AI-assisted cryptographic attacks and Microsoft’s call for mandatory frontier-model testing and cloud-customer screening indicate that providers are moving toward capability-specific limits while asking governments to make safeguards industry-wide.",
+      "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and coordinated responses to AI-assisted cyberattacks. Disruptions at major Australian companies and the White House meeting with banking and energy executives show governments moving toward national and international incident coordination, while providers continue to impose capability-specific safeguards.",
       "likelyDevelopments": [
         "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
         "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
@@ -1032,19 +1040,27 @@
         {
           "label": "Microsoft calls for mandatory advanced-AI safety testing",
           "url": "https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/"
+        },
+        {
+          "label": "Australia calls for global response to AI-assisted cyberattacks",
+          "url": "https://www.reuters.com/world/asia-pacific/australia-calls-global-response-wave-ai-fuelled-hacks-2026-12-09/"
+        },
+        {
+          "label": "White House and executives discuss AI risks to critical infrastructure",
+          "url": "https://www.reuters.com/world/us/trump-meets-with-ai-advisers-corporate-executives-about-ai-powered-hacks-2026-12-09/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-08",
-      "materiallyUpdated": "2026-12-08",
-      "validUntil": "2026-12-15",
-      "nextReview": "2026-12-09",
+      "reviewed": "2026-12-10",
+      "materiallyUpdated": "2026-12-10",
+      "validUntil": "2026-12-17",
+      "nextReview": "2026-12-11",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukraine and the continuity of US support becomes entangled with Washington's budget dispute. A Pentagon contingency memo would halt Ukraine assistance and begin withdrawing some US forces from Europe during a government shutdown, increasing pressure on European governments to prepare for abrupt gaps in military support.",
+      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukraine, US officials warn against expecting a quick settlement and governments adapt their deployment rules. Ireland’s removal of a mandatory UN mandate for larger overseas troop deployments reflects pressure on European states to retain freedom of action when the Security Council is blocked.",
       "likelyDevelopments": [
         "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
         "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
@@ -1459,16 +1475,24 @@
         {
           "label": "Pentagon prepares Ukraine-support halt and European drawdown contingency",
           "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+        },
+        {
+          "label": "Ireland removes mandatory UN approval for overseas troop deployments",
+          "url": "https://www.rte.ie/news/2026/1209/1602309-triple-lock/"
+        },
+        {
+          "label": "Rubio warns the Ukraine war is not near resolution",
+          "url": "https://apnews.com/article/289ecbf8053921b677823c51bfa2fc21"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-09",
+      "reviewed": "2026-12-10",
       "materiallyUpdated": "2026-12-09",
-      "validUntil": "2026-12-16",
-      "nextReview": "2026-12-10",
+      "validUntil": "2026-12-17",
+      "nextReview": "2026-12-11",
       "horizon": "the next 30 days",
       "confidence": "medium",
       "assessment": "Russia is likely to continue high-intensity attacks on Ukrainian cities, energy and transport infrastructure while testing whether Ukraine and its partners can sustain another winter. The December 8 barrage used ballistic and cruise missiles plus nearly 100 drones, killed at least five people according to Ukraine and caused new power and civilian-infrastructure damage, while diplomatic contacts have yet to produce a broad ceasefire.",
@@ -1930,16 +1954,20 @@
         {
           "label": "Winter strikes and planned security talks",
           "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes"
+        },
+        {
+          "label": "Rubio warns the Ukraine war is not near resolution",
+          "url": "https://apnews.com/article/289ecbf8053921b677823c51bfa2fc21"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-09",
+      "reviewed": "2026-12-10",
       "materiallyUpdated": "2026-12-09",
-      "validUntil": "2026-12-16",
-      "nextReview": "2026-12-10",
+      "validUntil": "2026-12-17",
+      "nextReview": "2026-12-11",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "The US–Iran confrontation is likely to remain centred on blockade enforcement, maritime countermeasures and proxy attacks rather than a near-term settlement. Qatar’s accusation that Iran struck the LNG carrier Umm Slal shows that the danger is spreading beyond oil tankers to gas shipping and relations with Gulf states, increasing the risk of wider energy disruption.",
@@ -2349,6 +2377,10 @@
         {
           "label": "Qatar accuses Iran of striking the LNG carrier Umm Slal",
           "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
+        },
+        {
+          "label": "Rubio reiterates continued pressure on Iran",
+          "url": "https://apnews.com/article/a09eea90e676ed70409214d111648347"
         }
       ]
     },

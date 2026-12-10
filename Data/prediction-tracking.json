@@ -5199,6 +5199,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "pending",
+        "explanation": "The prediction deadline has not arrived and today’s verified coverage does not conclusively establish the in-window outcome; no additional tracking lookup was permitted or used.",
+        "additionalLookups": 0
       }
     }
   ]
