@@ -5205,6 +5205,20 @@
         "explanation": "The prediction deadline has not arrived and today’s verified coverage does not conclusively establish the in-window outcome; no additional tracking lookup was permitted or used.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-11:assessment:artificial-intelligence-2026-12-08-agent-interoperability",
+      "date": "2026-12-11",
+      "kind": "assessment",
+      "predictionId": "artificial-intelligence-2026-12-08-agent-interoperability",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
