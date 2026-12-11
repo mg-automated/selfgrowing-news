@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-10",
-      "mentions": 45,
+      "lastSeen": "2026-12-11",
+      "mentions": 46,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -75,8 +75,8 @@
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-07",
-      "mentions": 16,
+      "lastSeen": "2026-12-11",
+      "mentions": 17,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-10",
-      "mentions": 59,
+      "lastSeen": "2026-12-11",
+      "mentions": 60,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -179,32 +179,32 @@
     },
     "North-Korea.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-10",
-      "mentions": 13,
+      "lastSeen": "2026-12-11",
+      "mentions": 14,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-07"
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-10",
-      "mentions": 31,
+      "lastSeen": "2026-12-11",
+      "mentions": 32,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-07",
-      "mentions": 27,
+      "lastSeen": "2026-12-11",
+      "mentions": 28,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-07",
-      "mentions": 29,
+      "lastSeen": "2026-12-11",
+      "mentions": 30,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-10",
-      "mentions": 53,
+      "lastSeen": "2026-12-11",
+      "mentions": 54,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -243,8 +243,8 @@
     },
     "AI-Safety.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-09",
-      "mentions": 39,
+      "lastSeen": "2026-12-11",
+      "mentions": 40,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-10",
-      "mentions": 28,
+      "lastSeen": "2026-12-11",
+      "mentions": 29,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -307,8 +307,8 @@
     },
     "Swiss-Banking-Regulation.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-25",
-      "mentions": 8,
+      "lastSeen": "2026-12-11",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -355,8 +355,8 @@
     },
     "UBS.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-25",
-      "mentions": 6,
+      "lastSeen": "2026-12-11",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -395,8 +395,8 @@
     },
     "South-Korea.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-11-16",
-      "mentions": 7,
+      "lastSeen": "2026-12-11",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -451,8 +451,8 @@
     },
     "United-Kingdom.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-08",
-      "mentions": 8,
+      "lastSeen": "2026-12-11",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
@@ -563,8 +563,8 @@
     },
     "Canada.md": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-10",
-      "mentions": 2,
+      "lastSeen": "2026-12-11",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-28"
@@ -595,8 +595,8 @@
     },
     "International-Criminal-Court.md": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "mentions": 1,
+      "lastSeen": "2026-12-11",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-01"
@@ -624,23 +624,31 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-10"
+    },
+    "South-Sudan.md": {
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-11"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-10",
-      "materiallyUpdated": "2026-12-10",
-      "validUntil": "2026-12-24",
-      "nextReview": "2026-12-13",
+      "reviewed": "2026-12-11",
+      "materiallyUpdated": "2026-12-11",
+      "validUntil": "2026-12-25",
+      "nextReview": "2026-12-14",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment is likely to keep expanding alongside tighter controls on security-sensitive capabilities and coordinated responses to AI-assisted cyberattacks. Disruptions at major Australian companies and the White House meeting with banking and energy executives show governments moving toward national and international incident coordination, while providers continue to impose capability-specific safeguards.",
+      "assessment": "AI deployment is likely to keep expanding alongside stronger voluntary safety practices and tighter controls on security-sensitive capabilities. Britain's draft frontier-model standards create a concrete international reference point for intervention, development transparency and risk documentation ahead of G20 talks, while governments and operators continue coordinating against AI-assisted cyberattacks.",
       "likelyDevelopments": [
         "Frontier laboratories will face growing pressure to document safety evaluations and preserve review time before training or deploying more capable systems.",
+        "Governments will test whether the British draft principles can support shared frontier-AI practices despite different US and Chinese regulatory preferences.",
         "Technology providers will expand identity, anti-distillation and runtime controls to protect models and infrastructure.",
-        "Consumer AI products will increasingly use licensed or curated information sources to improve answer reliability.",
         "Regulators and critical-service operators will accelerate responses to AI-assisted cyber risks and concentration in cloud infrastructure."
       ],
       "upcomingEvents": [],
@@ -1048,19 +1056,27 @@
         {
           "label": "White House and executives discuss AI risks to critical infrastructure",
           "url": "https://www.reuters.com/world/us/trump-meets-with-ai-advisers-corporate-executives-about-ai-powered-hacks-2026-12-09/"
+        },
+        {
+          "label": "UK draft best practices for frontier AI development",
+          "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+        },
+        {
+          "label": "Britain publishes draft AI safety standards before G20 talks",
+          "url": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-10",
-      "materiallyUpdated": "2026-12-10",
-      "validUntil": "2026-12-17",
-      "nextReview": "2026-12-11",
+      "reviewed": "2026-12-11",
+      "materiallyUpdated": "2026-12-11",
+      "validUntil": "2026-12-18",
+      "nextReview": "2026-12-12",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukraine, US officials warn against expecting a quick settlement and governments adapt their deployment rules. Ireland’s removal of a mandatory UN mandate for larger overseas troop deployments reflects pressure on European states to retain freedom of action when the Security Council is blocked.",
+      "assessment": "European security risks are likely to remain acute as Russia sustains attacks on Ukraine and pressure around NATO's eastern flank grows. Ukraine's unverified warning that Russia is reinforcing Kaliningrad and preparing further destabilization operations adds to concern about hybrid activity, while the absence of a near-term settlement keeps demand for air defence and infrastructure protection high.",
       "likelyDevelopments": [
         "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
         "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
@@ -1483,6 +1499,10 @@
         {
           "label": "Rubio warns the Ukraine war is not near resolution",
           "url": "https://apnews.com/article/289ecbf8053921b677823c51bfa2fc21"
+        },
+        {
+          "label": "Zelenskyy warns of destabilization operations and Kaliningrad reinforcement",
+          "url": "https://apnews.com/article/7521281d02c9b62857019f89f89c70ca"
         }
       ]
     },
@@ -1964,10 +1984,10 @@
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-10",
+      "reviewed": "2026-12-11",
       "materiallyUpdated": "2026-12-09",
-      "validUntil": "2026-12-17",
-      "nextReview": "2026-12-11",
+      "validUntil": "2026-12-18",
+      "nextReview": "2026-12-12",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "The US–Iran confrontation is likely to remain centred on blockade enforcement, maritime countermeasures and proxy attacks rather than a near-term settlement. Qatar’s accusation that Iran struck the LNG carrier Umm Slal shows that the danger is spreading beyond oil tankers to gas shipping and relations with Gulf states, increasing the risk of wider energy disruption.",
@@ -2381,19 +2401,23 @@
         {
           "label": "Rubio reiterates continued pressure on Iran",
           "url": "https://apnews.com/article/a09eea90e676ed70409214d111648347"
+        },
+        {
+          "label": "Hormuz shipping slows as US-Iran talks stall",
+          "url": "https://www.gulf-times.com/article/731298/business/shipping-slows-through-strait-of-hormuz-after-tanker-attacks/amp"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-09",
-      "materiallyUpdated": "2026-12-09",
-      "validUntil": "2026-12-16",
-      "nextReview": "2026-12-10",
+      "reviewed": "2026-12-11",
+      "materiallyUpdated": "2026-12-11",
+      "validUntil": "2026-12-18",
+      "nextReview": "2026-12-12",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but dangerous and expensive as attacks and competing transit controls continue. Qatar’s accusation that Iran struck the LNG carrier Umm Slal, after several tankers were reported hit by mines or projectiles, broadens the threat to gas shipping and makes a rapid normalization of insurance and routing conditions unlikely.",
+      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but highly intermittent, dangerous and expensive as tanker attacks and competing transit controls continue. Kpler data showing only five commodity-vessel transits on Saturday and none on Sunday, against 31 the prior weekend, strengthens the case against a rapid normalization while US–Iran talks remain stalled.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "The United States will continue enforcing its blockade while Iran attempts to counter it and maintains restrictions on passage.",
@@ -2644,6 +2668,10 @@
         {
           "label": "Qatar accuses Iran of striking the LNG carrier Umm Slal",
           "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
+        },
+        {
+          "label": "Hormuz shipping slows sharply after tanker attacks",
+          "url": "https://www.gulf-times.com/article/731298/business/shipping-slows-through-strait-of-hormuz-after-tanker-attacks/amp"
         }
       ]
     }
