@@ -5224,6 +5224,20 @@
         "explanation": "The prediction deadline is 2026-12-22. Today's verified AI coverage concerns frontier-model safety standards and does not conclusively establish expanded support for a named agent-interoperability standard.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-12:assessment:artificial-intelligence-2026-12-08-agent-interoperability",
+      "date": "2026-12-12",
+      "kind": "assessment",
+      "predictionId": "artificial-intelligence-2026-12-08-agent-interoperability",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
