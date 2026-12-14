@@ -5375,6 +5375,34 @@
         "explanation": "Prediction recorded from existing verified Outlook research.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-14:assessment:ukraine-2026-12-13-prisoner-exchange",
+      "date": "2026-12-14",
+      "kind": "assessment",
+      "predictionId": "ukraine-2026-12-13-prisoner-exchange",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
+    },
+    {
+      "id": "2026-12-14:assessment:artificial-intelligence-2026-12-08-agent-interoperability",
+      "date": "2026-12-14",
+      "kind": "assessment",
+      "predictionId": "artificial-intelligence-2026-12-08-agent-interoperability",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
