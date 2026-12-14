@@ -5388,6 +5388,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "pending",
+        "explanation": "The exchange is scheduled for December 15–16; the deadline has not passed and today’s reporting does not conclusively establish the outcome. No additional lookup was permitted or used.",
+        "additionalLookups": 0
       }
     },
     {
@@ -5402,6 +5407,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "pending",
+        "explanation": "The prediction deadline is December 22 and today’s verified reporting does not conclusively establish the outcome. No additional lookup was permitted or used.",
+        "additionalLookups": 0
       }
     }
   ]
