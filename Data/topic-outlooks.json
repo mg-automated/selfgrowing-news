@@ -19,16 +19,16 @@
     },
     "Spain.md": {
       "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-30",
-      "mentions": 5,
+      "lastSeen": "2026-12-15",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-06"
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-13",
-      "mentions": 4,
+      "lastSeen": "2026-12-15",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-14",
-      "mentions": 49,
+      "lastSeen": "2026-12-15",
+      "mentions": 50,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-14",
-      "mentions": 29,
+      "lastSeen": "2026-12-15",
+      "mentions": 30,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-14",
-      "mentions": 63,
+      "lastSeen": "2026-12-15",
+      "mentions": 64,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -227,16 +227,16 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-14",
-      "mentions": 56,
+      "lastSeen": "2026-12-15",
+      "mentions": 57,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-14",
-      "mentions": 60,
+      "lastSeen": "2026-12-15",
+      "mentions": 61,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-14",
-      "mentions": 43,
+      "lastSeen": "2026-12-15",
+      "mentions": 44,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-14",
-      "mentions": 54,
+      "lastSeen": "2026-12-15",
+      "mentions": 55,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -323,16 +323,16 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-13",
-      "mentions": 16,
+      "lastSeen": "2026-12-15",
+      "mentions": 17,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
     },
     "Swiss-Direct-Democracy.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-06",
-      "mentions": 26,
+      "lastSeen": "2026-12-15",
+      "mentions": 27,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -347,8 +347,8 @@
     },
     "Swiss-Security-Policy.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
-      "mentions": 27,
+      "lastSeen": "2026-12-15",
+      "mentions": 28,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -363,16 +363,16 @@
     },
     "Venezuela.md": {
       "firstSeen": "2026-09-24",
-      "lastSeen": "2026-12-04",
-      "mentions": 6,
+      "lastSeen": "2026-12-15",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-14",
-      "mentions": 43,
+      "lastSeen": "2026-12-15",
+      "mentions": 44,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -427,8 +427,8 @@
     },
     "Space-Computing.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-05",
-      "mentions": 6,
+      "lastSeen": "2026-12-15",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-21"
@@ -443,8 +443,8 @@
     },
     "United-Kingdom.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-13",
-      "mentions": 10,
+      "lastSeen": "2026-12-15",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
@@ -630,18 +630,18 @@
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-13",
-      "materiallyUpdated": "2026-12-13",
-      "validUntil": "2026-12-27",
-      "nextReview": "2026-12-16",
+      "reviewed": "2026-12-15",
+      "materiallyUpdated": "2026-12-15",
+      "validUntil": "2026-12-29",
+      "nextReview": "2026-12-18",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment will keep expanding alongside stronger scrutiny of sensitive data, security capabilities and infrastructure reliability. The Character.AI bankruptcy dispute is likely to make consent and children's data central to AI asset sales, while AI-assisted attacks on public systems will increase pressure for stronger operational safeguards.",
+      "assessment": "AI deployment will keep expanding while regulators intervene more directly in platform access, safety and infrastructure controls. Britain’s order preserving rival AI-agent access to WhatsApp and US chip-access rules affecting Oracle contracts show that competition and national-security policy will increasingly shape which agents and computing capacity can reach users.",
       "likelyDevelopments": [
-        "Frontier laboratories will face growing pressure to document safety evaluations and restrict models with security-sensitive capabilities.",
-        "Governments will test whether the British draft principles can support shared frontier-AI practices despite different US and Chinese preferences.",
-        "Technology providers will expand identity, anti-distillation, cryptography and runtime controls to protect models and infrastructure.",
-        "Financing scrutiny will increase for neocloud and data-centre projects dependent on large equipment commitments and future customer demand."
+        "Competition authorities will scrutinize whether dominant platforms discriminate against third-party AI agents while promoting their own services.",
+        "Frontier laboratories and governments will continue negotiating safety evaluation, incident reporting and security standards.",
+        "Cloud providers will adjust contracts and overseas access arrangements to comply with tighter controls on advanced AI chips.",
+        "Investors will intensify scrutiny of data-centre financing, customer concentration and the conversion of large backlogs into cash flow."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -1076,35 +1076,38 @@
         {
           "label": "Maryland cyber emergency",
           "url": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/"
+        },
+        {
+          "label": "UK orders Meta to preserve rival AI-agent access to WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "label": "Oracle reports AI-cloud growth and backlog effects from chip-access rules",
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+        },
+        {
+          "label": "G20 leaders debate AI guardrails",
+          "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-14",
-      "materiallyUpdated": "2026-12-14",
-      "validUntil": "2026-12-21",
-      "nextReview": "2026-12-15",
+      "reviewed": "2026-12-15",
+      "materiallyUpdated": "2026-12-15",
+      "validUntil": "2026-12-22",
+      "nextReview": "2026-12-16",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute as Russia intensifies attacks on Ukrainian energy infrastructure and Black Sea shipping despite planned holiday pauses. Serbia's heightened defence-site security and the approaching EU sanctions decision reinforce expectations of sustained military, economic and infrastructure pressure rather than a near-term normalization.",
+      "assessment": "European security risks will remain acute even as Russia and Ukraine prepare three agreed holiday ceasefires. The EU’s 22nd sanctions package and the sharp G20 divisions over responsibility for the war point to sustained military, economic and diplomatic pressure, while the pauses will test whether limited agreements can support wider negotiations.",
       "likelyDevelopments": [
-        "Russia will sustain drone and missile attacks against Ukrainian cities, energy systems and transport links while Ukraine continues long-range strikes.",
-        "European and NATO governments will press for more air-defence support and protection of critical infrastructure.",
-        "Western allies will consider more coordinated boardings, flag enforcement and sanctions against Russia's shadow fleet.",
-        "Diplomatic contacts will continue, but reciprocal attacks and disputed security guarantees will keep escalation risk high."
+        "Russia and Ukraine will work through implementation details for the three holiday ceasefires while retaining military readiness.",
+        "European governments will move from political agreement to formal adoption and enforcement of the EU’s 22nd Russia sanctions package.",
+        "European and NATO governments will continue pressing for air-defence support and protection of energy, shipping and other critical infrastructure.",
+        "Violations or renewed attacks between the ceasefire windows could quickly weaken prospects for broader negotiations."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-14",
-          "reviewFrom": "2026-12-14",
-          "description": "EU foreign ministers are scheduled to consider formal adoption of the 22nd Russia sanctions package.",
-          "source": {
-            "label": "EU sanctions agreement",
-            "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
-          }
-        },
         {
           "date": "2026-12-15",
           "reviewFrom": "2026-12-15",
@@ -1112,6 +1115,15 @@
           "source": {
             "label": "Holiday ceasefires and prisoner exchange",
             "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "reviewFrom": "2026-12-24",
+          "description": "Russia and Ukraine have agreed to a full Western Christmas ceasefire from December 24 through December 25, including the front line and drone and missile strikes.",
+          "source": {
+            "label": "Russia and Ukraine confirm three holiday ceasefires",
+            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
           }
         },
         {
@@ -1576,35 +1588,38 @@
         {
           "label": "Serbia raises security after explosives-plant disaster",
           "url": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/"
+        },
+        {
+          "label": "EU agrees 22nd Russia sanctions package",
+          "url": "https://theprint.in/world/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/3126595/"
+        },
+        {
+          "label": "Western leaders press Russia at the G20",
+          "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+        },
+        {
+          "label": "Russia and Ukraine confirm three holiday ceasefires",
+          "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-14",
-      "materiallyUpdated": "2026-12-14",
-      "validUntil": "2026-12-21",
-      "nextReview": "2026-12-15",
+      "reviewed": "2026-12-15",
+      "materiallyUpdated": "2026-12-15",
+      "validUntil": "2026-12-22",
+      "nextReview": "2026-12-16",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to continue intensive strikes on Ukraine before and between the agreed holiday ceasefire windows while using attacks on energy infrastructure and Black Sea shipping to increase negotiating pressure. The planned prisoner exchange may still yield a humanitarian gain, but current military operations and incompatible security demands make a comprehensive settlement unlikely during the forecast period.",
+      "assessment": "Russia is likely to keep using military pressure and diplomacy in parallel while preparing three agreed holiday ceasefires. The EU’s 22nd sanctions package and criticism from Western leaders at the G20 will reinforce external pressure, but the limited pauses and planned prisoner exchange are more likely to produce humanitarian gains than a comprehensive settlement during the forecast period.",
       "likelyDevelopments": [
-        "Russia and Ukraine will prepare for a large prisoner exchange scheduled for December 15–16.",
-        "Both sides will negotiate implementation details for the December 31–January 2 and January 6–8 ceasefires while retaining military readiness.",
-        "Russian and Ukrainian long-range attacks may continue outside the agreed pauses, creating a risk that violations derail further talks.",
-        "The EU will move to formalize its 22nd sanctions package and maintain pressure on Russian finance, energy and shadow-fleet operations."
+        "Russia and Ukraine will prepare the scheduled 3,404-person prisoner exchange and negotiate operational details for the holiday ceasefires.",
+        "Military operations may continue between the agreed pauses, with violations creating a risk that later ceasefires or talks unravel.",
+        "The EU will formally adopt and begin applying its 22nd sanctions package against Russian finance, military industry and technology projects.",
+        "Moscow will continue arguing its case through summit diplomacy while resisting Western demands to end the war on Ukraine’s terms."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-14",
-          "reviewFrom": "2026-12-14",
-          "description": "EU foreign ministers are scheduled to consider formal adoption of the 22nd Russia sanctions package.",
-          "source": {
-            "label": "EU sanctions agreement",
-            "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
-          }
-        },
         {
           "date": "2026-12-15",
           "reviewFrom": "2026-12-15",
@@ -1612,6 +1627,15 @@
           "source": {
             "label": "Holiday ceasefires and prisoner exchange",
             "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "reviewFrom": "2026-12-24",
+          "description": "Russia and Ukraine have agreed to a full Western Christmas ceasefire from December 24 through December 25, including the front line and drone and missile strikes.",
+          "source": {
+            "label": "Russia and Ukraine confirm three holiday ceasefires",
+            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
           }
         },
         {
@@ -2104,6 +2128,18 @@
         {
           "label": "Russian attacks on Ukrainian infrastructure and cargo ships",
           "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
+        },
+        {
+          "label": "EU agrees 22nd Russia sanctions package",
+          "url": "https://theprint.in/world/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/3126595/"
+        },
+        {
+          "label": "Western leaders press Russia at the G20",
+          "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+        },
+        {
+          "label": "Russia and Ukraine confirm three holiday ceasefires",
+          "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
         }
       ]
     },
@@ -2816,29 +2852,20 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-14",
-      "materiallyUpdated": "2026-12-14",
-      "validUntil": "2026-12-21",
-      "nextReview": "2026-12-15",
+      "reviewed": "2026-12-15",
+      "materiallyUpdated": "2026-12-15",
+      "validUntil": "2026-12-22",
+      "nextReview": "2026-12-16",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will face stronger US pressure to negotiate while Russia intensifies attacks on its energy network, transport infrastructure and Black Sea shipping. Kyiv will seek European backing and prepare the announced prisoner exchange, but widespread winter blackouts and continuing military operations make a comprehensive settlement unlikely during the forecast period.",
+      "assessment": "Ukraine will use the agreed holiday ceasefires and planned prisoner exchange to seek humanitarian gains while resisting pressure for a settlement without credible security guarantees. European leaders’ support at the G20 strengthens Kyiv’s diplomatic position, but continuing attacks outside the pauses make a comprehensive agreement unlikely during the forecast period.",
       "likelyDevelopments": [
-        "Ukraine and Russia will prepare the scheduled 3,404-person prisoner exchange while disputing the terms of wider negotiations.",
-        "Kyiv will seek explicit European support before accepting any new venue or format for direct talks with Moscow.",
-        "Military operations will continue outside the narrow New Year and Orthodox Christmas ceasefire windows.",
-        "The United States will keep pressing for movement before and during G20 diplomacy, while European governments emphasize Ukrainian consent and security guarantees."
+        "Ukraine and Russia will prepare the scheduled 3,404-person prisoner exchange while finalizing military parameters for the holiday ceasefires.",
+        "Kyiv will seek European backing for security guarantees and insist that temporary pauses lead to wider negotiations rather than a return to attacks.",
+        "Military operations will continue outside the December 24–25, New Year and Orthodox Christmas ceasefire windows unless talks broaden unexpectedly.",
+        "The EU’s 22nd sanctions package will reinforce political support for Ukraine while US pressure for faster negotiations continues."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-14",
-          "reviewFrom": "2026-12-14",
-          "description": "EU foreign ministers are scheduled to consider formal adoption of the 22nd Russia sanctions package.",
-          "source": {
-            "label": "EU sanctions agreement",
-            "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
-          }
-        },
         {
           "date": "2026-12-15",
           "reviewFrom": "2026-12-15",
@@ -2846,6 +2873,15 @@
           "source": {
             "label": "Holiday ceasefires and prisoner exchange",
             "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "reviewFrom": "2026-12-24",
+          "description": "Russia and Ukraine have agreed to a full Western Christmas ceasefire from December 24 through December 25, including the front line and drone and missile strikes.",
+          "source": {
+            "label": "Russia and Ukraine confirm three holiday ceasefires",
+            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
           }
         },
         {
@@ -2890,6 +2926,18 @@
         {
           "label": "Zelenskyy details intensified Russian attacks",
           "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
+        },
+        {
+          "label": "EU agrees 22nd Russia sanctions package",
+          "url": "https://theprint.in/world/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/3126595/"
+        },
+        {
+          "label": "Western leaders press Russia at the G20",
+          "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+        },
+        {
+          "label": "Russia and Ukraine confirm three holiday ceasefires",
+          "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
         }
       ]
     }
