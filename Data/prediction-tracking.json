@@ -5451,6 +5451,34 @@
         "explanation": "The deadline is 2026-12-22. Today's verified AI reporting concerns platform access, infrastructure finance and G20 governance rather than a qualifying interoperability-standard announcement, and pre-deadline tracking lookups are prohibited.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-16:assessment:ukraine-2026-12-13-prisoner-exchange",
+      "date": "2026-12-16",
+      "kind": "assessment",
+      "predictionId": "ukraine-2026-12-13-prisoner-exchange",
+      "lookupLimit": 3,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
+    },
+    {
+      "id": "2026-12-16:assessment:artificial-intelligence-2026-12-08-agent-interoperability",
+      "date": "2026-12-16",
+      "kind": "assessment",
+      "predictionId": "artificial-intelligence-2026-12-08-agent-interoperability",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
