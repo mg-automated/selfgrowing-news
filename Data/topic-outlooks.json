@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-15",
-      "mentions": 50,
+      "lastSeen": "2026-12-16",
+      "mentions": 51,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-15",
-      "mentions": 30,
+      "lastSeen": "2026-12-16",
+      "mentions": 31,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-15",
-      "mentions": 64,
+      "lastSeen": "2026-12-16",
+      "mentions": 65,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -155,16 +155,16 @@
     },
     "Brazil.md": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-12",
-      "mentions": 9,
+      "lastSeen": "2026-12-16",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
     },
     "Swiss-Social-Policy.md": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-11-30",
-      "mentions": 18,
+      "lastSeen": "2026-12-16",
+      "mentions": 19,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -227,16 +227,16 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-15",
-      "mentions": 57,
+      "lastSeen": "2026-12-16",
+      "mentions": 58,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-15",
-      "mentions": 61,
+      "lastSeen": "2026-12-16",
+      "mentions": 62,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -259,8 +259,8 @@
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-14",
-      "mentions": 42,
+      "lastSeen": "2026-12-16",
+      "mentions": 43,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-15",
-      "mentions": 55,
+      "lastSeen": "2026-12-16",
+      "mentions": 56,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -331,16 +331,16 @@
     },
     "Swiss-Direct-Democracy.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-15",
-      "mentions": 27,
+      "lastSeen": "2026-12-16",
+      "mentions": 28,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Swiss-EU-Relations.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-12",
-      "mentions": 14,
+      "lastSeen": "2026-12-16",
+      "mentions": 15,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -371,8 +371,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-15",
-      "mentions": 44,
+      "lastSeen": "2026-12-16",
+      "mentions": 45,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -419,8 +419,8 @@
     },
     "Swiss-Integration-Policy.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-10-19",
-      "mentions": 2,
+      "lastSeen": "2026-12-16",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-19"
@@ -499,8 +499,8 @@
     },
     "Legal-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-13",
-      "mentions": 8,
+      "lastSeen": "2026-12-16",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-07"
@@ -555,8 +555,8 @@
     },
     "Canada.md": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11",
-      "mentions": 3,
+      "lastSeen": "2026-12-16",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-28"
@@ -630,18 +630,18 @@
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-15",
-      "materiallyUpdated": "2026-12-15",
-      "validUntil": "2026-12-29",
-      "nextReview": "2026-12-18",
+      "reviewed": "2026-12-16",
+      "materiallyUpdated": "2026-12-16",
+      "validUntil": "2026-12-30",
+      "nextReview": "2026-12-19",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment will keep expanding while regulators intervene more directly in platform access, safety and infrastructure controls. Britain’s order preserving rival AI-agent access to WhatsApp and US chip-access rules affecting Oracle contracts show that competition and national-security policy will increasingly shape which agents and computing capacity can reach users.",
+      "assessment": "AI deployment will keep expanding amid sharper disagreements over governance, platform access and infrastructure finance. The G20 exposed incompatible US, Chinese and European approaches to safeguards, while AI-assisted military recruitment, extended chip-payment terms and publisher licensing deals will intensify pressure for operational controls and clearer allocation of economic risk.",
       "likelyDevelopments": [
-        "Competition authorities will scrutinize whether dominant platforms discriminate against third-party AI agents while promoting their own services.",
-        "Frontier laboratories and governments will continue negotiating safety evaluation, incident reporting and security standards.",
-        "Cloud providers will adjust contracts and overseas access arrangements to comply with tighter controls on advanced AI chips.",
-        "Investors will intensify scrutiny of data-centre financing, customer concentration and the conversion of large backlogs into cash flow."
+        "Governments will pursue a mix of bilateral safeguards, regional rules and voluntary commitments rather than a single global AI regime.",
+        "AI companies will expand cross-platform threat intelligence and account controls after further evidence of coordinated model misuse.",
+        "Investors will scrutinize extended payment terms, customer concentration and cash conversion across the AI hardware and data-centre supply chain.",
+        "Publishers and AI developers will continue combining licensing negotiations with litigation over training and product use of protected content."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -1088,33 +1088,49 @@
         {
           "label": "G20 leaders debate AI guardrails",
           "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+        },
+        {
+          "label": "G20 powers split over global AI rules",
+          "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+        },
+        {
+          "label": "AI companies uncover deceptive Russian military recruitment campaign",
+          "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+        },
+        {
+          "label": "Nvidia reportedly gives Amazon extended payment terms for AI chips",
+          "url": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15/"
+        },
+        {
+          "label": "New York Times expands AI content agreement with Google",
+          "url": "https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-15",
-      "materiallyUpdated": "2026-12-15",
-      "validUntil": "2026-12-22",
-      "nextReview": "2026-12-16",
+      "reviewed": "2026-12-16",
+      "materiallyUpdated": "2026-12-16",
+      "validUntil": "2026-12-23",
+      "nextReview": "2026-12-17",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute even as Russia and Ukraine prepare three agreed holiday ceasefires. The EU’s 22nd sanctions package and the sharp G20 divisions over responsibility for the war point to sustained military, economic and diplomatic pressure, while the pauses will test whether limited agreements can support wider negotiations.",
+      "assessment": "European security risks will remain acute despite the first day of the largest planned Russia–Ukraine prisoner exchange. A deadly Russian missile strike on Kyiv during the exchange shows that humanitarian cooperation is advancing without a broader de-escalation, while the three scheduled holiday ceasefires remain fragile tests of whether limited agreements can support wider negotiations.",
       "likelyDevelopments": [
-        "Russia and Ukraine will work through implementation details for the three holiday ceasefires while retaining military readiness.",
-        "European governments will move from political agreement to formal adoption and enforcement of the EU’s 22nd Russia sanctions package.",
-        "European and NATO governments will continue pressing for air-defence support and protection of energy, shipping and other critical infrastructure.",
-        "Violations or renewed attacks between the ceasefire windows could quickly weaken prospects for broader negotiations."
+        "Russia and Ukraine will seek to complete the second day of the prisoner exchange and announce a final total.",
+        "Military operations will continue outside the scheduled holiday pauses, with attacks on cities and infrastructure threatening political confidence.",
+        "European governments will press for air-defence support, sanctions enforcement and credible security guarantees for Ukraine.",
+        "Implementation and monitoring disputes will determine whether the three holiday ceasefires create momentum or quickly unravel."
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-15",
-          "reviewFrom": "2026-12-15",
-          "description": "Russia and Ukraine are scheduled to conduct a 3,404-person prisoner exchange on December 15–16.",
+          "date": "2026-12-16",
+          "reviewFrom": "2026-12-16",
+          "description": "Russia and Ukraine are scheduled to complete the second day of their US-brokered prisoner exchange, with the final total to be announced.",
           "source": {
-            "label": "Holiday ceasefires and prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            "label": "First day of major Russia–Ukraine prisoner exchange",
+            "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
           }
         },
         {
@@ -1600,33 +1616,45 @@
         {
           "label": "Russia and Ukraine confirm three holiday ceasefires",
           "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+        },
+        {
+          "label": "First day of major Russia–Ukraine prisoner exchange",
+          "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+        },
+        {
+          "label": "Russian missile strike kills seven in Kyiv during prisoner exchange",
+          "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+        },
+        {
+          "label": "AI companies uncover deceptive Russian military recruitment campaign",
+          "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-15",
-      "materiallyUpdated": "2026-12-15",
-      "validUntil": "2026-12-22",
-      "nextReview": "2026-12-16",
+      "reviewed": "2026-12-16",
+      "materiallyUpdated": "2026-12-16",
+      "validUntil": "2026-12-23",
+      "nextReview": "2026-12-17",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to keep using military pressure and diplomacy in parallel while preparing three agreed holiday ceasefires. The EU’s 22nd sanctions package and criticism from Western leaders at the G20 will reinforce external pressure, but the limited pauses and planned prisoner exchange are more likely to produce humanitarian gains than a comprehensive settlement during the forecast period.",
+      "assessment": "Russia is likely to continue combining limited humanitarian cooperation with military pressure. The first 1,000 prisoners were exchanged while Russian missiles killed civilians in Kyiv, indicating that the planned exchange and holiday ceasefires are unlikely by themselves to produce a comprehensive settlement during the forecast period.",
       "likelyDevelopments": [
-        "Russia and Ukraine will prepare the scheduled 3,404-person prisoner exchange and negotiate operational details for the holiday ceasefires.",
-        "Military operations may continue between the agreed pauses, with violations creating a risk that later ceasefires or talks unravel.",
-        "The EU will formally adopt and begin applying its 22nd sanctions package against Russian finance, military industry and technology projects.",
-        "Moscow will continue arguing its case through summit diplomacy while resisting Western demands to end the war on Ukraine’s terms."
+        "Russia and Ukraine will attempt to complete the second day of the planned prisoner exchange and confirm the final number returned.",
+        "Russian strikes may continue between the agreed ceasefire windows while Moscow uses the exchanges as evidence that limited agreements remain possible.",
+        "The EU will move from political agreement toward applying its 22nd sanctions package against Russian finance, industry and technology projects.",
+        "Evidence about AI-assisted foreign recruitment will increase scrutiny of Russia’s military manpower networks and online influence operations."
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-15",
-          "reviewFrom": "2026-12-15",
-          "description": "Russia and Ukraine are scheduled to conduct a 3,404-person prisoner exchange on December 15–16.",
+          "date": "2026-12-16",
+          "reviewFrom": "2026-12-16",
+          "description": "Russia and Ukraine are scheduled to complete the second day of their US-brokered prisoner exchange, with the final total to be announced.",
           "source": {
-            "label": "Holiday ceasefires and prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            "label": "First day of major Russia–Ukraine prisoner exchange",
+            "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
           }
         },
         {
@@ -2140,6 +2168,18 @@
         {
           "label": "Russia and Ukraine confirm three holiday ceasefires",
           "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+        },
+        {
+          "label": "First day of major Russia–Ukraine prisoner exchange",
+          "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+        },
+        {
+          "label": "Russian missile strike kills seven in Kyiv during prisoner exchange",
+          "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+        },
+        {
+          "label": "AI companies uncover deceptive Russian military recruitment campaign",
+          "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
         }
       ]
     },
@@ -2852,27 +2892,27 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-15",
-      "materiallyUpdated": "2026-12-15",
-      "validUntil": "2026-12-22",
-      "nextReview": "2026-12-16",
+      "reviewed": "2026-12-16",
+      "materiallyUpdated": "2026-12-16",
+      "validUntil": "2026-12-23",
+      "nextReview": "2026-12-17",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will use the agreed holiday ceasefires and planned prisoner exchange to seek humanitarian gains while resisting pressure for a settlement without credible security guarantees. European leaders’ support at the G20 strengthens Kyiv’s diplomatic position, but continuing attacks outside the pauses make a comprehensive agreement unlikely during the forecast period.",
+      "assessment": "Ukraine will continue pursuing humanitarian gains from the major prisoner exchange while arguing that Russian attacks demonstrate the need for enforceable security guarantees. The deadly Kyiv strike during the exchange reinforces expectations that fighting will continue outside the three scheduled holiday pauses and that a comprehensive settlement remains unlikely in the near term.",
       "likelyDevelopments": [
-        "Ukraine and Russia will prepare the scheduled 3,404-person prisoner exchange while finalizing military parameters for the holiday ceasefires.",
-        "Kyiv will seek European backing for security guarantees and insist that temporary pauses lead to wider negotiations rather than a return to attacks.",
+        "Ukraine and Russia will seek to complete the second day of the prisoner exchange and establish whether the announced 3,404-person total was reached.",
+        "Kyiv will emphasize the contrast between humanitarian cooperation and continuing Russian strikes when seeking European military and diplomatic support.",
         "Military operations will continue outside the December 24–25, New Year and Orthodox Christmas ceasefire windows unless talks broaden unexpectedly.",
-        "The EU’s 22nd sanctions package will reinforce political support for Ukraine while US pressure for faster negotiations continues."
+        "Operational details and alleged violations will determine whether the holiday pauses support further negotiations."
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-15",
-          "reviewFrom": "2026-12-15",
-          "description": "Russia and Ukraine are scheduled to conduct a 3,404-person prisoner exchange on December 15–16.",
+          "date": "2026-12-16",
+          "reviewFrom": "2026-12-16",
+          "description": "Russia and Ukraine are scheduled to complete the second day of their US-brokered prisoner exchange, with the final total to be announced.",
           "source": {
-            "label": "Holiday ceasefires and prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            "label": "First day of major Russia–Ukraine prisoner exchange",
+            "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
           }
         },
         {
@@ -2938,6 +2978,18 @@
         {
           "label": "Russia and Ukraine confirm three holiday ceasefires",
           "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+        },
+        {
+          "label": "First day of major Russia–Ukraine prisoner exchange",
+          "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+        },
+        {
+          "label": "Russian missile strike kills seven in Kyiv during prisoner exchange",
+          "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+        },
+        {
+          "label": "AI companies uncover deceptive Russian military recruitment campaign",
+          "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
         }
       ]
     }
