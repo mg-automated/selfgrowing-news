@@ -3413,6 +3413,18 @@
             "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
           }
         ]
+      },
+      "assessment": {
+        "assessed": "2026-12-17",
+        "evidenceThrough": "2026-12-16",
+        "result": "supported",
+        "explanation": "Reporting on December 16 described four further tanker explosions and fires and Iran's announcement of a new phase of traffic control. Although the Iranian claims were not independently verified and the United States said primary routes were clear, the reporting confirmed that transit remained unusually dangerous and contested through the full prediction window rather than returning to regular commercial passage.",
+        "sources": [
+          {
+            "label": "Iran reports four tanker fires and tighter traffic control",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+          }
+        ]
       }
     },
     {
@@ -3504,6 +3516,22 @@
           {
             "label": "EU sanctions agreement",
             "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+          }
+        ]
+      },
+      "assessment": {
+        "assessed": "2026-12-17",
+        "evidenceThrough": "2026-12-16",
+        "result": "not-supported",
+        "explanation": "The two-day exchange was completed, but reliable reporting counted just over 2,000 prisoners returned across both sides rather than the predicted 3,404. The original success condition required completion of the announced 3,404-person exchange in full by December 16, so the materially smaller completed total does not satisfy it.",
+        "sources": [
+          {
+            "label": "Ukraine and Russia complete second day of major prisoner exchange",
+            "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+          },
+          {
+            "label": "Associated Press tally after the second day",
+            "url": "https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724"
           }
         ]
       }
@@ -5502,6 +5530,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "assessed",
+        "explanation": "Reporting on December 16 described four further tanker explosions and fires and Iran's announcement of a new phase of traffic control. Although the Iranian claims were not independently verified and the United States said primary routes were clear, the reporting confirmed that transit remained unusually dangerous and contested through the full prediction window rather than returning to regular commercial passage.",
+        "additionalLookups": 0
       }
     },
     {
@@ -5516,6 +5549,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "assessed",
+        "explanation": "The two-day exchange was completed, but reliable reporting counted just over 2,000 prisoners returned across both sides rather than the predicted 3,404. The original success condition required completion of the announced 3,404-person exchange in full by December 16, so the materially smaller completed total does not satisfy it.",
+        "additionalLookups": 0
       }
     }
   ]
