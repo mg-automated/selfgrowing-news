@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-17",
-      "mentions": 52,
+      "lastSeen": "2026-12-18",
+      "mentions": 53,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,32 +83,32 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-17",
-      "mentions": 32,
+      "lastSeen": "2026-12-18",
+      "mentions": 33,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-17",
-      "mentions": 66,
+      "lastSeen": "2026-12-18",
+      "mentions": 67,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "Taiwan.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-05",
-      "mentions": 18,
+      "lastSeen": "2026-12-18",
+      "mentions": 19,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
     },
     "Defence-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-14",
-      "mentions": 24,
+      "lastSeen": "2026-12-18",
+      "mentions": 25,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -147,8 +147,8 @@
     },
     "OpenAI.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-08",
-      "mentions": 21,
+      "lastSeen": "2026-12-18",
+      "mentions": 22,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -211,8 +211,8 @@
     },
     "Red-Sea-Shipping.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-13",
-      "mentions": 21,
+      "lastSeen": "2026-12-18",
+      "mentions": 22,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -235,8 +235,8 @@
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-16",
-      "mentions": 62,
+      "lastSeen": "2026-12-18",
+      "mentions": 63,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-15",
-      "mentions": 44,
+      "lastSeen": "2026-12-18",
+      "mentions": 45,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-17",
-      "mentions": 57,
+      "lastSeen": "2026-12-18",
+      "mentions": 58,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -323,8 +323,8 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-17",
-      "mentions": 18,
+      "lastSeen": "2026-12-18",
+      "mentions": 19,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -347,8 +347,8 @@
     },
     "Swiss-Security-Policy.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-17",
-      "mentions": 29,
+      "lastSeen": "2026-12-18",
+      "mentions": 30,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -371,8 +371,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-17",
-      "mentions": 46,
+      "lastSeen": "2026-12-18",
+      "mentions": 47,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -395,8 +395,8 @@
     },
     "European-Migration.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-02",
-      "mentions": 10,
+      "lastSeen": "2026-12-18",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-12"
@@ -427,8 +427,8 @@
     },
     "Space-Computing.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-15",
-      "mentions": 7,
+      "lastSeen": "2026-12-18",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-21"
@@ -603,8 +603,8 @@
     },
     "Swiss-Judiciary.md": {
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
-      "mentions": 1,
+      "lastSeen": "2026-12-18",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-09"
@@ -624,6 +624,14 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-11"
+    },
+    "Rwanda.md": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-18"
     }
   },
   "outlooks": {
@@ -1110,27 +1118,27 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-17",
-      "materiallyUpdated": "2026-12-17",
-      "validUntil": "2026-12-24",
-      "nextReview": "2026-12-18",
+      "reviewed": "2026-12-18",
+      "materiallyUpdated": "2026-12-18",
+      "validUntil": "2026-12-25",
+      "nextReview": "2026-12-19",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute after Russia and Ukraine completed their largest prisoner exchange. The operation demonstrates capacity for narrow humanitarian agreements, but continuing attacks and unresolved peace terms mean the three scheduled holiday ceasefires remain fragile tests rather than evidence of a wider de-escalation.",
+      "assessment": "European security risks will remain acute despite the extension of three planned Russia–Ukraine holiday ceasefires to the Black Sea. The broader geographic scope could briefly reduce risks to commercial shipping, but the pauses remain conditional and limited while military operations and unresolved peace terms continue.",
       "likelyDevelopments": [
-        "Military operations will continue outside the scheduled holiday pauses, with attacks on cities and infrastructure threatening political confidence.",
-        "European governments will press for air-defence support, sanctions enforcement and credible security guarantees for Ukraine.",
-        "Implementation and monitoring disputes will determine whether the three holiday ceasefires create momentum or quickly unravel.",
-        "Further humanitarian exchanges remain possible even without agreement on territory or long-term security arrangements."
+        "Russia and Ukraine will prepare for a December 24–25 pause covering the land front and Black Sea while disputing compliance and monitoring.",
+        "Military operations will continue outside the scheduled holiday pauses, with attacks on cities, ports and infrastructure threatening political confidence.",
+        "European governments will press for air defence, sanctions enforcement and credible security guarantees for Ukraine.",
+        "Black Sea shipping conditions during the pauses will provide an early test of whether narrow agreements can support wider negotiations."
       ],
       "upcomingEvents": [
         {
           "date": "2026-12-24",
           "reviewFrom": "2026-12-24",
-          "description": "Russia and Ukraine have agreed to a full Western Christmas ceasefire from December 24 through December 25, including the front line and drone and missile strikes.",
+          "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
           "source": {
-            "label": "Russia and Ukraine confirm three holiday ceasefires",
-            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+            "label": "Holiday ceasefires extended to the Black Sea",
+            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
           }
         },
         {
@@ -1623,33 +1631,37 @@
         {
           "label": "Completed second day of major Russia–Ukraine prisoner exchange",
           "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+        },
+        {
+          "label": "Holiday ceasefires extended to the Black Sea",
+          "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-17",
-      "materiallyUpdated": "2026-12-17",
-      "validUntil": "2026-12-24",
-      "nextReview": "2026-12-18",
+      "reviewed": "2026-12-18",
+      "materiallyUpdated": "2026-12-18",
+      "validUntil": "2026-12-25",
+      "nextReview": "2026-12-19",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to continue combining limited humanitarian cooperation with military pressure. Completion of the two-day prisoner exchange shows that narrow agreements can be implemented, but continuing attacks and unresolved territorial demands make a comprehensive settlement unlikely during the forecast period.",
+      "assessment": "Russia is likely to continue combining narrow humanitarian and ceasefire arrangements with military pressure. Moscow’s statement that the three holiday pauses will cover the Black Sea broadens their potential effect, but its conditional warning of immediate retaliation and unresolved territorial demands make a comprehensive settlement unlikely during the forecast period.",
       "likelyDevelopments": [
-        "Russian strikes may continue between the agreed ceasefire windows while Moscow presents the completed exchange as evidence that limited agreements remain possible.",
-        "The EU will move from political agreement toward applying its 22nd sanctions package against Russian finance, industry and technology projects.",
-        "Implementation disputes will test the three scheduled holiday ceasefires.",
-        "Humanitarian negotiations may produce further exchanges without resolving the central security and territorial issues."
+        "Russia will prepare for the December 24–25 ceasefire on land and in the Black Sea while emphasizing that it will respond to alleged violations.",
+        "Russian strikes may continue between the agreed windows while Moscow presents the completed prisoner exchange as evidence that limited agreements remain possible.",
+        "The EU will continue applying sanctions and supporting Ukrainian security and accession goals.",
+        "Implementation disputes will determine whether the holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
         {
           "date": "2026-12-24",
           "reviewFrom": "2026-12-24",
-          "description": "Russia and Ukraine have agreed to a full Western Christmas ceasefire from December 24 through December 25, including the front line and drone and missile strikes.",
+          "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
           "source": {
-            "label": "Russia and Ukraine confirm three holiday ceasefires",
-            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+            "label": "Holiday ceasefires extended to the Black Sea",
+            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
           }
         },
         {
@@ -2170,24 +2182,28 @@
         {
           "label": "Completed second day of major Russia–Ukraine prisoner exchange",
           "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+        },
+        {
+          "label": "Holiday ceasefires extended to the Black Sea",
+          "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-17",
-      "materiallyUpdated": "2026-12-17",
-      "validUntil": "2026-12-24",
-      "nextReview": "2026-12-18",
+      "reviewed": "2026-12-18",
+      "materiallyUpdated": "2026-12-18",
+      "validUntil": "2026-12-25",
+      "nextReview": "2026-12-19",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US–Iran confrontation is likely to remain centred on military pressure, congressional disputes over war powers and dangerous competition over Strait of Hormuz transit rules. Iran’s report of four tanker explosions and a new phase of traffic control, alongside the US Senate deadlock over restrictions on the war, points to continued escalation risk rather than a near-term settlement.",
+      "assessment": "The US–Iran confrontation is likely to remain centred on military pressure and attacks on regional energy shipping rather than a near-term settlement. At least eight tankers were struck in a single day across the Middle East, the highest daily total of the war, showing that Iran is widening pressure beyond one transit route as the US oil blockade continues.",
       "likelyDevelopments": [
-        "The United States will continue enforcing military and trade pressure while Iran attempts to impose clearance requirements in the Strait of Hormuz.",
-        "Conflicting accounts of tanker and mine incidents will raise escalation risks and complicate commercial decisions.",
-        "Congressional efforts to constrain US offensive operations will remain difficult despite continued opposition to the war.",
-        "Mediators may explore limited nuclear and navigation arrangements, but a comprehensive settlement remains unlikely during the forecast period."
+        "The United States will continue its oil blockade while Iran attacks or threatens tankers and related infrastructure across a wider area.",
+        "Gulf states and shipping companies will rely on escorts, altered routes and ship-to-ship transfers despite rising risks.",
+        "Further attacks could prompt direct US or regional military responses and increase insurance and energy costs.",
+        "Mediators may explore limited navigation or nuclear arrangements, but a comprehensive settlement remains unlikely during the forecast period."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -2617,6 +2633,10 @@
         {
           "label": "US Senate talks stall over Iran war restrictions",
           "url": "https://www.reuters.com/world/top-us-senate-republican-sees-no-path-iran-war-restrictions-funding-talks-2026-12-16/"
+        },
+        {
+          "label": "Iran strikes at least eight oil tankers in one day",
+          "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
         }
       ]
     },
@@ -2894,36 +2914,27 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-16",
-      "materiallyUpdated": "2026-12-16",
-      "validUntil": "2026-12-23",
-      "nextReview": "2026-12-17",
+      "reviewed": "2026-12-18",
+      "materiallyUpdated": "2026-12-18",
+      "validUntil": "2026-12-25",
+      "nextReview": "2026-12-19",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will continue pursuing humanitarian gains from the major prisoner exchange while arguing that Russian attacks demonstrate the need for enforceable security guarantees. The deadly Kyiv strike during the exchange reinforces expectations that fighting will continue outside the three scheduled holiday pauses and that a comprehensive settlement remains unlikely in the near term.",
+      "assessment": "Ukraine will use the completed prisoner exchange and the extension of three planned holiday ceasefires to the Black Sea to pursue further limited humanitarian and maritime arrangements. The conditional nature of the pauses and continuing attacks mean fighting is still likely outside those windows and a comprehensive settlement remains unlikely in the near term.",
       "likelyDevelopments": [
-        "Ukraine and Russia will seek to complete the second day of the prisoner exchange and establish whether the announced 3,404-person total was reached.",
-        "Kyiv will emphasize the contrast between humanitarian cooperation and continuing Russian strikes when seeking European military and diplomatic support.",
-        "Military operations will continue outside the December 24–25, New Year and Orthodox Christmas ceasefire windows unless talks broaden unexpectedly.",
-        "Operational details and alleged violations will determine whether the holiday pauses support further negotiations."
+        "Kyiv will prepare for the December 24–25 ceasefire on land and in the Black Sea while seeking clear monitoring and reciprocal terms.",
+        "Military operations will continue outside the three holiday ceasefire windows unless negotiations broaden unexpectedly.",
+        "Ukraine will emphasize the need for enforceable security guarantees and continued European military support.",
+        "Further prisoner, civilian or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-16",
-          "reviewFrom": "2026-12-16",
-          "description": "Russia and Ukraine are scheduled to complete the second day of their US-brokered prisoner exchange, with the final total to be announced.",
-          "source": {
-            "label": "First day of major Russia–Ukraine prisoner exchange",
-            "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
-          }
-        },
-        {
           "date": "2026-12-24",
           "reviewFrom": "2026-12-24",
-          "description": "Russia and Ukraine have agreed to a full Western Christmas ceasefire from December 24 through December 25, including the front line and drone and missile strikes.",
+          "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
           "source": {
-            "label": "Russia and Ukraine confirm three holiday ceasefires",
-            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+            "label": "Holiday ceasefires extended to the Black Sea",
+            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
           }
         },
         {
@@ -2992,6 +3003,10 @@
         {
           "label": "AI companies uncover deceptive Russian military recruitment campaign",
           "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+        },
+        {
+          "label": "Holiday ceasefires extended to the Black Sea",
+          "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
         }
       ]
     }
