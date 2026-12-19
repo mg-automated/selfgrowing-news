@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-18",
-      "mentions": 53,
+      "lastSeen": "2026-12-19",
+      "mentions": 54,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -67,32 +67,32 @@
     },
     "Pacific-Security.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-12",
-      "mentions": 30,
+      "lastSeen": "2026-12-19",
+      "mentions": 31,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-14",
-      "mentions": 18,
+      "lastSeen": "2026-12-19",
+      "mentions": 19,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-18",
-      "mentions": 33,
+      "lastSeen": "2026-12-19",
+      "mentions": 34,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-18",
-      "mentions": 67,
+      "lastSeen": "2026-12-19",
+      "mentions": 68,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -147,8 +147,8 @@
     },
     "OpenAI.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-18",
-      "mentions": 22,
+      "lastSeen": "2026-12-19",
+      "mentions": 23,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-17",
-      "mentions": 33,
+      "lastSeen": "2026-12-19",
+      "mentions": 34,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,32 +227,32 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-17",
-      "mentions": 59,
+      "lastSeen": "2026-12-19",
+      "mentions": 60,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-18",
-      "mentions": 63,
+      "lastSeen": "2026-12-19",
+      "mentions": 64,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Safety.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-12",
-      "mentions": 41,
+      "lastSeen": "2026-12-19",
+      "mentions": 42,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-18",
-      "mentions": 45,
+      "lastSeen": "2026-12-19",
+      "mentions": 46,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-14",
-      "mentions": 30,
+      "lastSeen": "2026-12-19",
+      "mentions": 31,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-18",
-      "mentions": 58,
+      "lastSeen": "2026-12-19",
+      "mentions": 59,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -331,8 +331,8 @@
     },
     "Swiss-Direct-Democracy.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-17",
-      "mentions": 29,
+      "lastSeen": "2026-12-19",
+      "mentions": 30,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -347,8 +347,8 @@
     },
     "Swiss-Security-Policy.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-18",
-      "mentions": 30,
+      "lastSeen": "2026-12-19",
+      "mentions": 31,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -387,8 +387,8 @@
     },
     "South-Korea.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-11",
-      "mentions": 8,
+      "lastSeen": "2026-12-19",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -467,8 +467,8 @@
     },
     "Global-Health.md": {
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-10",
-      "mentions": 8,
+      "lastSeen": "2026-12-19",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-01"
@@ -632,33 +632,41 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-18"
+    },
+    "Huawei.md": {
+      "firstSeen": "2026-09-18",
+      "lastSeen": "2026-12-19",
+      "mentions": 2,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-19"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-16",
-      "materiallyUpdated": "2026-12-16",
-      "validUntil": "2026-12-30",
-      "nextReview": "2026-12-19",
+      "reviewed": "2026-12-19",
+      "materiallyUpdated": "2026-12-19",
+      "validUntil": "2027-01-02",
+      "nextReview": "2026-12-22",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment will keep expanding amid sharper disagreements over governance, platform access and infrastructure finance. The G20 exposed incompatible US, Chinese and European approaches to safeguards, while AI-assisted military recruitment, extended chip-payment terms and publisher licensing deals will intensify pressure for operational controls and clearer allocation of economic risk.",
+      "assessment": "AI deployment will keep expanding while operational oversight and infrastructure constraints become more visible. OpenAI’s finding that researchers often miss consequential choices made by coding agents strengthens the case for auditable agent logs and human review, while Huawei’s expansion target and Microsoft’s accelerated post-quantum transition show that memory supply and cryptographic migration will shape near-term deployment.",
       "likelyDevelopments": [
-        "Governments will pursue a mix of bilateral safeguards, regional rules and voluntary commitments rather than a single global AI regime.",
-        "AI companies will expand cross-platform threat intelligence and account controls after further evidence of coordinated model misuse.",
-        "Investors will scrutinize extended payment terms, customer concentration and cash conversion across the AI hardware and data-centre supply chain.",
-        "Publishers and AI developers will continue combining licensing negotiations with litigation over training and product use of protected content."
+        "AI laboratories will add stronger logging, disclosure and review mechanisms as agents make more experimental and engineering decisions.",
+        "Governments and companies will continue pursuing bilateral safeguards, regional rules and voluntary commitments rather than a single global AI regime.",
+        "High-bandwidth memory, advanced manufacturing and financing will remain constraints on rapid AI-infrastructure expansion.",
+        "Major software and cloud providers will accelerate post-quantum migration while assessing AI-assisted threats to current cryptography."
       ],
       "upcomingEvents": [],
       "changeSignals": [
-        "Publication of enforceable requirements or audit mechanisms under the US AI accord",
+        "Independent evidence that agent decisions can be reconstructed reliably from logs or monitoring systems",
         "A major safety or cybersecurity incident involving an autonomous AI agent",
         "Material changes to frontier-model release schedules or safety evaluations",
-        "Large new infrastructure commitments, cancellations or financing problems",
+        "Large new infrastructure commitments, cancellations, memory shortages or financing problems",
         "New binding AI legislation or standards in a major market",
-        "Independent evidence that text provenance or anti-distillation systems are reliable or easily defeated in ordinary use"
+        "A major provider advances or delays its timetable for post-quantum cryptography"
       ],
       "sources": [
         {
@@ -1112,24 +1120,36 @@
         {
           "label": "New York Times expands AI content agreement with Google",
           "url": "https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664"
+        },
+        {
+          "label": "OpenAI study of researcher visibility into Codex decisions",
+          "url": "https://www.reuters.com/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-2026-12-18/"
+        },
+        {
+          "label": "Huawei 2027 AI-chip target and memory constraints",
+          "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+        },
+        {
+          "label": "Microsoft accelerates post-quantum encryption transition",
+          "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-18",
-      "materiallyUpdated": "2026-12-18",
-      "validUntil": "2026-12-25",
-      "nextReview": "2026-12-19",
+      "reviewed": "2026-12-19",
+      "materiallyUpdated": "2026-12-19",
+      "validUntil": "2026-12-26",
+      "nextReview": "2026-12-20",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute despite the extension of three planned Russia–Ukraine holiday ceasefires to the Black Sea. The broader geographic scope could briefly reduce risks to commercial shipping, but the pauses remain conditional and limited while military operations and unresolved peace terms continue.",
+      "assessment": "European security risks will remain acute ahead of the three planned Russia–Ukraine holiday ceasefires. Drone strikes on three merchant ships near Romania’s Sulina Canal, Romanian airspace incursions and the cumulative attacks on 18 vessels since October show that Black Sea escalation is already affecting NATO territory and commercial routes; the scheduled pauses may briefly reduce risk but will face an immediate credibility test.",
       "likelyDevelopments": [
-        "Russia and Ukraine will prepare for a December 24–25 pause covering the land front and Black Sea while disputing compliance and monitoring.",
-        "Military operations will continue outside the scheduled holiday pauses, with attacks on cities, ports and infrastructure threatening political confidence.",
-        "European governments will press for air defence, sanctions enforcement and credible security guarantees for Ukraine.",
-        "Black Sea shipping conditions during the pauses will provide an early test of whether narrow agreements can support wider negotiations."
+        "Romania and other NATO members will strengthen monitoring and protection around Black Sea airspace, ports and commercial navigation.",
+        "Russia and Ukraine will prepare for the December 24–25 pause while disputing responsibility for maritime attacks and compliance mechanisms.",
+        "Military operations will continue outside the scheduled holiday pauses, with attacks on ships, cities and infrastructure threatening confidence.",
+        "European governments will press for air defence, sanctions enforcement and credible security guarantees for Ukraine."
       ],
       "upcomingEvents": [
         {
@@ -1635,23 +1655,27 @@
         {
           "label": "Holiday ceasefires extended to the Black Sea",
           "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+        },
+        {
+          "label": "Drone attacks strike three ships near Romania’s Sulina Canal",
+          "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-18",
-      "materiallyUpdated": "2026-12-18",
-      "validUntil": "2026-12-25",
-      "nextReview": "2026-12-19",
+      "reviewed": "2026-12-19",
+      "materiallyUpdated": "2026-12-19",
+      "validUntil": "2026-12-26",
+      "nextReview": "2026-12-20",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to continue combining narrow humanitarian and ceasefire arrangements with military pressure. Moscow’s statement that the three holiday pauses will cover the Black Sea broadens their potential effect, but its conditional warning of immediate retaliation and unresolved territorial demands make a comprehensive settlement unlikely during the forecast period.",
+      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while denying responsibility for attacks affecting neighbouring NATO states. Drone strikes on three ships near Romania’s Sulina Canal and Moscow’s separate accusation that Ukraine is escalating in the Black Sea make implementation of the December 24 pause more fragile and a comprehensive settlement unlikely during the forecast period.",
       "likelyDevelopments": [
-        "Russia will prepare for the December 24–25 ceasefire on land and in the Black Sea while emphasizing that it will respond to alleged violations.",
-        "Russian strikes may continue between the agreed windows while Moscow presents the completed prisoner exchange as evidence that limited agreements remain possible.",
-        "The EU will continue applying sanctions and supporting Ukrainian security and accession goals.",
+        "Moscow will prepare for the December 24–25 ceasefire while blaming Ukraine for Black Sea escalation and warning that it will respond to alleged violations.",
+        "Russian and Ukrainian operations may continue between agreed windows, including attacks affecting commercial shipping and export routes.",
+        "NATO states bordering the Black Sea will increase surveillance and protective measures after further airspace incursions.",
         "Implementation disputes will determine whether the holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
@@ -2186,6 +2210,14 @@
         {
           "label": "Holiday ceasefires extended to the Black Sea",
           "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+        },
+        {
+          "label": "Drone attacks strike three ships near Romania’s Sulina Canal",
+          "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+        },
+        {
+          "label": "Russia accuses Ukraine of escalating in the Black Sea",
+          "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/"
         }
       ]
     },
@@ -2914,17 +2946,17 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-18",
-      "materiallyUpdated": "2026-12-18",
-      "validUntil": "2026-12-25",
-      "nextReview": "2026-12-19",
+      "reviewed": "2026-12-19",
+      "materiallyUpdated": "2026-12-19",
+      "validUntil": "2026-12-26",
+      "nextReview": "2026-12-20",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will use the completed prisoner exchange and the extension of three planned holiday ceasefires to the Black Sea to pursue further limited humanitarian and maritime arrangements. The conditional nature of the pauses and continuing attacks mean fighting is still likely outside those windows and a comprehensive settlement remains unlikely in the near term.",
+      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires and pursue further humanitarian or maritime arrangements, but the Black Sea environment has deteriorated before the first pause. Drone strikes on ships near Romania’s Sulina Canal and competing Russian and Ukrainian accusations make monitoring and attribution central to whether the December 24 ceasefire holds; fighting remains likely outside the agreed windows.",
       "likelyDevelopments": [
-        "Kyiv will prepare for the December 24–25 ceasefire on land and in the Black Sea while seeking clear monitoring and reciprocal terms.",
-        "Military operations will continue outside the three holiday ceasefire windows unless negotiations broaden unexpectedly.",
-        "Ukraine will emphasize the need for enforceable security guarantees and continued European military support.",
+        "Kyiv will prepare for the December 24–25 ceasefire while seeking clear monitoring, reciprocal terms and protection for commercial shipping.",
+        "Military operations will continue outside the three holiday windows unless negotiations broaden unexpectedly.",
+        "Ukraine will reject Russian claims that its export corridor carries military cargo and emphasize threats to food shipments.",
         "Further prisoner, civilian or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
@@ -3007,6 +3039,14 @@
         {
           "label": "Holiday ceasefires extended to the Black Sea",
           "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+        },
+        {
+          "label": "Drone attacks strike three ships near Romania’s Sulina Canal",
+          "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+        },
+        {
+          "label": "Russia accuses Ukraine of escalating in the Black Sea",
+          "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/"
         }
       ]
     }
