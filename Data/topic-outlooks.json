@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-15",
-      "mentions": 5,
+      "lastSeen": "2026-12-20",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-19",
-      "mentions": 54,
+      "lastSeen": "2026-12-20",
+      "mentions": 55,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -67,8 +67,8 @@
     },
     "Pacific-Security.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-19",
-      "mentions": 31,
+      "lastSeen": "2026-12-20",
+      "mentions": 32,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -91,16 +91,16 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-19",
-      "mentions": 68,
+      "lastSeen": "2026-12-20",
+      "mentions": 69,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "Taiwan.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-18",
-      "mentions": 19,
+      "lastSeen": "2026-12-20",
+      "mentions": 20,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -179,32 +179,32 @@
     },
     "North-Korea.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-11",
-      "mentions": 14,
+      "lastSeen": "2026-12-20",
+      "mentions": 15,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-07"
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-19",
-      "mentions": 34,
+      "lastSeen": "2026-12-20",
+      "mentions": 35,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-14",
-      "mentions": 30,
+      "lastSeen": "2026-12-20",
+      "mentions": 31,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-13",
-      "mentions": 31,
+      "lastSeen": "2026-12-20",
+      "mentions": 32,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-19",
-      "mentions": 60,
+      "lastSeen": "2026-12-20",
+      "mentions": 61,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-19",
-      "mentions": 46,
+      "lastSeen": "2026-12-20",
+      "mentions": 47,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-19",
-      "mentions": 31,
+      "lastSeen": "2026-12-20",
+      "mentions": 32,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-19",
-      "mentions": 59,
+      "lastSeen": "2026-12-20",
+      "mentions": 60,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -640,6 +640,14 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-19"
+    },
+    "Syria.md": {
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-20"
     }
   },
   "outlooks": {
@@ -1138,18 +1146,18 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-19",
-      "materiallyUpdated": "2026-12-19",
-      "validUntil": "2026-12-26",
-      "nextReview": "2026-12-20",
+      "reviewed": "2026-12-20",
+      "materiallyUpdated": "2026-12-20",
+      "validUntil": "2026-12-27",
+      "nextReview": "2026-12-21",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute ahead of the three planned Russia–Ukraine holiday ceasefires. Drone strikes on three merchant ships near Romania’s Sulina Canal, Romanian airspace incursions and the cumulative attacks on 18 vessels since October show that Black Sea escalation is already affecting NATO territory and commercial routes; the scheduled pauses may briefly reduce risk but will face an immediate credibility test.",
+      "assessment": "European security risks will remain acute ahead of the three planned Russia–Ukraine holiday ceasefires. Romania’s president directly attributed the drone strikes on merchant ships near the Sulina Canal to Russia, moving the incident from suspected spillover toward an explicit NATO-state accusation; the scheduled Black Sea pause may briefly reduce risk but will face a severe credibility and attribution test.",
       "likelyDevelopments": [
         "Romania and other NATO members will strengthen monitoring and protection around Black Sea airspace, ports and commercial navigation.",
-        "Russia and Ukraine will prepare for the December 24–25 pause while disputing responsibility for maritime attacks and compliance mechanisms.",
-        "Military operations will continue outside the scheduled holiday pauses, with attacks on ships, cities and infrastructure threatening confidence.",
-        "European governments will press for air defence, sanctions enforcement and credible security guarantees for Ukraine."
+        "European allies will assess Romania’s attribution and consider coordinated diplomatic, defensive or sanctions responses.",
+        "Russia and Ukraine will prepare for the December 24–25 pause while disputing responsibility and compliance mechanisms.",
+        "Military operations will continue outside scheduled pauses, with attacks on ships, cities and infrastructure threatening confidence."
       ],
       "upcomingEvents": [
         {
@@ -1659,23 +1667,27 @@
         {
           "label": "Drone attacks strike three ships near Romania’s Sulina Canal",
           "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+        },
+        {
+          "label": "Romanian president attributes Black Sea ship attacks to Russia",
+          "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-19",
-      "materiallyUpdated": "2026-12-19",
-      "validUntil": "2026-12-26",
-      "nextReview": "2026-12-20",
+      "reviewed": "2026-12-20",
+      "materiallyUpdated": "2026-12-20",
+      "validUntil": "2026-12-27",
+      "nextReview": "2026-12-21",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while denying responsibility for attacks affecting neighbouring NATO states. Drone strikes on three ships near Romania’s Sulina Canal and Moscow’s separate accusation that Ukraine is escalating in the Black Sea make implementation of the December 24 pause more fragile and a comprehensive settlement unlikely during the forecast period.",
+      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while denying responsibility for attacks affecting neighbouring NATO states. Romania’s direct attribution of the Sulina Canal ship strikes to Russian drones sharpens the risk of a NATO response and makes implementation of the December 24 Black Sea pause more fragile; a comprehensive settlement remains unlikely during the forecast period.",
       "likelyDevelopments": [
-        "Moscow will prepare for the December 24–25 ceasefire while blaming Ukraine for Black Sea escalation and warning that it will respond to alleged violations.",
+        "Moscow will reject Romania’s attribution and continue blaming Ukraine for Black Sea escalation.",
         "Russian and Ukrainian operations may continue between agreed windows, including attacks affecting commercial shipping and export routes.",
-        "NATO states bordering the Black Sea will increase surveillance and protective measures after further airspace incursions.",
+        "NATO states bordering the Black Sea will increase surveillance and may coordinate new protective or diplomatic measures.",
         "Implementation disputes will determine whether the holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
@@ -2218,31 +2230,35 @@
         {
           "label": "Russia accuses Ukraine of escalating in the Black Sea",
           "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/"
+        },
+        {
+          "label": "Romanian president attributes Black Sea ship attacks to Russia",
+          "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-18",
-      "materiallyUpdated": "2026-12-18",
-      "validUntil": "2026-12-25",
-      "nextReview": "2026-12-19",
+      "reviewed": "2026-12-20",
+      "materiallyUpdated": "2026-12-20",
+      "validUntil": "2026-12-27",
+      "nextReview": "2026-12-21",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US–Iran confrontation is likely to remain centred on military pressure and attacks on regional energy shipping rather than a near-term settlement. At least eight tankers were struck in a single day across the Middle East, the highest daily total of the war, showing that Iran is widening pressure beyond one transit route as the US oil blockade continues.",
+      "assessment": "The US–Iran confrontation is likely to remain centred on military and economic pressure, with regional proxy attacks and growing congressional scrutiny adding new constraints. Planned Senate investigation of the war and incoming Democratic control of spending committees could challenge the administration from January, while renewed Houthi attacks on Saudi power infrastructure show that the conflict continues to widen across the region.",
       "likelyDevelopments": [
-        "The United States will continue its oil blockade while Iran attacks or threatens tankers and related infrastructure across a wider area.",
-        "Gulf states and shipping companies will rely on escorts, altered routes and ship-to-ship transfers despite rising risks.",
-        "Further attacks could prompt direct US or regional military responses and increase insurance and energy costs.",
+        "The United States will continue military and oil pressure while preparing for congressional hearings on the war’s origins and strategy.",
+        "Iran-aligned groups will continue attacks or threats against energy, shipping and power infrastructure across the region.",
+        "Incoming congressional committee chairs will seek testimony and use spending negotiations to press for changes in Iran policy.",
         "Mediators may explore limited navigation or nuclear arrangements, but a comprehensive settlement remains unlikely during the forecast period."
       ],
       "upcomingEvents": [],
       "changeSignals": [
-        "A verified agreement on sequencing the reopening of the Strait and easing US pressure",
+        "A verified agreement on sequencing navigation, sanctions relief or military de-escalation",
         "Any Iranian willingness to include nuclear limits in negotiations",
-        "Changes in Chinese economic or diplomatic support for Tehran",
-        "A sustained increase, geographical expansion or decrease in attacks affecting Gulf shipping",
+        "Concrete Senate hearing dates, subpoenas or Iran-war funding restrictions",
+        "A sustained increase, geographical expansion or decrease in attacks by Iran or aligned groups",
         "New sanctions, blockades or direct military action"
       ],
       "sources": [
@@ -2669,6 +2685,14 @@
         {
           "label": "Iran strikes at least eight oil tankers in one day",
           "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+        },
+        {
+          "label": "Incoming Senate Foreign Relations chair plans Iran war inquiry",
+          "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+        },
+        {
+          "label": "Houthis report attacks on Saudi power stations",
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
         }
       ]
     },
@@ -2946,17 +2970,17 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-19",
-      "materiallyUpdated": "2026-12-19",
-      "validUntil": "2026-12-26",
-      "nextReview": "2026-12-20",
+      "reviewed": "2026-12-20",
+      "materiallyUpdated": "2026-12-20",
+      "validUntil": "2026-12-27",
+      "nextReview": "2026-12-21",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires and pursue further humanitarian or maritime arrangements, but the Black Sea environment has deteriorated before the first pause. Drone strikes on ships near Romania’s Sulina Canal and competing Russian and Ukrainian accusations make monitoring and attribution central to whether the December 24 ceasefire holds; fighting remains likely outside the agreed windows.",
+      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires and pursue further humanitarian or maritime arrangements, but the Black Sea environment has deteriorated before the first pause. Romania’s attribution of the Sulina Canal ship attacks to Russia supports Kyiv’s account of the maritime threat while increasing the risk of NATO involvement; monitoring and reciprocal compliance will determine whether the December 24 ceasefire holds.",
       "likelyDevelopments": [
-        "Kyiv will prepare for the December 24–25 ceasefire while seeking clear monitoring, reciprocal terms and protection for commercial shipping.",
+        "Kyiv will prepare for the December 24–25 ceasefire while seeking monitoring, reciprocal terms and protection for commercial shipping.",
+        "Ukraine will cite Romania’s attribution in pressing NATO partners for stronger Black Sea air and maritime protection.",
         "Military operations will continue outside the three holiday windows unless negotiations broaden unexpectedly.",
-        "Ukraine will reject Russian claims that its export corridor carries military cargo and emphasize threats to food shipments.",
         "Further prisoner, civilian or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
@@ -3047,6 +3071,10 @@
         {
           "label": "Russia accuses Ukraine of escalating in the Black Sea",
           "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/"
+        },
+        {
+          "label": "Romanian president attributes Black Sea ship attacks to Russia",
+          "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
         }
       ]
     }

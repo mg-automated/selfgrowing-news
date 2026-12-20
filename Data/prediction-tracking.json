@@ -3535,6 +3535,587 @@
           }
         ]
       }
+    },
+    {
+      "id": "russia-2026-12-20-black-sea-protection-response",
+      "kind": "event",
+      "topicFile": "Russia.md",
+      "created": "2026-12-20",
+      "deadline": "2026-12-27",
+      "statement": "NATO or at least one NATO member bordering the Black Sea will publicly announce an additional protective, surveillance or coordinated-response measure related to Black Sea airspace or commercial shipping by 27 December 2026.",
+      "successCondition": "An official NATO, Romanian, Bulgarian or Turkish announcement by the deadline confirms a new or expanded military, surveillance, air-defence, maritime-protection or coordinated diplomatic measure explicitly linked to the recent Black Sea ship attacks or related airspace incursions.",
+      "failureCondition": "Targeted verification after the full window finds no qualifying official announcement by NATO or a Black Sea NATO member.",
+      "partialCondition": "NATO or a Black Sea NATO member officially confirms consultations or a formal review of protective measures by the deadline but does not announce a new or expanded measure.",
+      "confidence": "medium",
+      "sources": [
+        {
+          "label": "Romanian president attributes Black Sea ship attacks to Russia",
+          "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+        }
+      ],
+      "outlookSnapshot": {
+        "topic": "Topics/Russia.md",
+        "volatility": "high",
+        "reviewed": "2026-12-20",
+        "materiallyUpdated": "2026-12-20",
+        "validUntil": "2026-12-27",
+        "nextReview": "2026-12-21",
+        "horizon": "the next 30 days",
+        "confidence": "medium",
+        "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while denying responsibility for attacks affecting neighbouring NATO states. Romania’s direct attribution of the Sulina Canal ship strikes to Russian drones sharpens the risk of a NATO response and makes implementation of the December 24 Black Sea pause more fragile; a comprehensive settlement remains unlikely during the forecast period.",
+        "likelyDevelopments": [
+          "Moscow will reject Romania’s attribution and continue blaming Ukraine for Black Sea escalation.",
+          "Russian and Ukrainian operations may continue between agreed windows, including attacks affecting commercial shipping and export routes.",
+          "NATO states bordering the Black Sea will increase surveillance and may coordinate new protective or diplomatic measures.",
+          "Implementation disputes will determine whether the holiday pauses lead to further maritime or humanitarian arrangements."
+        ],
+        "upcomingEvents": [
+          {
+            "date": "2026-12-24",
+            "reviewFrom": "2026-12-24",
+            "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
+            "source": {
+              "label": "Holiday ceasefires extended to the Black Sea",
+              "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+            }
+          },
+          {
+            "date": "2026-12-31",
+            "reviewFrom": "2026-12-31",
+            "description": "Russia and Ukraine have agreed to a New Year ceasefire through January 2.",
+            "source": {
+              "label": "Holiday ceasefires and prisoner exchange",
+              "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            }
+          },
+          {
+            "date": "2027-01-06",
+            "reviewFrom": "2027-01-06",
+            "description": "Russia and Ukraine have agreed to an Orthodox Christmas ceasefire through January 8.",
+            "source": {
+              "label": "Holiday ceasefires and prisoner exchange",
+              "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+            }
+          }
+        ],
+        "changeSignals": [
+          "Russian acceptance of talks on a Black Sea or energy-infrastructure truce",
+          "A substantial reduction or increase in long-range attacks on Ukrainian cities",
+          "New EU sanctions or military-support commitments",
+          "Confirmed escalation involving Russian or NATO aircraft, airspace or infrastructure",
+          "Evidence that post-election domestic pressure is affecting Kremlin policy"
+        ],
+        "sources": [
+          {
+            "label": "Russian parliamentary election coverage",
+            "url": "https://apnews.com/article/russia-election-parliament-duma-putin-ukraine-6f3df3716cbcf8c96711b688762b450b"
+          },
+          {
+            "label": "Black Sea truce proposal",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-ukraine-ready-maritime-truce-puts-onus-russia-respond-2026-09-23/"
+          },
+          {
+            "label": "European warnings about hybrid operations",
+            "url": "https://www.reuters.com/business/aerospace-defense/europeans-warn-rising-russian-sabotage-see-no-imminent-nato-attack-2026-09-23/"
+          },
+          {
+            "label": "Russia–Germany foreign-minister talks",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/26/at-un-russia-and-germany-s-top-diplomats-hold-first-talks-since-2022"
+          },
+          {
+            "label": "Russian strikes on Ukrainian cities and communications",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/27/russia-says-it-struck-military-infrastructure-vessels-in-ukraine"
+          },
+          {
+            "label": "Russian pressure on European corporate assets",
+            "url": "https://www.reuters.com/world/europe/let-them-be-scared-moscow-sends-eu-message-with-widening-corporate-crackdown-2026-09-29/"
+          },
+          {
+            "label": "Latest Russian strikes on Kyiv",
+            "url": "https://www.reuters.com/world/europe/russian-air-strikes-kill-one-injure-five-around-kyiv-officials-say-2026-09-30/"
+          },
+          {
+            "label": "Russian warning over Kaliningrad and European arms factories",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-war-strikes-zelenskyy-putin-poland-romania-macron-sanchez-spain-europe-latest-news-updates-2026-09-30/"
+          },
+          {
+            "label": "Putin's Valdai remarks on escalation and Black Sea strikes",
+            "url": "https://www.reuters.com/world/europe/putin-says-world-is-living-through-dangerous-moment-warns-west-not-escalate-2026-10-01/"
+          },
+          {
+            "label": "Russian strikes on Kyiv bridges",
+            "url": "https://www.reuters.com/world/europe/bridge-across-dnipro-river-kyiv-hit-during-russian-attack-mayor-says-2026-10-03/"
+          },
+          {
+            "label": "German military and energy support for Ukraine",
+            "url": "https://www.reuters.com/world/europe/germanys-merz-arrives-kyiv-finalize-drone-deal-release-aid-2026-10-04/"
+          },
+          {
+            "label": "Ukraine plans increased strikes on Russian refineries",
+            "url": "https://www.reuters.com/business/aerospace-defense/ukraine-will-hit-russian-refineries-response-moscows-new-doctrine-airstrikes-2026-10-03/"
+          },
+          {
+            "label": "Russian strikes on Black Sea cargo vessels",
+            "url": "https://www.reuters.com/world/europe/russia-says-it-struck-two-ukrainian-cargo-vessels-black-sea-2026-10-05/"
+          },
+          {
+            "label": "Russian strikes on Odesa port infrastructure",
+            "url": "https://www.reuters.com/world/europe/russian-air-strikes-targeted-port-infrastructure-ukraines-odesa-region-governor-2026-10-05/"
+          },
+          {
+            "label": "EU warning on Russian hybrid attacks",
+            "url": "https://www.reuters.com/world/russia-puts-lives-risk-across-europe-with-hybrid-attacks-kallas-says-2026-10-05/"
+          },
+          {
+            "label": "Large Ukrainian drone attack on the Moscow region",
+            "url": "https://www.reuters.com/world/europe/ukrainian-drones-kill-two-moscow-region-injure-nine-more-governor-says-2026-10-06/"
+          },
+          {
+            "label": "Drone attacks on commercial ships in Bulgaria's economic zone",
+            "url": "https://www.reuters.com/world/drones-strike-two-ships-bulgarias-black-sea-zone-president-2026-10-06/"
+          },
+          {
+            "label": "Ukraine warns of a possible large Russian attack",
+            "url": "https://www.reuters.com/world/ukraines-zelenskiy-says-intelligence-shows-russia-is-preparing-massive-attack-2026-10-06/"
+          },
+          {
+            "label": "Large Russian missile and drone barrage across Ukraine",
+            "url": "https://www.reuters.com/world/europe/russia-strikes-ukraines-kyiv-fresh-wave-attacks-2026-10-07/"
+          },
+          {
+            "label": "EU envoys approve new Russia sanctions listings",
+            "url": "https://www.reuters.com/business/aerospace-defense/eu-envoys-approve-new-russia-sanctions-listings-diplomats-say-2026-10-07/"
+          },
+          {
+            "label": "Russian attacks kill 78 people across Ukraine in two days",
+            "url": "https://www.reuters.com/world/europe/russian-bomb-kills-12-street-east-ukraine-stronghold-2026-10-08/"
+          },
+          {
+            "label": "British sanctions on Russia's shadow fleet and financial channels",
+            "url": "https://www.reuters.com/world/uk/uk-announces-new-round-russia-sanctions-targeting-financial-services-shadow-2026-10-08/"
+          },
+          {
+            "label": "US–Russian discussions about investment in Nord Stream",
+            "url": "https://www.reuters.com/business/energy/us-russia-explore-gas-sale-europe-amid-ukraine-war-say-sources-2026-10-08/"
+          },
+          {
+            "label": "US, Ukrainian and European talks on a unified peace proposal",
+            "url": "https://www.reuters.com/world/europe/us-ukraine-european-negotiators-meet-miami-trump-announces-diesel-deal-with-2026-10-10/"
+          },
+          {
+            "label": "Putin downplays an immediate resumption of talks",
+            "url": "https://www.reuters.com/world/europe/kremlin-says-putin-phone-call-with-trump-downplays-immediate-ukraine-talks-2026-10-09/"
+          },
+          {
+            "label": "US–Ukrainian dispute after the Zaporizhzhia strike",
+            "url": "https://www.reuters.com/business/aerospace-defense/russian-attack-ukraines-zaporizhzhia-kills-seven-governor-says-2026-10-10/"
+          },
+          {
+            "label": "European responses to US diesel agreement",
+            "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-diesel-228ccf74b2848c1ff0ac23f038b37512"
+          },
+          {
+            "label": "Unconfirmed Russia–Ukraine energy ceasefire announcement",
+            "url": "https://www.reuters.com/world/europe/ukraine-will-halt-strikes-refineries-if-russia-stops-energy-attacks-zelenskiy-2026-10-11/"
+          },
+          {
+            "label": "Drone attacks disrupt three Yandex data centres",
+            "url": "https://www.reuters.com/world/europe/russias-yandex-says-data-centre-vladimir-area-shut-down-after-drone-attack-2026-10-11/"
+          },
+          {
+            "label": "Disclosed terms of US–Russia diesel diplomacy",
+            "url": "https://www.reuters.com/business/energy/us-hopes-diesel-deal-can-soften-moscow-peace-talks-sources-say-2026-10-12/"
+          },
+          {
+            "label": "NATO commander's deterrence warning",
+            "url": "https://www.reuters.com/world/nato-general-sets-out-tough-military-response-any-foolish-russian-attack-2026-10-12/"
+          },
+          {
+            "label": "German and Czech warnings about Russian hybrid operations",
+            "url": "https://www.reuters.com/world/germany-faces-shadow-war-that-goes-beyond-cold-war-threats-interior-minister-2026-10-12/"
+          },
+          {
+            "label": "Russian missiles strike Kyiv energy infrastructure",
+            "url": "https://www.reuters.com/world/russian-missile-attack-kyiv-kills-one-2026-10-13/"
+          },
+          {
+            "label": "Russia and China coordinate on Ukraine and Iran",
+            "url": "https://www.reuters.com/world/china/russias-lavrov-chinas-wang-discuss-cooperation-ukraine-iran-asia-security-2026-10-14/"
+          },
+          {
+            "label": "EU leaders prepare for long-term budget dispute",
+            "url": "https://www.reuters.com/business/eu-leaders-clash-over-long-term-budget-no-quick-deal-sight-2026-10-14/"
+          },
+          {
+            "label": "US discusses denuclearization with Russia and China",
+            "url": "https://www.reuters.com/world/china/trump-says-he-is-talking-russia-china-about-denuclearization-2026-10-16/"
+          },
+          {
+            "label": "EU leaders back Ukraine amid dispute with Washington",
+            "url": "https://www.reuters.com/world/europe/eu-leaders-rally-around-zelenskiy-trump-calls-ukrainian-strikes-russia-disgrace-2026-10-16/"
+          },
+          {
+            "label": "Russian drones crash in Moldova",
+            "url": "https://www.reuters.com/world/moldova-condemns-russia-after-five-drones-crash-its-territory-2026-10-16/"
+          },
+          {
+            "label": "US waives major Russia-related sanctions",
+            "url": "https://www.reuters.com/world/europe/trump-waives-many-russia-related-sanctions-tariffs-before-they-were-take-effect-2026-10-17/"
+          },
+          {
+            "label": "US begins 60-day review of waived Russia sanctions",
+            "url": "https://www.reuters.com/world/us/rubio-says-trump-take-up-60-days-weigh-russia-sanctions-2026-10-18/"
+          },
+          {
+            "label": "Russia reports large-scale strikes on Ukrainian infrastructure",
+            "url": "https://www.reuters.com/world/russian-defence-ministry-says-it-hit-ukrainian-steel-plants-power-infrastructure-2026-10-17/"
+          },
+          {
+            "label": "Delegates walk out during Russia's IMF remarks",
+            "url": "https://www.reuters.com/world/china/delegates-walked-out-imf-steering-committee-meeting-when-russian-official-spoke-2026-10-17/"
+          },
+          {
+            "label": "Ukraine reports 76 Russian attacks on its energy sector",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-attacked-ukrainian-energy-sector-76-times-past-week-2026-10-18/"
+          },
+          {
+            "label": "United States resumes intelligence-sharing with Ukraine",
+            "url": "https://www.reuters.com/legal/government/us-resumes-intelligence-sharing-with-ukraine-after-pause-zelenskiy-says-2026-10-18/"
+          },
+          {
+            "label": "US plans talks in Oslo and Moscow",
+            "url": "https://www.reuters.com/world/europe/us-officials-plan-travel-norway-ukraine-talks-sources-say-2026-10-19/"
+          },
+          {
+            "label": "Possible Trump–Xi–Putin meeting",
+            "url": "https://www.reuters.com/world/china/trump-says-he-is-open-joining-trilateral-meeting-with-xi-putin-2026-10-19/"
+          },
+          {
+            "label": "Kremlin seeks Witkoff briefing after Oslo talks",
+            "url": "https://www.reuters.com/world/europe/kremlin-hopes-witkoff-can-brief-putin-soon-latest-ukrainianeuropean-thinking-2026-10-20/"
+          },
+          {
+            "label": "Russian strikes kill civilians after Oslo talks",
+            "url": "https://www.reuters.com/world/europe/four-killed-russian-strikes-ukraine-prime-minister-says-2026-10-21/"
+          },
+          {
+            "label": "Local Oleshky ceasefire and planned peace talks",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-agree-ceasefire-embattled-town-hold-peace-talks-next-month-2026-10-23/"
+          },
+          {
+            "label": "Russia intensifies attacks on Ukrainian digital infrastructure",
+            "url": "https://www.reuters.com/business/aerospace-defense/russia-steps-up-attacks-ukraines-digital-infrastructure-kyiv-says-2026-10-23/"
+          },
+          {
+            "label": "Ukrainian strikes on Russian industrial facilities",
+            "url": "https://www.reuters.com/business/aerospace-defense/russia-says-drone-attack-damages-togliatti-facilities-ukraine-says-petrochemical-2026-10-24/"
+          },
+          {
+            "label": "US restores ballistic warnings and Starshield performance for Ukraine",
+            "url": "https://www.reuters.com/business/media-telecom/zelenskiy-says-us-warnings-ballistic-strikes-have-fully-resumed-2026-10-25/"
+          },
+          {
+            "label": "Oleshky humanitarian ceasefire begins",
+            "url": "https://theprint.in/world/russia-ukraine-begin-oleshky-ceasefire-but-keep-up-strikes-elsewhere/3082565/"
+          },
+          {
+            "label": "Finnish and Norwegian leaders contact Putin",
+            "url": "https://www.investing.com/news/world-news/two-nordic-leaders-urge-putin-to-end-ukraine-war-in-rare-direct-contact-by-europeans-4976434"
+          },
+          {
+            "label": "Kremlin casts doubt on November Ukraine talks",
+            "url": "https://www.reuters.com/world/next-round-ukraine-talks-depends-middle-east-other-factors-kremlin-aide-says-2026-10-28/"
+          },
+          {
+            "label": "Putin offers better European ties while warning against confrontation",
+            "url": "https://www.reuters.com/world/europe/putin-says-moscow-seeks-better-european-ties-conflict-will-produce-no-winners-2026-10-29/"
+          },
+          {
+            "label": "Lavrov says Russia's Ukraine position is unchanged",
+            "url": "https://www.reuters.com/world/lavrov-says-zelenskiy-comments-are-unhelpful-russias-position-is-unchanged-2026-10-30/"
+          },
+          {
+            "label": "G20 divisions over Russia and Ukraine",
+            "url": "https://www.reuters.com/world/china/rifts-over-wars-ukraine-middle-east-loom-over-g20-meeting-us-2026-10-30/"
+          },
+          {
+            "label": "US and Canada discuss broader support for a limited Black Sea ceasefire",
+            "url": "https://www.reuters.com/world/us-sees-growing-interest-limited-ceasefire-black-sea-2026-10-31/"
+          },
+          {
+            "label": "Oleshky ceasefire concludes after civilian evacuations",
+            "url": "https://www.reuters.com/world/europe/ukraine-evacuates-civilians-parts-kherson-region-expiry-oleshky-ceasefire-nears-2026-11-01/"
+          },
+          {
+            "label": "Russian strikes cut power across Ukrainian regions",
+            "url": "https://www.reuters.com/world/europe/russian-strikes-cut-power-thousands-ukraine-drones-damage-russian-facility-2026-11-01/"
+          },
+          {
+            "label": "Trump meets Russian envoy before Abu Dhabi talks",
+            "url": "https://apnews.com/article/3ae35835dbc87ab348478c62c6c25ee3"
+          },
+          {
+            "label": "Russia and Ukraine exchange large-scale air attacks before talks",
+            "url": "https://apnews.com/article/0b975a30f862731346e7e1d098a8d538"
+          },
+          {
+            "label": "Putin confirms Russia's participation in Abu Dhabi talks",
+            "url": "https://www.reuters.com/world/europe/kremlin-confirms-trilateral-ukraine-peace-talks-abu-dhabi-next-week-2026-11-03/"
+          },
+          {
+            "label": "Russia names senior military-diplomatic delegation for Abu Dhabi talks",
+            "url": "https://www.reuters.com/world/europe/russian-aide-military-intelligence-chief-attend-talks-with-us-ukraine-kremlin-2026-11-07/"
+          },
+          {
+            "label": "European governments secure a role in Abu Dhabi Ukraine talks",
+            "url": "https://www.reuters.com/world/europe/europeans-will-join-ukraine-talks-abu-dhabi-french-foreign-minister-says-2026-11-08/"
+          },
+          {
+            "label": "Competing security guarantees ahead of Abu Dhabi talks",
+            "url": "https://apnews.com/article/81537cce8daf84b24bf73a91addb6e9b"
+          },
+          {
+            "label": "First day of renewed Russia–Ukraine talks",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-meet-us-backed-talks-after-trump-says-broad-deal-possible-2026-11-10/"
+          },
+          {
+            "label": "Prisoner-exchange agreement and unresolved peace issues",
+            "url": "https://www.reuters.com/world/europe/us-russia-ukraine-start-second-day-abu-dhabi-peace-talks-2026-11-11/"
+          },
+          {
+            "label": "Russia accepts European participation in future talks",
+            "url": "https://www.reuters.com/world/europe/us-envoys-arrive-moscow-latest-round-ukrainian-peace-talks-with-putin-2026-11-12/"
+          },
+          {
+            "label": "Planned EU Russia sanctions",
+            "url": "https://www.reuters.com/world/europe/eu-approve-more-sanctions-russia-monday-france-says-2026-11-12/"
+          },
+          {
+            "label": "Planned Trump-Xi-Putin nuclear talks",
+            "url": "https://www.reuters.com/world/china/trump-hold-summit-with-xi-putin-shenzhen-thursday-ny-post-reports-2026-11-13/"
+          },
+          {
+            "label": "US proposal links Donbas withdrawal and NATO membership",
+            "url": "https://www.reuters.com/world/europe/us-floated-idea-ukraine-ceding-donbas-nato-membership-zelenskiy-says-2026-11-14/"
+          },
+          {
+            "label": "Divergent goals for proposed US-China-Russia meeting",
+            "url": "https://www.reuters.com/world/china/new-yalta-trump-putin-push-meeting-that-xi-is-wary-hosting-2026-11-14/"
+          },
+          {
+            "label": "Gagauzia election proceeds to a Russia-friendly runoff",
+            "url": "https://www.reuters.com/world/restive-pro-russian-moldovan-region-holds-elections-2026-11-15/"
+          },
+          {
+            "label": "Trump begins Asia trip ahead of meetings with Xi and Putin",
+            "url": "https://apnews.com/article/30ac0f6937301f36904808f278b79b1e"
+          },
+          {
+            "label": "EU sanctions Russian financial institutions and rejects new Russian demands",
+            "url": "https://apnews.com/article/cde686fba0e452b10ca613b3517e884e"
+          },
+          {
+            "label": "Ukraine strikes and severely damages the Kerch Bridge",
+            "url": "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+          },
+          {
+            "label": "Russian aircraft activity around Japan and Taiwan",
+            "url": "https://www.reuters.com/business/aerospace-defense/taiwan-says-two-russian-military-aircraft-detected-off-its-east-coast-2026-11-17/"
+          },
+          {
+            "label": "Russia rejects a Black Sea and energy truce",
+            "url": "https://www.reuters.com/world/china/putin-rules-out-black-sea-energy-truce-after-crimea-bridge-strike-2026-11-19/"
+          },
+          {
+            "label": "Russia invites European envoys to Moscow",
+            "url": "https://www.reuters.com/world/china/putin-says-russia-invited-europeans-moscow-clarify-position-ukraine-talks-2026-11-19/"
+          },
+          {
+            "label": "Large Russian attack on Ukraine",
+            "url": "https://www.reuters.com/world/europe/fire-broke-out-ukraines-kyiv-after-missile-strike-mayor-says-2026-11-20/"
+          },
+          {
+            "label": "Denmark attributes a foiled assassination plot to Russian intelligence",
+            "url": "https://www.reuters.com/world/europe/two-danes-suspected-being-hired-by-russia-kill-us-ukrainian-rapper-2026-11-20/"
+          },
+          {
+            "label": "Ukraine remains sceptical of Russian compromises in peace process",
+            "url": "https://www.reuters.com/world/europe/trump-told-european-leaders-they-were-spending-lot-ukraine-zelenskiy-says-2026-11-21/"
+          },
+          {
+            "label": "Suspected drone attack sinks Russian warship in Libya",
+            "url": "https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/"
+          },
+          {
+            "label": "Drone-damaged Russian cargo ship towed from Finnish waters",
+            "url": "https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/"
+          },
+          {
+            "label": "NATO deploys AWACS aircraft to Poland",
+            "url": "https://www.reuters.com/business/aerospace-defense/nato-send-early-warning-system-aircraft-poland-after-missiles-incident-2026-11-23/"
+          },
+          {
+            "label": "Ukraine acknowledges Libya naval strike",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-ukraine-sank-russian-corvette-near-libyas-coast-hit-cargo-ship-2026-11-23/"
+          },
+          {
+            "label": "Russian strike on Zaporizhzhia and Ukrainian reinforcement plans",
+            "url": "https://apnews.com/article/bfff959fb4c7415f9473b34e78a4f750"
+          },
+          {
+            "label": "Ukraine defends Libya naval strike as self-defence",
+            "url": "https://www.reuters.com/world/europe/ukraine-insists-attack-russian-ships-libya-was-self-defence-2026-11-24/"
+          },
+          {
+            "label": "Putin signals response to Ukrainian refinery attacks",
+            "url": "https://www.reuters.com/business/energy/oil-holds-near-three-month-low-rising-supply-offsets-hormuz-threat-2026-11-24/"
+          },
+          {
+            "label": "Ukraine reports five Russian aircraft damaged at Savasleyka",
+            "url": "https://www.reuters.com/business/aerospace-defense/ukraine-says-it-struck-major-russian-air-base-damaging-five-planes-2026-11-25/"
+          },
+          {
+            "label": "Trump and NATO chief urge Russia not to widen the war",
+            "url": "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/"
+          },
+          {
+            "label": "Ukraine warns Russia is preparing another mass strike",
+            "url": "https://www.reuters.com/world/zelenskiy-says-russia-preparing-new-mass-strike-coming-days-2026-11-26/"
+          },
+          {
+            "label": "Trump asks Putin to pull back military aggression across Europe",
+            "url": "https://www.reuters.com/world/europe/trump-says-hed-like-see-putin-pull-back-military-aggression-europe-2026-11-26/"
+          },
+          {
+            "label": "Russian military convoy turns away from Libya after naval strike",
+            "url": "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/"
+          },
+          {
+            "label": "Russia reports exceptionally large Ukrainian drone barrage",
+            "url": "https://www.reuters.com/business/aerospace-defense/russia-says-it-downed-1246-ukrainian-drones-overnight-2026-11-28/"
+          },
+          {
+            "label": "Russia and Ukraine intensify aerial attacks despite talks",
+            "url": "https://anewz.tv/world/world-news/27449/russia-and-ukraine-exchange-deadly-aerial-attacks/news"
+          },
+          {
+            "label": "Russia targets Ukrainian energy sites before security meetings",
+            "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+          },
+          {
+            "label": "Ukraine warns of planned Russian attacks on bridges and logistics",
+            "url": "https://www.investing.com/news/world-news/ukraines-zelenskiy-warns-of-new-russian-attacks-5056512"
+          },
+          {
+            "label": "Russia proposes local ceasefire for Zaporizhzhia power-line repairs",
+            "url": "https://www.investing.com/news/commodities-news/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant-5057057"
+          },
+          {
+            "label": "Russian barrage hits Ukrainian energy and transport infrastructure",
+            "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/"
+          },
+          {
+            "label": "Western allies consider more boardings of Russia shadow-fleet vessels",
+            "url": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398"
+          },
+          {
+            "label": "Russian attacks kill at least 17 across Ukraine",
+            "url": "https://new.streetinsider.com/Reuters?before_id=27425371"
+          },
+          {
+            "label": "OSCE meeting proceeds without Russian foreign minister",
+            "url": "https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/"
+          },
+          {
+            "label": "OSCE summit ends without future chair",
+            "url": "https://www.swissinfo.ch/eng/foreign-affairs/osce-ministerial-council-concludes-without-appointing-a-chair-for-2027/92488165?linkType=guid"
+          },
+          {
+            "label": "Governments agree tougher shadow-fleet action",
+            "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
+          },
+          {
+            "label": "CIA assessment of Russia's winter war strategy",
+            "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"
+          },
+          {
+            "label": "Ukraine reports lower battlefield losses after reinforcement changes",
+            "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050"
+          },
+          {
+            "label": "December 8 Russian barrage and Ukrainian casualty report",
+            "url": "https://news.sky.com/story/ukraine-war-latest-russia-missile-strikes-kyiv-estonia-border-closure-europe-12541713"
+          },
+          {
+            "label": "Winter strikes and planned security talks",
+            "url": "https://www.theguardian.com/world/2026/dec/09/ukraine-war-briefing-public-morale-russia-winter-strikes"
+          },
+          {
+            "label": "Rubio warns the Ukraine war is not near resolution",
+            "url": "https://apnews.com/article/289ecbf8053921b677823c51bfa2fc21"
+          },
+          {
+            "label": "Russia agrees to holiday ceasefires and prisoner exchange",
+            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+          },
+          {
+            "label": "EU ambassadors agree 22nd Russia sanctions package",
+            "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+          },
+          {
+            "label": "Trump presses Zelenskyy to accept peace negotiations",
+            "url": "https://new.streetinsider.com/Reuters/Trump%2C%2Bon%2Beve%2Bof%2BG20%2Bsummit%2C%2Burges%2BZelenskiy%2Bto%2Bagree%2Bto%2Bpeace%2Bdeal/27468675.html"
+          },
+          {
+            "label": "Russian attacks on Ukrainian infrastructure and cargo ships",
+            "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/"
+          },
+          {
+            "label": "EU agrees 22nd Russia sanctions package",
+            "url": "https://theprint.in/world/eu-states-agree-on-new-sanctions-against-russia-target-moscows-answer-to-starlink/3126595/"
+          },
+          {
+            "label": "Western leaders press Russia at the G20",
+            "url": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/"
+          },
+          {
+            "label": "Russia and Ukraine confirm three holiday ceasefires",
+            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+          },
+          {
+            "label": "First day of major Russia–Ukraine prisoner exchange",
+            "url": "https://www.reuters.com/world/russia-ukraine-hold-major-pow-exchange-belarus-tuesday-wednesday-belta-reports-2026-12-15/"
+          },
+          {
+            "label": "Russian missile strike kills seven in Kyiv during prisoner exchange",
+            "url": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+          },
+          {
+            "label": "AI companies uncover deceptive Russian military recruitment campaign",
+            "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+          },
+          {
+            "label": "Completed second day of major Russia–Ukraine prisoner exchange",
+            "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+          },
+          {
+            "label": "Holiday ceasefires extended to the Black Sea",
+            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+          },
+          {
+            "label": "Drone attacks strike three ships near Romania’s Sulina Canal",
+            "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+          },
+          {
+            "label": "Russia accuses Ukraine of escalating in the Black Sea",
+            "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/"
+          },
+          {
+            "label": "Romanian president attributes Black Sea ship attacks to Russia",
+            "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+          }
+        ]
+      }
     }
   ],
   "attempts": [
@@ -5606,6 +6187,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "pending",
+        "explanation": "The prediction window remains open through 2026-12-22, and today’s verified briefing and Outlook sources do not conclusively establish a qualifying interoperability announcement or release. No additional tracking lookup was permitted or used.",
+        "additionalLookups": 0
       }
     },
     {
@@ -5620,6 +6206,12 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "created",
+        "predictionId": "russia-2026-12-20-black-sea-protection-response",
+        "explanation": "Prediction recorded from existing verified Outlook research.",
+        "additionalLookups": 0
       }
     }
   ]
