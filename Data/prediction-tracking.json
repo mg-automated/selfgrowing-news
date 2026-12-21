@@ -6213,6 +6213,20 @@
         "explanation": "Prediction recorded from existing verified Outlook research.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2026-12-21:assessment:russia-2026-12-20-black-sea-protection-response",
+      "date": "2026-12-21",
+      "kind": "assessment",
+      "predictionId": "russia-2026-12-20-black-sea-protection-response",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
