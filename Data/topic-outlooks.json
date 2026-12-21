@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-20",
-      "mentions": 6,
+      "lastSeen": "2026-12-21",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-20",
-      "mentions": 55,
+      "lastSeen": "2026-12-21",
+      "mentions": 56,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-20",
-      "mentions": 69,
+      "lastSeen": "2026-12-21",
+      "mentions": 70,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-20",
-      "mentions": 35,
+      "lastSeen": "2026-12-21",
+      "mentions": 36,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-20",
-      "mentions": 47,
+      "lastSeen": "2026-12-21",
+      "mentions": 48,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -275,16 +275,16 @@
     },
     "Lebanon.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-03",
-      "mentions": 3,
+      "lastSeen": "2026-12-21",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-20",
-      "mentions": 60,
+      "lastSeen": "2026-12-21",
+      "mentions": 61,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -323,8 +323,8 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-18",
-      "mentions": 19,
+      "lastSeen": "2026-12-21",
+      "mentions": 20,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -491,8 +491,8 @@
     },
     "Iraq.md": {
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-06",
-      "mentions": 1,
+      "lastSeen": "2026-12-21",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-06"
@@ -595,8 +595,8 @@
     },
     "Pakistan.md": {
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-09",
-      "mentions": 2,
+      "lastSeen": "2026-12-21",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-06"
@@ -619,8 +619,8 @@
     },
     "South-Sudan.md": {
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "mentions": 1,
+      "lastSeen": "2026-12-21",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-11"
@@ -648,6 +648,14 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-20"
+    },
+    "Malaysia.md": {
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-21"
     }
   },
   "outlooks": {
@@ -1677,16 +1685,16 @@
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-20",
-      "materiallyUpdated": "2026-12-20",
-      "validUntil": "2026-12-27",
-      "nextReview": "2026-12-21",
+      "reviewed": "2026-12-21",
+      "materiallyUpdated": "2026-12-21",
+      "validUntil": "2026-12-28",
+      "nextReview": "2026-12-22",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while denying responsibility for attacks affecting neighbouring NATO states. Romania’s direct attribution of the Sulina Canal ship strikes to Russian drones sharpens the risk of a NATO response and makes implementation of the December 24 Black Sea pause more fragile; a comprehensive settlement remains unlikely during the forecast period.",
+      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while logistics and Black Sea routes remain under attack. Ukraine’s claim that more than 20 strikes completely halted the Crimean Bridge raises the likelihood of Russian retaliation and could complicate implementation of the December 24 pause; Moscow had not confirmed the reported damage, and a comprehensive settlement remains unlikely during the forecast period.",
       "likelyDevelopments": [
-        "Moscow will reject Romania’s attribution and continue blaming Ukraine for Black Sea escalation.",
-        "Russian and Ukrainian operations may continue between agreed windows, including attacks affecting commercial shipping and export routes.",
+        "Moscow will prioritise restoring or replacing transport capacity to Crimea and may retaliate for the reported bridge damage.",
+        "Russian and Ukrainian operations may continue between agreed windows, including attacks affecting logistics, commercial shipping and export routes.",
         "NATO states bordering the Black Sea will increase surveillance and may coordinate new protective or diplomatic measures.",
         "Implementation disputes will determine whether the holiday pauses lead to further maritime or humanitarian arrangements."
       ],
@@ -2234,16 +2242,20 @@
         {
           "label": "Romanian president attributes Black Sea ship attacks to Russia",
           "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+        },
+        {
+          "label": "Ukraine says new strikes fully halt Crimean Bridge traffic",
+          "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-20",
+      "reviewed": "2026-12-21",
       "materiallyUpdated": "2026-12-20",
       "validUntil": "2026-12-27",
-      "nextReview": "2026-12-21",
+      "nextReview": "2026-12-22",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "The US–Iran confrontation is likely to remain centred on military and economic pressure, with regional proxy attacks and growing congressional scrutiny adding new constraints. Planned Senate investigation of the war and incoming Democratic control of spending committees could challenge the administration from January, while renewed Houthi attacks on Saudi power infrastructure show that the conflict continues to widen across the region.",
@@ -2693,16 +2705,20 @@
         {
           "label": "Houthis report attacks on Saudi power stations",
           "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/"
+        },
+        {
+          "label": "Drone strike damages tankers at Iraq’s Basra ports",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-17",
+      "reviewed": "2026-12-21",
       "materiallyUpdated": "2026-12-17",
-      "validUntil": "2026-12-24",
-      "nextReview": "2026-12-18",
+      "validUntil": "2026-12-28",
+      "nextReview": "2026-12-22",
       "horizon": "the next 30 days",
       "confidence": "low",
       "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but highly intermittent, dangerous and expensive after Iran reported four tanker explosions and announced a new phase of traffic control. The claims were not independently verified and the United States says primary routes are clear, but competing transit rules and repeated incidents argue against rapid normalization.",
@@ -2964,23 +2980,27 @@
         {
           "label": "Iran reports four tanker fires and tighter traffic control",
           "url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/"
+        },
+        {
+          "label": "Drone strike damages tankers at Iraq’s Basra ports",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/"
         }
       ]
     },
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-20",
-      "materiallyUpdated": "2026-12-20",
-      "validUntil": "2026-12-27",
-      "nextReview": "2026-12-21",
+      "reviewed": "2026-12-21",
+      "materiallyUpdated": "2026-12-21",
+      "validUntil": "2026-12-28",
+      "nextReview": "2026-12-22",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires and pursue further humanitarian or maritime arrangements, but the Black Sea environment has deteriorated before the first pause. Romania’s attribution of the Sulina Canal ship attacks to Russia supports Kyiv’s account of the maritime threat while increasing the risk of NATO involvement; monitoring and reciprocal compliance will determine whether the December 24 ceasefire holds.",
+      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires while maintaining pressure on Russian logistics before the first pause. Kyiv’s claim that its strikes completely halted traffic across the Crimean Bridge could constrain Russian supply routes but also increases retaliation and compliance risks ahead of December 24; monitoring and reciprocal observance will determine whether the truce holds.",
       "likelyDevelopments": [
         "Kyiv will prepare for the December 24–25 ceasefire while seeking monitoring, reciprocal terms and protection for commercial shipping.",
-        "Ukraine will cite Romania’s attribution in pressing NATO partners for stronger Black Sea air and maritime protection.",
-        "Military operations will continue outside the three holiday windows unless negotiations broaden unexpectedly.",
+        "Ukraine will continue pressing Russian logistics and Black Sea routes outside the agreed pause windows.",
+        "Russia is likely to attempt repairs or alternative supply arrangements for Crimea and may retaliate for the bridge strikes.",
         "Further prisoner, civilian or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
@@ -3075,6 +3095,10 @@
         {
           "label": "Romanian president attributes Black Sea ship attacks to Russia",
           "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+        },
+        {
+          "label": "Ukraine says new strikes fully halt Crimean Bridge traffic",
+          "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
         }
       ]
     }

@@ -6226,6 +6226,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "pending",
+        "explanation": "Today's verified coverage reported further Ukrainian strikes on the Crimean Bridge but no qualifying official NATO, Romanian, Bulgarian or Turkish announcement of an additional Black Sea protective, surveillance or coordinated-response measure. The prediction remains within its outcome window through December 27.",
+        "additionalLookups": 0
       }
     }
   ]
