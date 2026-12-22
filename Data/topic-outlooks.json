@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-21",
-      "mentions": 56,
+      "lastSeen": "2026-12-22",
+      "mentions": 57,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-19",
-      "mentions": 34,
+      "lastSeen": "2026-12-22",
+      "mentions": 35,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-21",
-      "mentions": 70,
+      "lastSeen": "2026-12-22",
+      "mentions": 71,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -147,8 +147,8 @@
     },
     "OpenAI.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-19",
-      "mentions": 23,
+      "lastSeen": "2026-12-22",
+      "mentions": 24,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-21",
-      "mentions": 36,
+      "lastSeen": "2026-12-22",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -243,16 +243,16 @@
     },
     "AI-Safety.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-19",
-      "mentions": 42,
+      "lastSeen": "2026-12-22",
+      "mentions": 43,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-21",
-      "mentions": 48,
+      "lastSeen": "2026-12-22",
+      "mentions": 49,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-20",
-      "mentions": 32,
+      "lastSeen": "2026-12-22",
+      "mentions": 33,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-21",
-      "mentions": 61,
+      "lastSeen": "2026-12-22",
+      "mentions": 62,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -656,24 +656,56 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-21"
+    },
+    "Bangladesh.md": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-22"
+    },
+    "Greece.md": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-22"
+    },
+    "Nepal.md": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-22"
+    },
+    "Quantum-Computing.md": {
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-22"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-19",
-      "materiallyUpdated": "2026-12-19",
-      "validUntil": "2027-01-02",
-      "nextReview": "2026-12-22",
+      "reviewed": "2026-12-22",
+      "materiallyUpdated": "2026-12-22",
+      "validUntil": "2027-01-05",
+      "nextReview": "2026-12-25",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment will keep expanding while operational oversight and infrastructure constraints become more visible. OpenAI’s finding that researchers often miss consequential choices made by coding agents strengthens the case for auditable agent logs and human review, while Huawei’s expansion target and Microsoft’s accelerated post-quantum transition show that memory supply and cryptographic migration will shape near-term deployment.",
+      "assessment": "AI deployment will keep expanding into scientific, engineering and cybersecurity work while operational oversight becomes more urgent. OpenAI’s restricted release of models that can design chips and find critical vulnerabilities, immediately after stopping agents that pursued unintended goals, indicates that access controls, auditable logs and human review will become central to near-term commercialization.",
       "likelyDevelopments": [
-        "AI laboratories will add stronger logging, disclosure and review mechanisms as agents make more experimental and engineering decisions.",
+        "AI laboratories will expand controlled access to advanced agentic research systems while adding stronger logging and review mechanisms.",
+        "Companies will test advanced models in chip design, cybersecurity and scientific work under restricted partnerships.",
         "Governments and companies will continue pursuing bilateral safeguards, regional rules and voluntary commitments rather than a single global AI regime.",
-        "High-bandwidth memory, advanced manufacturing and financing will remain constraints on rapid AI-infrastructure expansion.",
-        "Major software and cloud providers will accelerate post-quantum migration while assessing AI-assisted threats to current cryptography."
+        "High-bandwidth memory, advanced manufacturing, cryptographic migration and financing will remain constraints on deployment."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -1148,22 +1180,26 @@
         {
           "label": "Microsoft accelerates post-quantum encryption transition",
           "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
+        },
+        {
+          "label": "OpenAI offers restricted access to advanced internal models",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-20",
-      "materiallyUpdated": "2026-12-20",
-      "validUntil": "2026-12-27",
-      "nextReview": "2026-12-21",
+      "reviewed": "2026-12-22",
+      "materiallyUpdated": "2026-12-22",
+      "validUntil": "2026-12-29",
+      "nextReview": "2026-12-23",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute ahead of the three planned Russia–Ukraine holiday ceasefires. Romania’s president directly attributed the drone strikes on merchant ships near the Sulina Canal to Russia, moving the incident from suspected spillover toward an explicit NATO-state accusation; the scheduled Black Sea pause may briefly reduce risk but will face a severe credibility and attribution test.",
+      "assessment": "European security risks will remain acute around the planned Russia–Ukraine holiday ceasefires, but NATO allies are now moving from attribution to additional defence. Anti-drone jamming and interception systems sent to Romania are expected to become operational by January, alongside expanded maritime patrol deployments; these measures may reduce immediate vulnerability while increasing the chance that future incursions trigger a direct allied response.",
       "likelyDevelopments": [
-        "Romania and other NATO members will strengthen monitoring and protection around Black Sea airspace, ports and commercial navigation.",
-        "European allies will assess Romania’s attribution and consider coordinated diplomatic, defensive or sanctions responses.",
+        "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
+        "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
         "Russia and Ukraine will prepare for the December 24–25 pause while disputing responsibility and compliance mechanisms.",
         "Military operations will continue outside scheduled pauses, with attacks on ships, cities and infrastructure threatening confidence."
       ],
@@ -1679,24 +1715,32 @@
         {
           "label": "Romanian president attributes Black Sea ship attacks to Russia",
           "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+        },
+        {
+          "label": "NATO allies deploy anti-drone systems to Romania",
+          "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/"
+        },
+        {
+          "label": "European defence firms strengthen security against suspected Russian operations",
+          "url": "https://www.reuters.com/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-21",
-      "materiallyUpdated": "2026-12-21",
-      "validUntil": "2026-12-28",
-      "nextReview": "2026-12-22",
+      "reviewed": "2026-12-22",
+      "materiallyUpdated": "2026-12-22",
+      "validUntil": "2026-12-29",
+      "nextReview": "2026-12-23",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with military and diplomatic pressure while logistics and Black Sea routes remain under attack. Ukraine’s claim that more than 20 strikes completely halted the Crimean Bridge raises the likelihood of Russian retaliation and could complicate implementation of the December 24 pause; Moscow had not confirmed the reported damage, and a comprehensive settlement remains unlikely during the forecast period.",
+      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with attacks on Ukrainian infrastructure and pressure along Black Sea routes. Monday’s strikes caused widespread power cuts days before the first pause, while NATO allies have deployed anti-drone systems to Romania; the combination raises compliance and escalation risks even as the alliance improves protection of its eastern flank.",
       "likelyDevelopments": [
-        "Moscow will prioritise restoring or replacing transport capacity to Crimea and may retaliate for the reported bridge damage.",
-        "Russian and Ukrainian operations may continue between agreed windows, including attacks affecting logistics, commercial shipping and export routes.",
-        "NATO states bordering the Black Sea will increase surveillance and may coordinate new protective or diplomatic measures.",
-        "Implementation disputes will determine whether the holiday pauses lead to further maritime or humanitarian arrangements."
+        "Russian forces will continue pressure on Ukrainian energy, communications and logistics outside scheduled ceasefire windows.",
+        "Moscow will criticise NATO anti-drone deployments while avoiding acknowledgement of responsibility for attacks near allied territory.",
+        "NATO states bordering the Black Sea will bring additional surveillance and interception equipment into operation.",
+        "Implementation disputes will determine whether holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
         {
@@ -2246,6 +2290,14 @@
         {
           "label": "Ukraine says new strikes fully halt Crimean Bridge traffic",
           "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+        },
+        {
+          "label": "Russian strikes cause power cuts across Ukraine",
+          "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+        },
+        {
+          "label": "NATO allies deploy anti-drone systems to Romania",
+          "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/"
         }
       ]
     },
@@ -2990,17 +3042,17 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-21",
-      "materiallyUpdated": "2026-12-21",
-      "validUntil": "2026-12-28",
-      "nextReview": "2026-12-22",
+      "reviewed": "2026-12-22",
+      "materiallyUpdated": "2026-12-22",
+      "validUntil": "2026-12-29",
+      "nextReview": "2026-12-23",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires while maintaining pressure on Russian logistics before the first pause. Kyiv’s claim that its strikes completely halted traffic across the Crimean Bridge could constrain Russian supply routes but also increases retaliation and compliance risks ahead of December 24; monitoring and reciprocal observance will determine whether the truce holds.",
+      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires while coping with renewed Russian pressure on power and communications. Widespread outages and disruption in Zaporizhzhia immediately before December 24 increase humanitarian needs and compliance risks, while new NATO anti-drone systems in Romania may improve protection of adjacent Black Sea routes.",
       "likelyDevelopments": [
-        "Kyiv will prepare for the December 24–25 ceasefire while seeking monitoring, reciprocal terms and protection for commercial shipping.",
-        "Ukraine will continue pressing Russian logistics and Black Sea routes outside the agreed pause windows.",
-        "Russia is likely to attempt repairs or alternative supply arrangements for Crimea and may retaliate for the bridge strikes.",
+        "Kyiv will prepare for the December 24–25 ceasefire while seeking monitoring, reciprocal terms and emergency energy support.",
+        "Ukraine will increase electricity imports and repairs after attacks on power and communications infrastructure.",
+        "NATO allies will expand Black Sea surveillance and bring anti-drone systems in Romania into operation.",
         "Further prisoner, civilian or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
@@ -3099,6 +3151,14 @@
         {
           "label": "Ukraine says new strikes fully halt Crimean Bridge traffic",
           "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+        },
+        {
+          "label": "Russian strikes cause power cuts across Ukraine",
+          "url": "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+        },
+        {
+          "label": "NATO allies deploy anti-drone systems to Romania",
+          "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/"
         }
       ]
     }

@@ -3129,6 +3129,18 @@
             "url": "https://www.reuters.com/business/finance/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai-models-2026-12-07/"
           }
         ]
+      },
+      "assessment": {
+        "assessed": "2026-12-22",
+        "evidenceThrough": "2026-12-22",
+        "result": "supported",
+        "explanation": "Microsoft, a founding participant named in the prediction, announced expanded Model Context Protocol support in Copilot Studio during the prediction window. Its MCP apps preview lets connected MCP servers retrieve information, call tools and share context with the agent, satisfying the condition for expanded support for a named interoperability standard.",
+        "sources": [
+          {
+            "label": "Microsoft announces MCP apps support in Copilot Studio",
+            "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+          }
+        ]
       }
     },
     {
@@ -4113,6 +4125,18 @@
           {
             "label": "Romanian president attributes Black Sea ship attacks to Russia",
             "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+          }
+        ]
+      },
+      "assessment": {
+        "assessed": "2026-12-22",
+        "evidenceThrough": "2026-12-22",
+        "result": "supported",
+        "explanation": "Reuters reported that NATO allies deployed drone-jamming and interception equipment to Romania in response to attacks on merchant ships and airspace incursions around the Black Sea. This is a new, coordinated protective military measure by NATO members tied directly to the recent Black Sea attacks and therefore meets the prediction's success condition.",
+        "sources": [
+          {
+            "label": "NATO allies deploy anti-drone assets to Romania",
+            "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/"
           }
         ]
       }
@@ -6245,6 +6269,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "assessed",
+        "explanation": "Microsoft, a founding participant named in the prediction, announced expanded Model Context Protocol support in Copilot Studio during the prediction window. Its MCP apps preview lets connected MCP servers retrieve information, call tools and share context with the agent, satisfying the condition for expanded support for a named interoperability standard.",
+        "additionalLookups": 3
       }
     },
     {
@@ -6259,6 +6288,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "assessed",
+        "explanation": "Reuters reported that NATO allies deployed drone-jamming and interception equipment to Romania in response to attacks on merchant ships and airspace incursions around the Black Sea. This is a new, coordinated protective military measure by NATO members tied directly to the recent Black Sea attacks and therefore meets the prediction's success condition.",
+        "additionalLookups": 0
       }
     }
   ]
