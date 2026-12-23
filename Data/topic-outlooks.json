@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-21",
-      "mentions": 7,
+      "lastSeen": "2026-12-23",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -75,24 +75,24 @@
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-19",
-      "mentions": 19,
+      "lastSeen": "2026-12-23",
+      "mentions": 20,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-22",
-      "mentions": 35,
+      "lastSeen": "2026-12-23",
+      "mentions": 36,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-22",
-      "mentions": 71,
+      "lastSeen": "2026-12-23",
+      "mentions": 72,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -107,8 +107,8 @@
     },
     "Defence-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-18",
-      "mentions": 25,
+      "lastSeen": "2026-12-23",
+      "mentions": 26,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -195,16 +195,16 @@
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-20",
-      "mentions": 31,
+      "lastSeen": "2026-12-23",
+      "mentions": 32,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-20",
-      "mentions": 32,
+      "lastSeen": "2026-12-23",
+      "mentions": 33,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-20",
-      "mentions": 61,
+      "lastSeen": "2026-12-23",
+      "mentions": 62,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-22",
-      "mentions": 49,
+      "lastSeen": "2026-12-23",
+      "mentions": 50,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-22",
-      "mentions": 33,
+      "lastSeen": "2026-12-23",
+      "mentions": 34,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-22",
-      "mentions": 62,
+      "lastSeen": "2026-12-23",
+      "mentions": 63,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -347,8 +347,8 @@
     },
     "Swiss-Security-Policy.md": {
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-19",
-      "mentions": 31,
+      "lastSeen": "2026-12-23",
+      "mentions": 32,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -371,8 +371,8 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-18",
-      "mentions": 47,
+      "lastSeen": "2026-12-23",
+      "mentions": 48,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -643,8 +643,8 @@
     },
     "Syria.md": {
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
-      "mentions": 1,
+      "lastSeen": "2026-12-23",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-20"
@@ -1729,17 +1729,17 @@
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-22",
-      "materiallyUpdated": "2026-12-22",
-      "validUntil": "2026-12-29",
-      "nextReview": "2026-12-23",
+      "reviewed": "2026-12-23",
+      "materiallyUpdated": "2026-12-23",
+      "validUntil": "2026-12-30",
+      "nextReview": "2026-12-24",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with attacks on Ukrainian infrastructure and pressure along Black Sea routes. Monday’s strikes caused widespread power cuts days before the first pause, while NATO allies have deployed anti-drone systems to Romania; the combination raises compliance and escalation risks even as the alliance improves protection of its eastern flank.",
+      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with continued pressure on Ukrainian cities, infrastructure and Black Sea routes. Lethal ballistic-missile attacks on Kyiv and Zaporizhzhia two days before the first pause sharply raise compliance risks, while new EU funding and expanded Swiss sanctions show that external support and economic pressure will continue alongside the truce effort.",
       "likelyDevelopments": [
-        "Russian forces will continue pressure on Ukrainian energy, communications and logistics outside scheduled ceasefire windows.",
-        "Moscow will criticise NATO anti-drone deployments while avoiding acknowledgement of responsibility for attacks near allied territory.",
-        "NATO states bordering the Black Sea will bring additional surveillance and interception equipment into operation.",
+        "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
+        "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
+        "European governments will continue financial, sanctions and energy support for Ukraine.",
         "Implementation disputes will determine whether holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
@@ -2298,23 +2298,35 @@
         {
           "label": "NATO allies deploy anti-drone systems to Romania",
           "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/"
+        },
+        {
+          "label": "Russian attacks on Kyiv and Zaporizhzhia",
+          "url": "https://www.reuters.com/world/russian-attacks-kyiv-hit-apartment-buildings-injure-two-2026-12-22/"
+        },
+        {
+          "label": "EU transfers nearly €10 billion to Ukraine",
+          "url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/"
+        },
+        {
+          "label": "Switzerland expands Ukraine-related sanctions",
+          "url": "https://www.admin.ch/en/newnsb/CvHk8jgzWKE5"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-21",
-      "materiallyUpdated": "2026-12-20",
-      "validUntil": "2026-12-27",
-      "nextReview": "2026-12-22",
+      "reviewed": "2026-12-23",
+      "materiallyUpdated": "2026-12-23",
+      "validUntil": "2026-12-30",
+      "nextReview": "2026-12-24",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "The US–Iran confrontation is likely to remain centred on military and economic pressure, with regional proxy attacks and growing congressional scrutiny adding new constraints. Planned Senate investigation of the war and incoming Democratic control of spending committees could challenge the administration from January, while renewed Houthi attacks on Saudi power infrastructure show that the conflict continues to widen across the region.",
+      "assessment": "The US–Iran confrontation is likely to remain centred on military and economic pressure, with attacks on shipping and Saudi energy infrastructure increasing the risk of a wider regional escalation. Multiple tanker strikes and renewed Houthi claims show that aligned groups can still disrupt energy routes, while Tehran’s threat of revenge after suspected assassinations adds another possible trigger even as the new Israeli government signals caution on further unilateral action.",
       "likelyDevelopments": [
-        "The United States will continue military and oil pressure while preparing for congressional hearings on the war’s origins and strategy.",
-        "Iran-aligned groups will continue attacks or threats against energy, shipping and power infrastructure across the region.",
-        "Incoming congressional committee chairs will seek testimony and use spending negotiations to press for changes in Iran policy.",
+        "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
+        "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
+        "Iran may retaliate for suspected assassinations, although attribution and timing will remain uncertain.",
         "Mediators may explore limited navigation or nuclear arrangements, but a comprehensive settlement remains unlikely during the forecast period."
       ],
       "upcomingEvents": [],
@@ -2761,24 +2773,36 @@
         {
           "label": "Drone strike damages tankers at Iraq’s Basra ports",
           "url": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/"
+        },
+        {
+          "label": "Gulf tanker and Saudi energy attacks",
+          "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+        },
+        {
+          "label": "Iranian security chief threatens revenge",
+          "url": "https://www.reuters.com/world/middle-east/irans-security-chief-promises-revenge-hasty-assassinations-2026-12-22/"
+        },
+        {
+          "label": "Trump and Eisenkot discuss Iran policy",
+          "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-21",
-      "materiallyUpdated": "2026-12-17",
-      "validUntil": "2026-12-28",
-      "nextReview": "2026-12-22",
+      "reviewed": "2026-12-23",
+      "materiallyUpdated": "2026-12-23",
+      "validUntil": "2026-12-30",
+      "nextReview": "2026-12-24",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz is likely to remain possible but highly intermittent, dangerous and expensive after Iran reported four tanker explosions and announced a new phase of traffic control. The claims were not independently verified and the United States says primary routes are clear, but competing transit rules and repeated incidents argue against rapid normalization.",
+      "assessment": "Commercial traffic through the Strait of Hormuz and adjacent Gulf routes is likely to remain possible but dangerous, intermittent and expensive after at least four tanker attacks during the week. A new strike in Basra and reported explosions affecting tankers near Iraq and the UAE reinforce the risk of wider disruption, while conflicting attribution and competing security arrangements make rapid normalisation unlikely.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
-        "Iran will attempt to enforce its own clearance regime while the United States maintains that primary routes are open.",
-        "Conflicting accounts of mine incidents will complicate verification and raise the risk of escalation.",
-        "Energy prices and tanker rates will remain highly sensitive to threats or confrontations involving commercial and military vessels."
+        "Regional navies and port authorities will increase surveillance and protective measures around tanker routes.",
+        "Conflicting accounts of attacks will complicate attribution and raise the risk of retaliation.",
+        "Energy prices and tanker rates will remain highly sensitive to further attacks on commercial or military vessels."
       ],
       "upcomingEvents": [],
       "changeSignals": [
@@ -3036,24 +3060,28 @@
         {
           "label": "Drone strike damages tankers at Iraq’s Basra ports",
           "url": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/"
+        },
+        {
+          "label": "Gulf tanker and Saudi energy attacks",
+          "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
         }
       ]
     },
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-22",
-      "materiallyUpdated": "2026-12-22",
-      "validUntil": "2026-12-29",
-      "nextReview": "2026-12-23",
+      "reviewed": "2026-12-23",
+      "materiallyUpdated": "2026-12-23",
+      "validUntil": "2026-12-30",
+      "nextReview": "2026-12-24",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires while coping with renewed Russian pressure on power and communications. Widespread outages and disruption in Zaporizhzhia immediately before December 24 increase humanitarian needs and compliance risks, while new NATO anti-drone systems in Romania may improve protection of adjacent Black Sea routes.",
+      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires while recovering from lethal Russian attacks on Kyiv, Zaporizhzhia and other regions immediately before the first pause. Nearly €10 billion from the EU, a reusable Swiss gas guarantee and expected US air-defence interceptors strengthen financial, energy and military resilience, but the timing and scale of the strikes leave compliance and humanitarian risks high.",
       "likelyDevelopments": [
-        "Kyiv will prepare for the December 24–25 ceasefire while seeking monitoring, reciprocal terms and emergency energy support.",
-        "Ukraine will increase electricity imports and repairs after attacks on power and communications infrastructure.",
-        "NATO allies will expand Black Sea surveillance and bring anti-drone systems in Romania into operation.",
-        "Further prisoner, civilian or shipping arrangements may advance without resolving territorial disputes."
+        "Kyiv will enter the December 24–25 ceasefire while seeking monitoring and reciprocal compliance.",
+        "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
+        "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
+        "Further prisoner or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
         {
@@ -3159,6 +3187,22 @@
         {
           "label": "NATO allies deploy anti-drone systems to Romania",
           "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/"
+        },
+        {
+          "label": "Russian attacks on Kyiv and Zaporizhzhia",
+          "url": "https://www.reuters.com/world/russian-attacks-kyiv-hit-apartment-buildings-injure-two-2026-12-22/"
+        },
+        {
+          "label": "EU transfers nearly €10 billion to Ukraine",
+          "url": "https://www.reuters.com/world/eu-transfers-nearly-10-billion-ukraine-2026-12-22/"
+        },
+        {
+          "label": "Swiss guarantee for Ukrainian gas imports",
+          "url": "https://www.wbf.admin.ch/en/newnsb/YyFw7kgv6NQ2"
+        },
+        {
+          "label": "Ukraine expects new air-defence munitions",
+          "url": "https://www.reuters.com/business/aerospace-defense/ukraine-expecting-new-delivery-air-defence-munitions-after-zelenskiy-trump-call-2026-12-22/"
         }
       ]
     }
