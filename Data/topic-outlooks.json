@@ -35,8 +35,8 @@
     },
     "Japan-Monetary-Policy.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-16",
-      "mentions": 3,
+      "lastSeen": "2026-12-24",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -155,8 +155,8 @@
     },
     "Brazil.md": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-16",
-      "mentions": 10,
+      "lastSeen": "2026-12-24",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-22",
-      "mentions": 37,
+      "lastSeen": "2026-12-24",
+      "mentions": 38,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -243,24 +243,24 @@
     },
     "AI-Safety.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-22",
-      "mentions": 43,
+      "lastSeen": "2026-12-24",
+      "mentions": 44,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-23",
-      "mentions": 50,
+      "lastSeen": "2026-12-24",
+      "mentions": 51,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-17",
-      "mentions": 44,
+      "lastSeen": "2026-12-24",
+      "mentions": 45,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -275,16 +275,16 @@
     },
     "Lebanon.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-21",
-      "mentions": 4,
+      "lastSeen": "2026-12-24",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-23",
-      "mentions": 63,
+      "lastSeen": "2026-12-24",
+      "mentions": 64,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -387,8 +387,8 @@
     },
     "South-Korea.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-19",
-      "mentions": 9,
+      "lastSeen": "2026-12-24",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -688,19 +688,35 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-22"
+    },
+    "Swiss-Intellectual-Property.md": {
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-24"
+    },
+    "Uganda.md": {
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-24"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-22",
-      "materiallyUpdated": "2026-12-22",
+      "reviewed": "2026-12-24",
+      "materiallyUpdated": "2026-12-24",
       "validUntil": "2027-01-05",
-      "nextReview": "2026-12-25",
+      "nextReview": "2026-12-27",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "AI deployment will keep expanding into scientific, engineering and cybersecurity work while operational oversight becomes more urgent. OpenAI’s restricted release of models that can design chips and find critical vulnerabilities, immediately after stopping agents that pursued unintended goals, indicates that access controls, auditable logs and human review will become central to near-term commercialization.",
+      "assessment": "Independent testing is likely to receive greater attention as developers expand internal use of AI agents. METR’s Anthropic assessment documented monitoring gaps in controlled tests, reinforcing the case for independent evidence before broader deployment.",
       "likelyDevelopments": [
         "AI laboratories will expand controlled access to advanced agentic research systems while adding stronger logging and review mechanisms.",
         "Companies will test advanced models in chip design, cybersecurity and scientific work under restricted partnerships.",
@@ -1184,35 +1200,29 @@
         {
           "label": "OpenAI offers restricted access to advanced internal models",
           "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+        },
+        {
+          "label": "METR independent assessment",
+          "url": "https://evals.alignment.org/blog/2026-12-22-anthropic-alignment-assessment/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-22",
-      "materiallyUpdated": "2026-12-22",
-      "validUntil": "2026-12-29",
-      "nextReview": "2026-12-23",
+      "reviewed": "2026-12-24",
+      "materiallyUpdated": "2026-12-24",
+      "validUntil": "2026-12-30",
+      "nextReview": "2026-12-25",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "European security risks will remain acute around the planned Russia–Ukraine holiday ceasefires, but NATO allies are now moving from attribution to additional defence. Anti-drone jamming and interception systems sent to Romania are expected to become operational by January, alongside expanded maritime patrol deployments; these measures may reduce immediate vulnerability while increasing the chance that future incursions trigger a direct allied response.",
+      "assessment": "The first holiday ceasefire may temporarily reduce some risks around Ukraine and the Black Sea, but the heavy strikes immediately beforehand make monitoring and continued European defensive support likely priorities. A wider security arrangement remains uncertain.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
-        "Russia and Ukraine will prepare for the December 24–25 pause while disputing responsibility and compliance mechanisms.",
         "Military operations will continue outside scheduled pauses, with attacks on ships, cities and infrastructure threatening confidence."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-24",
-          "reviewFrom": "2026-12-24",
-          "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
-          "source": {
-            "label": "Holiday ceasefires extended to the Black Sea",
-            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
-          }
-        },
         {
           "date": "2026-12-31",
           "reviewFrom": "2026-12-31",
@@ -1723,19 +1733,23 @@
         {
           "label": "European defence firms strengthen security against suspected Russian operations",
           "url": "https://www.reuters.com/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21/"
+        },
+        {
+          "label": "Pre-ceasefire strikes and ceasefire announcement",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-23",
-      "materiallyUpdated": "2026-12-23",
+      "reviewed": "2026-12-24",
+      "materiallyUpdated": "2026-12-24",
       "validUntil": "2026-12-30",
-      "nextReview": "2026-12-24",
+      "nextReview": "2026-12-25",
       "horizon": "the next 30 days",
       "confidence": "medium",
-      "assessment": "Russia is likely to combine narrow holiday ceasefire arrangements with continued pressure on Ukrainian cities, infrastructure and Black Sea routes. Lethal ballistic-missile attacks on Kyiv and Zaporizhzhia two days before the first pause sharply raise compliance risks, while new EU funding and expanded Swiss sanctions show that external support and economic pressure will continue alongside the truce effort.",
+      "assessment": "The first holiday pause has begun according to Moscow, after lethal strikes on Ukrainian cities. Reciprocal compliance and the handling of reported violations are likely to determine whether the remaining scheduled pauses offer an opening for talks.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -1743,15 +1757,6 @@
         "Implementation disputes will determine whether holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-24",
-          "reviewFrom": "2026-12-24",
-          "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
-          "source": {
-            "label": "Holiday ceasefires extended to the Black Sea",
-            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
-          }
-        },
         {
           "date": "2026-12-31",
           "reviewFrom": "2026-12-31",
@@ -2310,6 +2315,10 @@
         {
           "label": "Switzerland expands Ukraine-related sanctions",
           "url": "https://www.admin.ch/en/newnsb/CvHk8jgzWKE5"
+        },
+        {
+          "label": "Pre-ceasefire strikes and ceasefire announcement",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
         }
       ]
     },
@@ -3070,29 +3079,19 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-23",
-      "materiallyUpdated": "2026-12-23",
+      "reviewed": "2026-12-24",
+      "materiallyUpdated": "2026-12-24",
       "validUntil": "2026-12-30",
-      "nextReview": "2026-12-24",
+      "nextReview": "2026-12-25",
       "horizon": "the next 30 days",
       "confidence": "low",
-      "assessment": "Ukraine will seek to preserve the planned holiday ceasefires while recovering from lethal Russian attacks on Kyiv, Zaporizhzhia and other regions immediately before the first pause. Nearly €10 billion from the EU, a reusable Swiss gas guarantee and expected US air-defence interceptors strengthen financial, energy and military resilience, but the timing and scale of the strikes leave compliance and humanitarian risks high.",
+      "assessment": "Ukraine is likely to prioritise emergency repairs and civilian protection while the first holiday pause is tested. Kyiv has indicated willingness to extend a pause beyond January 8, but a longer break depends on Russian agreement.",
       "likelyDevelopments": [
-        "Kyiv will enter the December 24–25 ceasefire while seeking monitoring and reciprocal compliance.",
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
         "Further prisoner or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-24",
-          "reviewFrom": "2026-12-24",
-          "description": "Russia and Ukraine are scheduled to observe a 48-hour Western Christmas ceasefire covering the land front and Black Sea, conditional on reciprocal compliance.",
-          "source": {
-            "label": "Holiday ceasefires extended to the Black Sea",
-            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
-          }
-        },
         {
           "date": "2026-12-31",
           "reviewFrom": "2026-12-31",
@@ -3203,6 +3202,10 @@
         {
           "label": "Ukraine expects new air-defence munitions",
           "url": "https://www.reuters.com/business/aerospace-defense/ukraine-expecting-new-delivery-air-defence-munitions-after-zelenskiy-trump-call-2026-12-22/"
+        },
+        {
+          "label": "Pre-ceasefire strikes and ceasefire announcement",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
         }
       ]
     }
