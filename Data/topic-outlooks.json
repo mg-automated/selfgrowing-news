@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-23",
-      "mentions": 8,
+      "lastSeen": "2026-12-25",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -75,8 +75,8 @@
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-23",
-      "mentions": 20,
+      "lastSeen": "2026-12-25",
+      "mentions": 21,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-23",
-      "mentions": 72,
+      "lastSeen": "2026-12-25",
+      "mentions": 73,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -163,8 +163,8 @@
     },
     "Swiss-Social-Policy.md": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-16",
-      "mentions": 19,
+      "lastSeen": "2026-12-25",
+      "mentions": 20,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -195,16 +195,16 @@
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-23",
-      "mentions": 32,
+      "lastSeen": "2026-12-25",
+      "mentions": 33,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-23",
-      "mentions": 33,
+      "lastSeen": "2026-12-25",
+      "mentions": 34,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-24",
-      "mentions": 51,
+      "lastSeen": "2026-12-25",
+      "mentions": 52,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,8 +267,8 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-23",
-      "mentions": 34,
+      "lastSeen": "2026-12-25",
+      "mentions": 35,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-24",
-      "mentions": 64,
+      "lastSeen": "2026-12-25",
+      "mentions": 65,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -523,8 +523,8 @@
     },
     "Swiss-Cantonal-Politics.md": {
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-14",
-      "mentions": 6,
+      "lastSeen": "2026-12-25",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-10"
@@ -603,8 +603,8 @@
     },
     "Swiss-Judiciary.md": {
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-18",
-      "mentions": 2,
+      "lastSeen": "2026-12-25",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-09"
@@ -643,16 +643,16 @@
     },
     "Syria.md": {
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-23",
-      "mentions": 2,
+      "lastSeen": "2026-12-25",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-20"
     },
     "Malaysia.md": {
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
-      "mentions": 1,
+      "lastSeen": "2026-12-25",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-21"
@@ -1210,13 +1210,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-24",
-      "materiallyUpdated": "2026-12-24",
-      "validUntil": "2026-12-30",
-      "nextReview": "2026-12-25",
-      "horizon": "the next 30 days",
+      "reviewed": "2026-12-25",
+      "materiallyUpdated": "2026-12-25",
+      "validUntil": "2027-01-01",
+      "nextReview": "2026-12-26",
+      "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The first holiday ceasefire may temporarily reduce some risks around Ukraine and the Black Sea, but the heavy strikes immediately beforehand make monitoring and continued European defensive support likely priorities. A wider security arrangement remains uncertain.",
+      "assessment": "The Christmas pause appears to have reduced major strikes, but reciprocal accusations and uncertainty over monitoring make a longer halt difficult. European support for extending the ceasefire may keep diplomacy active without securing agreement from Moscow.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1737,19 +1737,23 @@
         {
           "label": "Pre-ceasefire strikes and ceasefire announcement",
           "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+        },
+        {
+          "label": "Christmas ceasefire and European support for extension",
+          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-24",
-      "materiallyUpdated": "2026-12-24",
-      "validUntil": "2026-12-30",
-      "nextReview": "2026-12-25",
-      "horizon": "the next 30 days",
+      "reviewed": "2026-12-25",
+      "materiallyUpdated": "2026-12-25",
+      "validUntil": "2027-01-01",
+      "nextReview": "2026-12-26",
+      "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The first holiday pause has begun according to Moscow, after lethal strikes on Ukrainian cities. Reciprocal compliance and the handling of reported violations are likely to determine whether the remaining scheduled pauses offer an opening for talks.",
+      "assessment": "Moscow is likely to keep its commitments limited to the scheduled holiday windows unless talks produce a wider agreement. Russian and Ukrainian authorities reported violations during the first pause, even as both described a reduction in major strikes.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -2319,19 +2323,23 @@
         {
           "label": "Pre-ceasefire strikes and ceasefire announcement",
           "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+        },
+        {
+          "label": "Russia and Ukraine dispute ceasefire compliance",
+          "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-23",
-      "materiallyUpdated": "2026-12-23",
-      "validUntil": "2026-12-30",
-      "nextReview": "2026-12-24",
-      "horizon": "the next 30 days",
+      "reviewed": "2026-12-25",
+      "materiallyUpdated": "2026-12-25",
+      "validUntil": "2027-01-01",
+      "nextReview": "2026-12-26",
+      "horizon": "the next week",
       "confidence": "low",
-      "assessment": "The US–Iran confrontation is likely to remain centred on military and economic pressure, with attacks on shipping and Saudi energy infrastructure increasing the risk of a wider regional escalation. Multiple tanker strikes and renewed Houthi claims show that aligned groups can still disrupt energy routes, while Tehran’s threat of revenge after suspected assassinations adds another possible trigger even as the new Israeli government signals caution on further unilateral action.",
+      "assessment": "Regional military pressure is likely to persist without a broad diplomatic agreement. Fresh Houthi claims in Saudi Arabia and reported attacks on shipping off Oman suggest disruptions may continue across multiple areas; responsibility for individual maritime incidents remains uncertain.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2794,19 +2802,23 @@
         {
           "label": "Trump and Eisenkot discuss Iran policy",
           "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+        },
+        {
+          "label": "Regional attacks and shipping disruption",
+          "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-23",
-      "materiallyUpdated": "2026-12-23",
-      "validUntil": "2026-12-30",
-      "nextReview": "2026-12-24",
-      "horizon": "the next 30 days",
+      "reviewed": "2026-12-25",
+      "materiallyUpdated": "2026-12-25",
+      "validUntil": "2027-01-01",
+      "nextReview": "2026-12-26",
+      "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Commercial traffic through the Strait of Hormuz and adjacent Gulf routes is likely to remain possible but dangerous, intermittent and expensive after at least four tanker attacks during the week. A new strike in Basra and reported explosions affecting tankers near Iraq and the UAE reinforce the risk of wider disruption, while conflicting attribution and competing security arrangements make rapid normalisation unlikely.",
+      "assessment": "Shipping through Hormuz and nearby waters is likely to remain hazardous even where commercial traffic continues. The tanker incident and separate tugboat damage off Oman point to risks beyond the strait, with further disruption more likely than a quick return to normal transit.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "Regional navies and port authorities will increase surveillance and protective measures around tanker routes.",
@@ -3073,6 +3085,10 @@
         {
           "label": "Gulf tanker and Saudi energy attacks",
           "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+        },
+        {
+          "label": "Tanker and tugboat incidents off Oman",
+          "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
         }
       ]
     },
