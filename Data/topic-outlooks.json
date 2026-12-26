@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-25",
-      "mentions": 9,
+      "lastSeen": "2026-12-26",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-22",
-      "mentions": 57,
+      "lastSeen": "2026-12-26",
+      "mentions": 58,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -115,8 +115,8 @@
     },
     "Swiss-Climate-Policy.md": {
       "firstSeen": "2026-09-27",
-      "lastSeen": "2026-12-14",
-      "mentions": 15,
+      "lastSeen": "2026-12-26",
+      "mentions": 16,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -195,24 +195,24 @@
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-25",
-      "mentions": 33,
+      "lastSeen": "2026-12-26",
+      "mentions": 34,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-25",
-      "mentions": 34,
+      "lastSeen": "2026-12-26",
+      "mentions": 35,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Red-Sea-Shipping.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-18",
-      "mentions": 22,
+      "lastSeen": "2026-12-26",
+      "mentions": 23,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -323,8 +323,8 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-21",
-      "mentions": 20,
+      "lastSeen": "2026-12-26",
+      "mentions": 21,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -379,8 +379,8 @@
     },
     "Vatican.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-10-11",
-      "mentions": 1,
+      "lastSeen": "2026-12-26",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -435,8 +435,8 @@
     },
     "Nigeria.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-08",
-      "mentions": 5,
+      "lastSeen": "2026-12-26",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
@@ -491,8 +491,8 @@
     },
     "Iraq.md": {
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-21",
-      "mentions": 2,
+      "lastSeen": "2026-12-26",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-06"
@@ -523,8 +523,8 @@
     },
     "Swiss-Cantonal-Politics.md": {
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-25",
-      "mentions": 7,
+      "lastSeen": "2026-12-26",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-10"
@@ -659,8 +659,8 @@
     },
     "Bangladesh.md": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "mentions": 1,
+      "lastSeen": "2026-12-26",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-22"
@@ -704,6 +704,14 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-24"
+    },
+    "Uzbekistan.md": {
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-26"
     }
   },
   "outlooks": {
@@ -1210,13 +1218,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-25",
-      "materiallyUpdated": "2026-12-25",
-      "validUntil": "2027-01-01",
-      "nextReview": "2026-12-26",
+      "reviewed": "2026-12-26",
+      "materiallyUpdated": "2026-12-26",
+      "validUntil": "2027-01-02",
+      "nextReview": "2026-12-27",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The Christmas pause appears to have reduced major strikes, but reciprocal accusations and uncertainty over monitoring make a longer halt difficult. European support for extending the ceasefire may keep diplomacy active without securing agreement from Moscow.",
+      "assessment": "Finland’s assessment that it intercepted a likely Russian cruise missile increases the risk of an unintended confrontation. NATO allies are likely to keep coordinating airspace monitoring while governments assess whether the holiday pauses can reduce cross-border risks.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1741,19 +1749,23 @@
         {
           "label": "Christmas ceasefire and European support for extension",
           "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+        },
+        {
+          "label": "Finnish government assessment of airspace incident",
+          "url": "https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-25",
-      "materiallyUpdated": "2026-12-25",
-      "validUntil": "2027-01-01",
-      "nextReview": "2026-12-26",
+      "reviewed": "2026-12-26",
+      "materiallyUpdated": "2026-12-26",
+      "validUntil": "2027-01-02",
+      "nextReview": "2026-12-27",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "Moscow is likely to keep its commitments limited to the scheduled holiday windows unless talks produce a wider agreement. Russian and Ukrainian authorities reported violations during the first pause, even as both described a reduction in major strikes.",
+      "assessment": "The Christmas truce showed that a limited halt to major long-range strikes is possible despite continued fighting near the front. Moscow is likely to favour the existing short windows unless it agrees to a broader arrangement.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -2327,19 +2339,23 @@
         {
           "label": "Russia and Ukraine dispute ceasefire compliance",
           "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+        },
+        {
+          "label": "US military findings on the Christmas truce",
+          "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-25",
-      "materiallyUpdated": "2026-12-25",
-      "validUntil": "2027-01-01",
-      "nextReview": "2026-12-26",
+      "reviewed": "2026-12-26",
+      "materiallyUpdated": "2026-12-26",
+      "validUntil": "2027-01-02",
+      "nextReview": "2026-12-27",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Regional military pressure is likely to persist without a broad diplomatic agreement. Fresh Houthi claims in Saudi Arabia and reported attacks on shipping off Oman suggest disruptions may continue across multiple areas; responsibility for individual maritime incidents remains uncertain.",
+      "assessment": "The claim by Kataib Hezbollah and Kuwait’s attribution of drone attacks to groups in Iraq point to continued regional pressure. Baghdad will likely face more demands to constrain armed factions while attribution and the risk of retaliation remain uncertain.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2806,6 +2822,14 @@
         {
           "label": "Regional attacks and shipping disruption",
           "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+        },
+        {
+          "label": "Kuwait foreign ministry’s account of the attacks",
+          "url": "https://new.streetinsider.com/Reuters/Drone%2Battacks%2Bon%2BKuwait%2Bwere%2Blaunched%2Bfrom%2BIraqi%2Bterritory%2C%2BKuwait%2Bforeign%2Bministry%2Bsays/27514790.html"
+        },
+        {
+          "label": "Kataib Hezbollah claim",
+          "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115"
         }
       ]
     },
@@ -3095,13 +3119,13 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-24",
-      "materiallyUpdated": "2026-12-24",
-      "validUntil": "2026-12-30",
-      "nextReview": "2026-12-25",
-      "horizon": "the next 30 days",
+      "reviewed": "2026-12-26",
+      "materiallyUpdated": "2026-12-26",
+      "validUntil": "2027-01-02",
+      "nextReview": "2026-12-27",
+      "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Ukraine is likely to prioritise emergency repairs and civilian protection while the first holiday pause is tested. Kyiv has indicated willingness to extend a pause beyond January 8, but a longer break depends on Russian agreement.",
+      "assessment": "US monitoring reported no major long-range strikes during the Christmas pause, even as local attacks continued. Kyiv is likely to press for wider monitoring and civilian protection ahead of the next scheduled pause.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
@@ -3222,6 +3246,10 @@
         {
           "label": "Pre-ceasefire strikes and ceasefire announcement",
           "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+        },
+        {
+          "label": "US military findings on the Christmas truce",
+          "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
         }
       ]
     }
