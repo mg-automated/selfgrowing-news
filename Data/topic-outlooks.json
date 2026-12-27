@@ -51,8 +51,8 @@
     },
     "Ethiopia.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-25",
-      "mentions": 8,
+      "lastSeen": "2026-12-27",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -75,16 +75,16 @@
     },
     "Palestinian-Politics.md": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-25",
-      "mentions": 21,
+      "lastSeen": "2026-12-27",
+      "mentions": 22,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-10"
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-23",
-      "mentions": 36,
+      "lastSeen": "2026-12-27",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -155,8 +155,8 @@
     },
     "Brazil.md": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-24",
-      "mentions": 11,
+      "lastSeen": "2026-12-27",
+      "mentions": 12,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -171,8 +171,8 @@
     },
     "Myanmar.md": {
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
-      "mentions": 7,
+      "lastSeen": "2026-12-27",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -195,16 +195,16 @@
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-26",
-      "mentions": 34,
+      "lastSeen": "2026-12-27",
+      "mentions": 35,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-26",
-      "mentions": 35,
+      "lastSeen": "2026-12-27",
+      "mentions": 36,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-23",
-      "mentions": 62,
+      "lastSeen": "2026-12-27",
+      "mentions": 63,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,24 +251,24 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-25",
-      "mentions": 52,
+      "lastSeen": "2026-12-27",
+      "mentions": 53,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-24",
-      "mentions": 45,
+      "lastSeen": "2026-12-27",
+      "mentions": 46,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-25",
-      "mentions": 35,
+      "lastSeen": "2026-12-27",
+      "mentions": 36,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -491,8 +491,8 @@
     },
     "Iraq.md": {
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-26",
-      "mentions": 3,
+      "lastSeen": "2026-12-27",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-06"
@@ -515,8 +515,8 @@
     },
     "Sudan.md": {
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-28",
-      "mentions": 5,
+      "lastSeen": "2026-12-27",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-09"
@@ -718,13 +718,13 @@
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-24",
-      "materiallyUpdated": "2026-12-24",
+      "reviewed": "2026-12-27",
+      "materiallyUpdated": "2026-12-27",
       "validUntil": "2027-01-05",
-      "nextReview": "2026-12-27",
-      "horizon": "the next 30 days",
+      "nextReview": "2026-12-30",
+      "horizon": "through early January",
       "confidence": "medium",
-      "assessment": "Independent testing is likely to receive greater attention as developers expand internal use of AI agents. METR’s Anthropic assessment documented monitoring gaps in controlled tests, reinforcing the case for independent evidence before broader deployment.",
+      "assessment": "AI oversight is likely to develop on two fronts: stronger evidence for safe agent deployment and clearer rules for the data used to train and run models. China’s data agenda points to more guidance and infrastructure investment, though implementation details remain open.",
       "likelyDevelopments": [
         "AI laboratories will expand controlled access to advanced agentic research systems while adding stronger logging and review mechanisms.",
         "Companies will test advanced models in chip design, cybersecurity and scientific work under restricted partnerships.",
@@ -1212,19 +1212,23 @@
         {
           "label": "METR independent assessment",
           "url": "https://evals.alignment.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        },
+        {
+          "label": "China’s national data work conference",
+          "url": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261226_1410825.html"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-26",
-      "materiallyUpdated": "2026-12-26",
-      "validUntil": "2027-01-02",
-      "nextReview": "2026-12-27",
+      "reviewed": "2026-12-27",
+      "materiallyUpdated": "2026-12-27",
+      "validUntil": "2027-01-03",
+      "nextReview": "2026-12-28",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "Finland’s assessment that it intercepted a likely Russian cruise missile increases the risk of an unintended confrontation. NATO allies are likely to keep coordinating airspace monitoring while governments assess whether the holiday pauses can reduce cross-border risks.",
+      "assessment": "The resumption of large strikes immediately after the Christmas pause makes additional European coordination and support likely. The remaining holiday windows may reduce attacks temporarily, but a reliable longer pause remains uncertain.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1753,19 +1757,23 @@
         {
           "label": "Finnish government assessment of airspace incident",
           "url": "https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/"
+        },
+        {
+          "label": "Post-truce strikes on Kyiv",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-26",
-      "materiallyUpdated": "2026-12-26",
-      "validUntil": "2027-01-02",
-      "nextReview": "2026-12-27",
+      "reviewed": "2026-12-27",
+      "materiallyUpdated": "2026-12-27",
+      "validUntil": "2027-01-03",
+      "nextReview": "2026-12-28",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The Christmas truce showed that a limited halt to major long-range strikes is possible despite continued fighting near the front. Moscow is likely to favour the existing short windows unless it agrees to a broader arrangement.",
+      "assessment": "The first Christmas pause did not extend beyond its original window, and large Russian strikes resumed soon afterward. Moscow is likely to keep any subsequent restraint tied to the short scheduled pauses in the absence of a wider agreement.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -2343,19 +2351,23 @@
         {
           "label": "US military findings on the Christmas truce",
           "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+        },
+        {
+          "label": "Post-truce strikes on Kyiv",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-26",
-      "materiallyUpdated": "2026-12-26",
-      "validUntil": "2027-01-02",
-      "nextReview": "2026-12-27",
+      "reviewed": "2026-12-27",
+      "materiallyUpdated": "2026-12-27",
+      "validUntil": "2027-01-03",
+      "nextReview": "2026-12-28",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "The claim by Kataib Hezbollah and Kuwait’s attribution of drone attacks to groups in Iraq point to continued regional pressure. Baghdad will likely face more demands to constrain armed factions while attribution and the risk of retaliation remain uncertain.",
+      "assessment": "Pressure on Iran-aligned groups is likely to increase after Iraq raised its security alert and Saudi Arabia reported civilian deaths after a Houthi missile interception. A broader settlement remains unlikely while both crises have the potential to widen.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2830,6 +2842,14 @@
         {
           "label": "Kataib Hezbollah claim",
           "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115"
+        },
+        {
+          "label": "Iraq raises nationwide security alert",
+          "url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/"
+        },
+        {
+          "label": "Saudi authorities report deaths in Riyadh",
+          "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
         }
       ]
     },
