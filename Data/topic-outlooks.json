@@ -51,8 +51,8 @@
     },
     "Ethiopia.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-27",
-      "mentions": 9,
+      "lastSeen": "2026-12-28",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-27",
-      "mentions": 37,
+      "lastSeen": "2026-12-28",
+      "mentions": 38,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-25",
-      "mentions": 73,
+      "lastSeen": "2026-12-28",
+      "mentions": 74,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-27",
-      "mentions": 63,
+      "lastSeen": "2026-12-28",
+      "mentions": 64,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-27",
-      "mentions": 53,
+      "lastSeen": "2026-12-28",
+      "mentions": 54,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -267,24 +267,24 @@
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-27",
-      "mentions": 36,
+      "lastSeen": "2026-12-28",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Lebanon.md": {
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-24",
-      "mentions": 5,
+      "lastSeen": "2026-12-28",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-25",
-      "mentions": 65,
+      "lastSeen": "2026-12-28",
+      "mentions": 66,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -299,8 +299,8 @@
     },
     "Serbia.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-14",
-      "mentions": 9,
+      "lastSeen": "2026-12-28",
+      "mentions": 10,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -515,8 +515,8 @@
     },
     "Sudan.md": {
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-27",
-      "mentions": 6,
+      "lastSeen": "2026-12-28",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-09"
@@ -531,8 +531,8 @@
     },
     "Haiti.md": {
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-16",
-      "mentions": 1,
+      "lastSeen": "2026-12-28",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-16"
@@ -1222,13 +1222,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-27",
-      "materiallyUpdated": "2026-12-27",
-      "validUntil": "2027-01-03",
-      "nextReview": "2026-12-28",
+      "reviewed": "2026-12-28",
+      "materiallyUpdated": "2026-12-28",
+      "validUntil": "2027-01-04",
+      "nextReview": "2026-12-29",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The resumption of large strikes immediately after the Christmas pause makes additional European coordination and support likely. The remaining holiday windows may reduce attacks temporarily, but a reliable longer pause remains uncertain.",
+      "assessment": "The proposed OSCE chair rotation offers a route to institutional continuity if the silence procedure expires without objection. That diplomatic progress is unlikely to resolve the conflict in Ukraine, where Moscow continues to oppose a permanent ceasefire.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1251,6 +1251,15 @@
           "source": {
             "label": "Holiday ceasefires and prisoner exchange",
             "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "reviewFrom": "2026-12-31",
+          "description": "The proposed OSCE chairmanship rotation is scheduled for adoption if no participating state objects before the silence procedure expires.",
+          "source": {
+            "label": "Proposed OSCE chair rotation",
+            "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-foreign-minister-says-agreement-found-on-osce-chair/92600959"
           }
         }
       ],
@@ -1761,6 +1770,10 @@
         {
           "label": "Post-truce strikes on Kyiv",
           "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        },
+        {
+          "label": "Switzerland announces proposed OSCE chair rotation",
+          "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-foreign-minister-says-agreement-found-on-osce-chair/92600959"
         }
       ]
     },
@@ -2361,13 +2374,13 @@
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-27",
-      "materiallyUpdated": "2026-12-27",
-      "validUntil": "2027-01-03",
-      "nextReview": "2026-12-28",
+      "reviewed": "2026-12-28",
+      "materiallyUpdated": "2026-12-28",
+      "validUntil": "2027-01-04",
+      "nextReview": "2026-12-29",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Pressure on Iran-aligned groups is likely to increase after Iraq raised its security alert and Saudi Arabia reported civilian deaths after a Houthi missile interception. A broader settlement remains unlikely while both crises have the potential to widen.",
+      "assessment": "A reported US invitation opens a possible channel, but near-term negotiations remain uncertain. Tehran has not responded publicly and its nuclear chief ruled out talks on transferring enriched uranium abroad.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2850,19 +2863,27 @@
         {
           "label": "Saudi authorities report deaths in Riyadh",
           "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+        },
+        {
+          "label": "Reported US invitation for direct talks",
+          "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
+        },
+        {
+          "label": "Iranian nuclear chief rules out uranium transfer talks",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-25",
-      "materiallyUpdated": "2026-12-25",
-      "validUntil": "2027-01-01",
-      "nextReview": "2026-12-26",
+      "reviewed": "2026-12-28",
+      "materiallyUpdated": "2026-12-28",
+      "validUntil": "2027-01-04",
+      "nextReview": "2026-12-29",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Shipping through Hormuz and nearby waters is likely to remain hazardous even where commercial traffic continues. The tanker incident and separate tugboat damage off Oman point to risks beyond the strait, with further disruption more likely than a quick return to normal transit.",
+      "assessment": "Shipping is likely to remain exposed to disruption. A reported US proposal for direct talks offers a possible channel, but Tehran has not responded and continues to tie changes in transit restrictions to broader conditions.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "Regional navies and port authorities will increase surveillance and protective measures around tanker routes.",
@@ -3133,19 +3154,23 @@
         {
           "label": "Tanker and tugboat incidents off Oman",
           "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+        },
+        {
+          "label": "Reported US overture and Iranian conditions",
+          "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
         }
       ]
     },
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-26",
-      "materiallyUpdated": "2026-12-26",
-      "validUntil": "2027-01-02",
-      "nextReview": "2026-12-27",
+      "reviewed": "2026-12-28",
+      "materiallyUpdated": "2026-12-28",
+      "validUntil": "2027-01-04",
+      "nextReview": "2026-12-29",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "US monitoring reported no major long-range strikes during the Christmas pause, even as local attacks continued. Kyiv is likely to press for wider monitoring and civilian protection ahead of the next scheduled pause.",
+      "assessment": "Ukraine is likely to continue seeking a longer pause, but Lavrov’s rejection of a permanent ceasefire limits prospects for agreement. The remaining holiday windows are more likely to yield short pauses than a durable halt.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
@@ -3270,6 +3295,10 @@
         {
           "label": "US military findings on the Christmas truce",
           "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+        },
+        {
+          "label": "Lavrov rejects permanent ceasefire",
+          "url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/"
         }
       ]
     }
