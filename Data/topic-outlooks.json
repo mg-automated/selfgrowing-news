@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-26",
-      "mentions": 10,
+      "lastSeen": "2026-12-29",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-26",
-      "mentions": 58,
+      "lastSeen": "2026-12-29",
+      "mentions": 59,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-28",
-      "mentions": 38,
+      "lastSeen": "2026-12-29",
+      "mentions": 39,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-28",
-      "mentions": 74,
+      "lastSeen": "2026-12-29",
+      "mentions": 75,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -155,8 +155,8 @@
     },
     "Brazil.md": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-27",
-      "mentions": 12,
+      "lastSeen": "2026-12-29",
+      "mentions": 13,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -251,8 +251,8 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-28",
-      "mentions": 54,
+      "lastSeen": "2026-12-29",
+      "mentions": 55,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -323,8 +323,8 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-26",
-      "mentions": 21,
+      "lastSeen": "2026-12-29",
+      "mentions": 22,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -587,8 +587,8 @@
     },
     "International-Criminal-Court.md": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-11",
-      "mentions": 2,
+      "lastSeen": "2026-12-29",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-01"
@@ -659,8 +659,8 @@
     },
     "Bangladesh.md": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-26",
-      "mentions": 2,
+      "lastSeen": "2026-12-29",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-22"
@@ -712,6 +712,22 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-26"
+    },
+    "Cuba.md": {
+      "firstSeen": "2026-09-27",
+      "lastSeen": "2026-12-29",
+      "mentions": 2,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-29"
+    },
+    "Thailand.md": {
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-29"
     }
   },
   "outlooks": {
@@ -1222,13 +1238,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-28",
-      "materiallyUpdated": "2026-12-28",
-      "validUntil": "2027-01-04",
-      "nextReview": "2026-12-29",
+      "reviewed": "2026-12-29",
+      "materiallyUpdated": "2026-12-29",
+      "validUntil": "2027-01-05",
+      "nextReview": "2026-12-30",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The proposed OSCE chair rotation offers a route to institutional continuity if the silence procedure expires without objection. That diplomatic progress is unlikely to resolve the conflict in Ukraine, where Moscow continues to oppose a permanent ceasefire.",
+      "assessment": "European responses are likely to remain uneven: Slovakia is maintaining direct contact with Moscow, while Italy is preparing to extend its authority to support Ukraine. The pending OSCE chair rotation still offers a path to institutional continuity.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1774,19 +1790,27 @@
         {
           "label": "Switzerland announces proposed OSCE chair rotation",
           "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-foreign-minister-says-agreement-found-on-osce-chair/92600959"
+        },
+        {
+          "label": "Fico meets Putin on Ukraine and energy",
+          "url": "https://www.marketscreener.com/news/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-at-informal-kremlin-talks-ce7959dbde89fe2c"
+        },
+        {
+          "label": "Italy plans to extend Ukraine aid authority",
+          "url": "https://www.reuters.com/world/italy-set-approve-ukraine-aid-decree-may-hold-off-military-supplies-2026-12-28/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-27",
-      "materiallyUpdated": "2026-12-27",
-      "validUntil": "2027-01-03",
-      "nextReview": "2026-12-28",
+      "reviewed": "2026-12-29",
+      "materiallyUpdated": "2026-12-29",
+      "validUntil": "2027-01-05",
+      "nextReview": "2026-12-30",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "The first Christmas pause did not extend beyond its original window, and large Russian strikes resumed soon afterward. Moscow is likely to keep any subsequent restraint tied to the short scheduled pauses in the absence of a wider agreement.",
+      "assessment": "Moscow is likely to continue bilateral contacts with individual European governments while resisting a broader ceasefire. Fico’s Kremlin meeting keeps a channel open on Ukraine and energy without establishing a new negotiating framework.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -2368,19 +2392,23 @@
         {
           "label": "Post-truce strikes on Kyiv",
           "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        },
+        {
+          "label": "Fico meets Putin on Ukraine and energy",
+          "url": "https://www.marketscreener.com/news/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-at-informal-kremlin-talks-ce7959dbde89fe2c"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-28",
-      "materiallyUpdated": "2026-12-28",
-      "validUntil": "2027-01-04",
-      "nextReview": "2026-12-29",
+      "reviewed": "2026-12-29",
+      "materiallyUpdated": "2026-12-29",
+      "validUntil": "2027-01-05",
+      "nextReview": "2026-12-30",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "A reported US invitation opens a possible channel, but near-term negotiations remain uncertain. Tehran has not responded publicly and its nuclear chief ruled out talks on transferring enriched uranium abroad.",
+      "assessment": "Direct talks remain unlikely in the near term unless the parties narrow their disagreement over what can be negotiated. Tehran confirmed receiving a US overture but made the lifting of sanctions and an end to the blockade and hostilities conditions for starting talks.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2871,6 +2899,10 @@
         {
           "label": "Iranian nuclear chief rules out uranium transfer talks",
           "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/"
+        },
+        {
+          "label": "Iran sets conditions for US talks",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
         }
       ]
     },
@@ -3164,13 +3196,13 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-28",
-      "materiallyUpdated": "2026-12-28",
-      "validUntil": "2027-01-04",
-      "nextReview": "2026-12-29",
+      "reviewed": "2026-12-29",
+      "materiallyUpdated": "2026-12-29",
+      "validUntil": "2027-01-05",
+      "nextReview": "2026-12-30",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Ukraine is likely to continue seeking a longer pause, but Lavrov’s rejection of a permanent ceasefire limits prospects for agreement. The remaining holiday windows are more likely to yield short pauses than a durable halt.",
+      "assessment": "Kyiv is likely to keep pressing for longer pauses and continued external assistance. Italy’s planned aid decree points to continuity, but the timing and mix of support remain uncertain, and the bilateral Fico–Putin meeting produced no reported ceasefire agreement.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
@@ -3299,6 +3331,10 @@
         {
           "label": "Lavrov rejects permanent ceasefire",
           "url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/"
+        },
+        {
+          "label": "Italy plans to extend Ukraine aid authority",
+          "url": "https://www.reuters.com/world/italy-set-approve-ukraine-aid-decree-may-hold-off-military-supplies-2026-12-28/"
         }
       ]
     }
