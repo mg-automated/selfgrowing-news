@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-29",
-      "mentions": 59,
+      "lastSeen": "2026-12-30",
+      "mentions": 60,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-29",
-      "mentions": 75,
+      "lastSeen": "2026-12-30",
+      "mentions": 76,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -147,8 +147,8 @@
     },
     "OpenAI.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-22",
-      "mentions": 24,
+      "lastSeen": "2026-12-30",
+      "mentions": 25,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-01"
@@ -187,8 +187,8 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-24",
-      "mentions": 38,
+      "lastSeen": "2026-12-30",
+      "mentions": 39,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,8 +227,8 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-28",
-      "mentions": 64,
+      "lastSeen": "2026-12-30",
+      "mentions": 65,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -323,8 +323,8 @@
     },
     "Swiss-Cybersecurity.md": {
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-29",
-      "mentions": 22,
+      "lastSeen": "2026-12-30",
+      "mentions": 23,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-29"
@@ -363,8 +363,8 @@
     },
     "Venezuela.md": {
       "firstSeen": "2026-09-24",
-      "lastSeen": "2026-12-15",
-      "mentions": 7,
+      "lastSeen": "2026-12-30",
+      "mentions": 8,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -387,8 +387,8 @@
     },
     "South-Korea.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-24",
-      "mentions": 10,
+      "lastSeen": "2026-12-30",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -491,8 +491,8 @@
     },
     "Iraq.md": {
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-27",
-      "mentions": 4,
+      "lastSeen": "2026-12-30",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-06"
@@ -571,8 +571,8 @@
     },
     "Argentina.md": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "mentions": 1,
+      "lastSeen": "2026-12-30",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-29"
@@ -715,8 +715,8 @@
     },
     "Cuba.md": {
       "firstSeen": "2026-09-27",
-      "lastSeen": "2026-12-29",
-      "mentions": 2,
+      "lastSeen": "2026-12-30",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-29"
@@ -728,26 +728,44 @@
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-29"
+    },
+    "Space-Communications.md": {
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "mentions": 1,
+      "attempts": 0,
+      "lastAttempt": null,
+      "eligibleAfter": "2026-12-30"
     }
   },
   "outlooks": {
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-27",
-      "materiallyUpdated": "2026-12-27",
-      "validUntil": "2027-01-05",
-      "nextReview": "2026-12-30",
-      "horizon": "through early January",
+      "reviewed": "2026-12-30",
+      "materiallyUpdated": "2026-12-30",
+      "validUntil": "2027-02-09",
+      "nextReview": "2027-01-02",
+      "horizon": "through the scheduled February hearing",
       "confidence": "medium",
-      "assessment": "AI oversight is likely to develop on two fronts: stronger evidence for safe agent deployment and clearer rules for the data used to train and run models. China’s data agenda points to more guidance and infrastructure investment, though implementation details remain open.",
+      "assessment": "US congressional scrutiny of frontier AI companies is likely to intensify as the incoming House majority prepares its oversight agenda. A February hearing is scheduled, but the timetable and scope of any binding legislation remain uncertain.",
       "likelyDevelopments": [
         "AI laboratories will expand controlled access to advanced agentic research systems while adding stronger logging and review mechanisms.",
         "Companies will test advanced models in chip design, cybersecurity and scientific work under restricted partnerships.",
         "Governments and companies will continue pursuing bilateral safeguards, regional rules and voluntary commitments rather than a single global AI regime.",
         "High-bandwidth memory, advanced manufacturing, cryptographic migration and financing will remain constraints on deployment."
       ],
-      "upcomingEvents": [],
+      "upcomingEvents": [
+        {
+          "date": "2027-02-09",
+          "reviewFrom": "2027-02-09",
+          "description": "US House hearing with frontier AI executives is scheduled.",
+          "source": {
+            "label": "US House announcement",
+            "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+          }
+        }
+      ],
       "changeSignals": [
         "Independent evidence that agent decisions can be reconstructed reliably from logs or monitoring systems",
         "A major safety or cybersecurity incident involving an autonomous AI agent",
@@ -1232,6 +1250,10 @@
         {
           "label": "China’s national data work conference",
           "url": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261226_1410825.html"
+        },
+        {
+          "label": "US House announcement",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
         }
       ]
     },
@@ -1804,13 +1826,13 @@
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-29",
-      "materiallyUpdated": "2026-12-29",
-      "validUntil": "2027-01-05",
-      "nextReview": "2026-12-30",
-      "horizon": "the next week",
+      "reviewed": "2026-12-30",
+      "materiallyUpdated": "2026-12-30",
+      "validUntil": "2027-01-08",
+      "nextReview": "2026-12-31",
+      "horizon": "through the announced holiday pauses",
       "confidence": "medium",
-      "assessment": "Moscow is likely to continue bilateral contacts with individual European governments while resisting a broader ceasefire. Fico’s Kremlin meeting keeps a channel open on Ukraine and energy without establishing a new negotiating framework.",
+      "assessment": "Moscow is likely to pursue limited humanitarian and holiday arrangements while maintaining military pressure. The newly announced prisoner exchange provides a near-term test of implementation, with no clear sign that Moscow is ready to accept a permanent ceasefire.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -1818,6 +1840,15 @@
         "Implementation disputes will determine whether holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
+        {
+          "date": "2026-12-30",
+          "reviewFrom": "2026-12-30",
+          "description": "Russia’s negotiator announced a prisoner exchange scheduled for December 30 and 31.",
+          "source": {
+            "label": "Reuters on the announced prisoner exchange",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+          }
+        },
         {
           "date": "2026-12-31",
           "reviewFrom": "2026-12-31",
@@ -2396,19 +2427,23 @@
         {
           "label": "Fico meets Putin on Ukraine and energy",
           "url": "https://www.marketscreener.com/news/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-at-informal-kremlin-talks-ce7959dbde89fe2c"
+        },
+        {
+          "label": "Reuters on the announced prisoner exchange",
+          "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-29",
-      "materiallyUpdated": "2026-12-29",
+      "reviewed": "2026-12-30",
+      "materiallyUpdated": "2026-12-30",
       "validUntil": "2027-01-05",
-      "nextReview": "2026-12-30",
+      "nextReview": "2026-12-31",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Direct talks remain unlikely in the near term unless the parties narrow their disagreement over what can be negotiated. Tehran confirmed receiving a US overture but made the lifting of sanctions and an end to the blockade and hostilities conditions for starting talks.",
+      "assessment": "A near-term diplomatic breakthrough with Washington appears unlikely while Tehran maintains its stated conditions for talks. Reuters reporting on increased support for Kataib Hezbollah suggests Tehran is also resisting pressure on its regional allies, with Baghdad’s disarmament effort a key test.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2903,6 +2938,10 @@
         {
           "label": "Iran sets conditions for US talks",
           "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"
+        },
+        {
+          "label": "Reuters on Iranian support for Kataib Hezbollah",
+          "url": "https://www.reuters.com/world/middle-east/iran-boosts-arms-cash-iraqi-militia-ally-facing-government-pressure-2026-12-29/"
         }
       ]
     },
@@ -3196,19 +3235,28 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-29",
-      "materiallyUpdated": "2026-12-29",
-      "validUntil": "2027-01-05",
-      "nextReview": "2026-12-30",
-      "horizon": "the next week",
+      "reviewed": "2026-12-30",
+      "materiallyUpdated": "2026-12-30",
+      "validUntil": "2027-01-08",
+      "nextReview": "2026-12-31",
+      "horizon": "through the announced holiday pauses",
       "confidence": "low",
-      "assessment": "Kyiv is likely to keep pressing for longer pauses and continued external assistance. Italy’s planned aid decree points to continuity, but the timing and mix of support remain uncertain, and the bilateral Fico–Putin meeting produced no reported ceasefire agreement.",
+      "assessment": "A prisoner exchange and short holiday pauses may proceed even as strikes continue. Kyiv is likely to prioritize air defence and winter infrastructure repairs, while a longer ceasefire remains uncertain.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
         "Further prisoner or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
+        {
+          "date": "2026-12-30",
+          "reviewFrom": "2026-12-30",
+          "description": "Russia’s negotiator announced a prisoner exchange scheduled for December 30 and 31.",
+          "source": {
+            "label": "Reuters on the announced prisoner exchange",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+          }
+        },
         {
           "date": "2026-12-31",
           "reviewFrom": "2026-12-31",
@@ -3335,6 +3383,10 @@
         {
           "label": "Italy plans to extend Ukraine aid authority",
           "url": "https://www.reuters.com/world/italy-set-approve-ukraine-aid-decree-may-hold-off-military-supplies-2026-12-28/"
+        },
+        {
+          "label": "Reuters on the announced prisoner exchange",
+          "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
         }
       ]
     }
