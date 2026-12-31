@@ -27,8 +27,8 @@
     },
     "India.md": {
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-29",
-      "mentions": 11,
+      "lastSeen": "2026-12-31",
+      "mentions": 12,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-05"
@@ -43,8 +43,8 @@
     },
     "Cybersecurity.md": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-30",
-      "mentions": 60,
+      "lastSeen": "2026-12-31",
+      "mentions": 61,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -91,8 +91,8 @@
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-30",
-      "mentions": 76,
+      "lastSeen": "2026-12-31",
+      "mentions": 77,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -171,8 +171,8 @@
     },
     "Myanmar.md": {
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-27",
-      "mentions": 8,
+      "lastSeen": "2026-12-31",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -187,24 +187,24 @@
     },
     "United-Nations.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-30",
-      "mentions": 39,
+      "lastSeen": "2026-12-31",
+      "mentions": 40,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Houthis.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-27",
-      "mentions": 35,
+      "lastSeen": "2026-12-31",
+      "mentions": 36,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
     },
     "Yemen-Conflict.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-27",
-      "mentions": 36,
+      "lastSeen": "2026-12-31",
+      "mentions": 37,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -227,16 +227,16 @@
     },
     "AI-Governance.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-30",
-      "mentions": 65,
+      "lastSeen": "2026-12-31",
+      "mentions": 66,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-19",
-      "mentions": 64,
+      "lastSeen": "2026-12-31",
+      "mentions": 65,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-28",
-      "mentions": 66,
+      "lastSeen": "2026-12-31",
+      "mentions": 67,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -379,16 +379,16 @@
     },
     "Vatican.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-26",
-      "mentions": 2,
+      "lastSeen": "2026-12-31",
+      "mentions": 3,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
     },
     "South-Korea.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-30",
-      "mentions": 11,
+      "lastSeen": "2026-12-31",
+      "mentions": 12,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -523,8 +523,8 @@
     },
     "Swiss-Cantonal-Politics.md": {
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-26",
-      "mentions": 8,
+      "lastSeen": "2026-12-31",
+      "mentions": 9,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-10"
@@ -667,8 +667,8 @@
     },
     "Greece.md": {
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "mentions": 1,
+      "lastSeen": "2026-12-31",
+      "mentions": 2,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-22"
@@ -715,8 +715,8 @@
     },
     "Cuba.md": {
       "firstSeen": "2026-09-27",
-      "lastSeen": "2026-12-30",
-      "mentions": 3,
+      "lastSeen": "2026-12-31",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-29"
@@ -742,13 +742,13 @@
     "Artificial-Intelligence.md": {
       "topic": "Topics/Artificial-Intelligence.md",
       "volatility": "medium",
-      "reviewed": "2026-12-30",
-      "materiallyUpdated": "2026-12-30",
+      "reviewed": "2026-12-31",
+      "materiallyUpdated": "2026-12-31",
       "validUntil": "2027-02-09",
-      "nextReview": "2027-01-02",
+      "nextReview": "2027-01-03",
       "horizon": "through the scheduled February hearing",
       "confidence": "medium",
-      "assessment": "US congressional scrutiny of frontier AI companies is likely to intensify as the incoming House majority prepares its oversight agenda. A February hearing is scheduled, but the timetable and scope of any binding legislation remain uncertain.",
+      "assessment": "US congressional scrutiny of frontier AI companies is likely to intensify ahead of the scheduled February hearing. Reported attempts to breach Anthropic reinforce the case for examining how major labs protect their systems, although binding rules remain uncertain.",
       "likelyDevelopments": [
         "AI laboratories will expand controlled access to advanced agentic research systems while adding stronger logging and review mechanisms.",
         "Companies will test advanced models in chip design, cybersecurity and scientific work under restricted partnerships.",
@@ -1254,19 +1254,23 @@
         {
           "label": "US House announcement",
           "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        },
+        {
+          "label": "Reuters on attempted Anthropic intrusions",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
         }
       ]
     },
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-29",
-      "materiallyUpdated": "2026-12-29",
+      "reviewed": "2026-12-31",
+      "materiallyUpdated": "2026-12-31",
       "validUntil": "2027-01-05",
-      "nextReview": "2026-12-30",
+      "nextReview": "2027-01-01",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "European responses are likely to remain uneven: Slovakia is maintaining direct contact with Moscow, while Italy is preparing to extend its authority to support Ukraine. The pending OSCE chair rotation still offers a path to institutional continuity.",
+      "assessment": "European support for Ukraine is likely to continue unevenly. Italy has approved the legal authority for aid but is holding back further military supplies, while the pending OSCE chair rotation could provide institutional continuity.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1820,19 +1824,23 @@
         {
           "label": "Italy plans to extend Ukraine aid authority",
           "url": "https://www.reuters.com/world/italy-set-approve-ukraine-aid-decree-may-hold-off-military-supplies-2026-12-28/"
+        },
+        {
+          "label": "ANSA on Italian aid decree",
+          "url": "https://www.ansa.it/english/news/politics/2026/12/29/cabinet-gives-green-light-to-new-decree-on-aid-to-ukraine_2f0df165-ac8f-4d5f-8ca3-932959f93a06.html"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-30",
-      "materiallyUpdated": "2026-12-30",
+      "reviewed": "2026-12-31",
+      "materiallyUpdated": "2026-12-31",
       "validUntil": "2027-01-08",
-      "nextReview": "2026-12-31",
+      "nextReview": "2027-01-01",
       "horizon": "through the announced holiday pauses",
       "confidence": "medium",
-      "assessment": "Moscow is likely to pursue limited humanitarian and holiday arrangements while maintaining military pressure. The newly announced prisoner exchange provides a near-term test of implementation, with no clear sign that Moscow is ready to accept a permanent ceasefire.",
+      "assessment": "The first prisoner handovers went ahead despite renewed strikes. Further limited exchanges and short pauses look more plausible than a lasting ceasefire; January peace talks are being discussed but are not yet scheduled.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -1841,12 +1849,12 @@
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-30",
-          "reviewFrom": "2026-12-30",
-          "description": "Russia’s negotiator announced a prisoner exchange scheduled for December 30 and 31.",
+          "date": "2026-12-31",
+          "reviewFrom": "2026-12-31",
+          "description": "The second day of prisoner handovers is scheduled.",
           "source": {
-            "label": "Reuters on the announced prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+            "label": "AP on first-day prisoner handovers",
+            "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
           }
         },
         {
@@ -2431,6 +2439,10 @@
         {
           "label": "Reuters on the announced prisoner exchange",
           "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+        },
+        {
+          "label": "AP on first-day prisoner handovers",
+          "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
         }
       ]
     },
@@ -3235,13 +3247,13 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-30",
-      "materiallyUpdated": "2026-12-30",
+      "reviewed": "2026-12-31",
+      "materiallyUpdated": "2026-12-31",
       "validUntil": "2027-01-08",
-      "nextReview": "2026-12-31",
+      "nextReview": "2027-01-01",
       "horizon": "through the announced holiday pauses",
       "confidence": "low",
-      "assessment": "A prisoner exchange and short holiday pauses may proceed even as strikes continue. Kyiv is likely to prioritize air defence and winter infrastructure repairs, while a longer ceasefire remains uncertain.",
+      "assessment": "The first day of the prisoner exchange succeeded despite continuing attacks. Kyiv is likely to keep pressing for air-defence help and infrastructure repairs even if the remaining handovers and holiday pauses proceed.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
@@ -3249,12 +3261,12 @@
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-30",
-          "reviewFrom": "2026-12-30",
-          "description": "Russia’s negotiator announced a prisoner exchange scheduled for December 30 and 31.",
+          "date": "2026-12-31",
+          "reviewFrom": "2026-12-31",
+          "description": "The second day of prisoner handovers is scheduled.",
           "source": {
-            "label": "Reuters on the announced prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+            "label": "AP on first-day prisoner handovers",
+            "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
           }
         },
         {
@@ -3387,6 +3399,10 @@
         {
           "label": "Reuters on the announced prisoner exchange",
           "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+        },
+        {
+          "label": "AP on first-day prisoner handovers",
+          "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
         }
       ]
     }
