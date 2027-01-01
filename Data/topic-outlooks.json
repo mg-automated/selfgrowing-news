@@ -59,8 +59,8 @@
     },
     "Germany.md": {
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-13",
-      "mentions": 16,
+      "lastSeen": "2027-01-01",
+      "mentions": 17,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-04"
@@ -83,24 +83,24 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-29",
-      "mentions": 39,
+      "lastSeen": "2027-01-01",
+      "mentions": 40,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-31",
-      "mentions": 77,
+      "lastSeen": "2027-01-01",
+      "mentions": 78,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "Taiwan.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-20",
-      "mentions": 20,
+      "lastSeen": "2027-01-01",
+      "mentions": 21,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-02"
@@ -235,8 +235,8 @@
     },
     "AI-Infrastructure.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-31",
-      "mentions": 65,
+      "lastSeen": "2027-01-01",
+      "mentions": 66,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -251,16 +251,16 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-29",
-      "mentions": 55,
+      "lastSeen": "2027-01-01",
+      "mentions": 56,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-27",
-      "mentions": 46,
+      "lastSeen": "2027-01-01",
+      "mentions": 47,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-31",
-      "mentions": 67,
+      "lastSeen": "2027-01-01",
+      "mentions": 68,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -499,8 +499,8 @@
     },
     "Legal-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-17",
-      "mentions": 10,
+      "lastSeen": "2027-01-01",
+      "mentions": 11,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-11-07"
@@ -715,8 +715,8 @@
     },
     "Cuba.md": {
       "firstSeen": "2026-09-27",
-      "lastSeen": "2026-12-31",
-      "mentions": 4,
+      "lastSeen": "2027-01-01",
+      "mentions": 5,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-29"
@@ -1264,13 +1264,13 @@
     "European-Security.md": {
       "topic": "Topics/European-Security.md",
       "volatility": "high",
-      "reviewed": "2026-12-31",
-      "materiallyUpdated": "2026-12-31",
+      "reviewed": "2027-01-01",
+      "materiallyUpdated": "2027-01-01",
       "validUntil": "2027-01-05",
-      "nextReview": "2027-01-01",
+      "nextReview": "2027-01-02",
       "horizon": "the next week",
       "confidence": "medium",
-      "assessment": "European support for Ukraine is likely to continue unevenly. Italy has approved the legal authority for aid but is holding back further military supplies, while the pending OSCE chair rotation could provide institutional continuity.",
+      "assessment": "The confirmed four-year OSCE chair arrangement makes institutional continuity more likely. It does not resolve the participating states’ differences over Russia’s war in Ukraine.",
       "likelyDevelopments": [
         "Romania and NATO allies will bring new anti-drone systems into operation and continue expanded Black Sea patrols.",
         "European governments and defence firms will strengthen physical and cyber protection against suspected Russian hybrid operations.",
@@ -1278,30 +1278,12 @@
       ],
       "upcomingEvents": [
         {
-          "date": "2026-12-31",
-          "reviewFrom": "2026-12-31",
-          "description": "Russia and Ukraine have agreed to a New Year ceasefire through January 2.",
-          "source": {
-            "label": "Holiday ceasefires and prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
-          }
-        },
-        {
           "date": "2027-01-06",
           "reviewFrom": "2027-01-06",
           "description": "Russia and Ukraine have agreed to an Orthodox Christmas ceasefire through January 8.",
           "source": {
             "label": "Holiday ceasefires and prisoner exchange",
             "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
-          }
-        },
-        {
-          "date": "2026-12-31",
-          "reviewFrom": "2026-12-31",
-          "description": "The proposed OSCE chairmanship rotation is scheduled for adoption if no participating state objects before the silence procedure expires.",
-          "source": {
-            "label": "Proposed OSCE chair rotation",
-            "url": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-foreign-minister-says-agreement-found-on-osce-chair/92600959"
           }
         }
       ],
@@ -1828,19 +1810,23 @@
         {
           "label": "ANSA on Italian aid decree",
           "url": "https://www.ansa.it/english/news/politics/2026/12/29/cabinet-gives-green-light-to-new-decree-on-aid-to-ukraine_2f0df165-ac8f-4d5f-8ca3-932959f93a06.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/osce-confirms-four-year-plan-future-chairs-switzerland-says-2026-12-31/"
         }
       ]
     },
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2026-12-31",
-      "materiallyUpdated": "2026-12-31",
+      "reviewed": "2027-01-01",
+      "materiallyUpdated": "2027-01-01",
       "validUntil": "2027-01-08",
-      "nextReview": "2027-01-01",
+      "nextReview": "2027-01-02",
       "horizon": "through the announced holiday pauses",
       "confidence": "medium",
-      "assessment": "The first prisoner handovers went ahead despite renewed strikes. Further limited exchanges and short pauses look more plausible than a lasting ceasefire; January peace talks are being discussed but are not yet scheduled.",
+      "assessment": "After the latest prisoner handovers, Moscow may continue to cooperate on narrow humanitarian arrangements while maintaining military pressure. Mutual allegations over the New Year pause make a longer ceasefire uncertain.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -1848,24 +1834,6 @@
         "Implementation disputes will determine whether holiday pauses lead to further maritime or humanitarian arrangements."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-31",
-          "reviewFrom": "2026-12-31",
-          "description": "The second day of prisoner handovers is scheduled.",
-          "source": {
-            "label": "AP on first-day prisoner handovers",
-            "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
-          }
-        },
-        {
-          "date": "2026-12-31",
-          "reviewFrom": "2026-12-31",
-          "description": "Russia and Ukraine have agreed to a New Year ceasefire through January 2.",
-          "source": {
-            "label": "Holiday ceasefires and prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
-          }
-        },
         {
           "date": "2027-01-06",
           "reviewFrom": "2027-01-06",
@@ -2443,19 +2411,27 @@
         {
           "label": "AP on first-day prisoner handovers",
           "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2026-12-30",
-      "materiallyUpdated": "2026-12-30",
+      "reviewed": "2027-01-01",
+      "materiallyUpdated": "2027-01-01",
       "validUntil": "2027-01-05",
-      "nextReview": "2026-12-31",
+      "nextReview": "2027-01-02",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "A near-term diplomatic breakthrough with Washington appears unlikely while Tehran maintains its stated conditions for talks. Reuters reporting on increased support for Kataib Hezbollah suggests Tehran is also resisting pressure on its regional allies, with Baghdad’s disarmament effort a key test.",
+      "assessment": "Tehran’s push for regional talks and Washington’s statement that no strike is imminent leave room for diplomacy. A concrete process remains uncertain while threats and differences over terms persist.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2954,6 +2930,10 @@
         {
           "label": "Reuters on Iranian support for Kataib Hezbollah",
           "url": "https://www.reuters.com/world/middle-east/iran-boosts-arms-cash-iraqi-militia-ally-facing-government-pressure-2026-12-29/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
         }
       ]
     },
@@ -3247,37 +3227,19 @@
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2026-12-31",
-      "materiallyUpdated": "2026-12-31",
+      "reviewed": "2027-01-01",
+      "materiallyUpdated": "2027-01-01",
       "validUntil": "2027-01-08",
-      "nextReview": "2027-01-01",
+      "nextReview": "2027-01-02",
       "horizon": "through the announced holiday pauses",
       "confidence": "low",
-      "assessment": "The first day of the prisoner exchange succeeded despite continuing attacks. Kyiv is likely to keep pressing for air-defence help and infrastructure repairs even if the remaining handovers and holiday pauses proceed.",
+      "assessment": "The latest exchange brought more prisoners home, but competing accusations over the New Year pause suggest that Kyiv will still need to prioritize civilian protection and infrastructure resilience.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
         "Further prisoner or shipping arrangements may advance without resolving territorial disputes."
       ],
       "upcomingEvents": [
-        {
-          "date": "2026-12-31",
-          "reviewFrom": "2026-12-31",
-          "description": "The second day of prisoner handovers is scheduled.",
-          "source": {
-            "label": "AP on first-day prisoner handovers",
-            "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
-          }
-        },
-        {
-          "date": "2026-12-31",
-          "reviewFrom": "2026-12-31",
-          "description": "A New Year ceasefire is scheduled to run through January 2.",
-          "source": {
-            "label": "Holiday ceasefires and prisoner exchange",
-            "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/"
-          }
-        },
         {
           "date": "2027-01-06",
           "reviewFrom": "2027-01-06",
@@ -3403,6 +3365,14 @@
         {
           "label": "AP on first-day prisoner handovers",
           "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
         }
       ]
     }

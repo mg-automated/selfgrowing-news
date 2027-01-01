@@ -6326,6 +6326,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "skipped",
+        "explanation": "The reported statements show diplomatic room but do not support a measurable near-term outcome with a clear change signal.",
+        "additionalLookups": 0
       }
     },
     {
@@ -6340,6 +6345,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "skipped",
+        "explanation": "The OSCE chair agreement is already confirmed and the available sources do not support a separate measurable expectation within the Outlook horizon.",
+        "additionalLookups": 0
       }
     }
   ]
