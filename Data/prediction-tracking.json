@@ -6313,6 +6313,34 @@
         "explanation": "The near-term watch item is a scheduled OSCE procedure and the available evidence does not support a separate measurable forecast within the Outlook horizon.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2027-01-01:creation:Iran.md",
+      "date": "2027-01-01",
+      "kind": "creation",
+      "topicFile": "Iran.md",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
+    },
+    {
+      "id": "2027-01-01:creation:European-Security.md",
+      "date": "2027-01-01",
+      "kind": "creation",
+      "topicFile": "European-Security.md",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
