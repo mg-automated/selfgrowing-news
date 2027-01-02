@@ -6364,6 +6364,11 @@
         "assessments": 2,
         "creations": 1,
         "additionalLookups": 3
+      },
+      "outcome": {
+        "status": "skipped",
+        "explanation": "The confirmed strikes and retaliation are already underway. The available reporting does not establish a clear threshold for a distinct escalation or a defensible time window for predicting one.",
+        "additionalLookups": 0
       }
     }
   ]

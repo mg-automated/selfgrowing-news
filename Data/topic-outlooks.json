@@ -83,16 +83,16 @@
     },
     "Swiss-Federal-Council.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2027-01-01",
-      "mentions": 40,
+      "lastSeen": "2027-01-02",
+      "mentions": 41,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
     },
     "United-States.md": {
       "firstSeen": "2026-10-03",
-      "lastSeen": "2027-01-01",
-      "mentions": 78,
+      "lastSeen": "2027-01-02",
+      "mentions": 79,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-03"
@@ -219,8 +219,8 @@
     },
     "Swiss-Health-Policy.md": {
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-21",
-      "mentions": 6,
+      "lastSeen": "2027-01-02",
+      "mentions": 7,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-30"
@@ -251,24 +251,24 @@
     },
     "China-Technology.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2027-01-01",
-      "mentions": 56,
+      "lastSeen": "2027-01-02",
+      "mentions": 57,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "China.md": {
       "firstSeen": "2026-09-22",
-      "lastSeen": "2027-01-01",
-      "mentions": 47,
+      "lastSeen": "2027-01-02",
+      "mentions": 48,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
     },
     "Israel.md": {
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-28",
-      "mentions": 37,
+      "lastSeen": "2027-01-02",
+      "mentions": 38,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -283,8 +283,8 @@
     },
     "Semiconductors.md": {
       "firstSeen": "2026-09-18",
-      "lastSeen": "2027-01-01",
-      "mentions": 68,
+      "lastSeen": "2027-01-02",
+      "mentions": 69,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-09-28"
@@ -371,16 +371,16 @@
     },
     "European-Union.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-23",
-      "mentions": 48,
+      "lastSeen": "2027-01-02",
+      "mentions": 49,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
     },
     "Vatican.md": {
       "firstSeen": "2026-10-11",
-      "lastSeen": "2026-12-31",
-      "mentions": 3,
+      "lastSeen": "2027-01-02",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-11"
@@ -443,8 +443,8 @@
     },
     "United-Kingdom.md": {
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-15",
-      "mentions": 11,
+      "lastSeen": "2027-01-02",
+      "mentions": 12,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-10-25"
@@ -603,8 +603,8 @@
     },
     "Swiss-Judiciary.md": {
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-25",
-      "mentions": 3,
+      "lastSeen": "2027-01-02",
+      "mentions": 4,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-09"
@@ -715,8 +715,8 @@
     },
     "Cuba.md": {
       "firstSeen": "2026-09-27",
-      "lastSeen": "2027-01-01",
-      "mentions": 5,
+      "lastSeen": "2027-01-02",
+      "mentions": 6,
       "attempts": 0,
       "lastAttempt": null,
       "eligibleAfter": "2026-12-29"
@@ -1820,13 +1820,13 @@
     "Russia.md": {
       "topic": "Topics/Russia.md",
       "volatility": "high",
-      "reviewed": "2027-01-01",
-      "materiallyUpdated": "2027-01-01",
+      "reviewed": "2027-01-02",
+      "materiallyUpdated": "2027-01-02",
       "validUntil": "2027-01-08",
-      "nextReview": "2027-01-02",
+      "nextReview": "2027-01-03",
       "horizon": "through the announced holiday pauses",
       "confidence": "medium",
-      "assessment": "After the latest prisoner handovers, Moscow may continue to cooperate on narrow humanitarian arrangements while maintaining military pressure. Mutual allegations over the New Year pause make a longer ceasefire uncertain.",
+      "assessment": "Reported casualties during the New Year pause make observance of the next holiday ceasefire uncertain. Moscow may continue limited humanitarian cooperation while keeping military pressure on Ukraine.",
       "likelyDevelopments": [
         "Russian forces will continue pressure on Ukrainian cities, energy and logistics outside scheduled ceasefire windows.",
         "Moscow and Kyiv will trade accusations over any violations of the December 24–25 pause.",
@@ -2419,19 +2419,23 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53"
         }
       ]
     },
     "Iran.md": {
       "topic": "Topics/Iran.md",
       "volatility": "high",
-      "reviewed": "2027-01-01",
-      "materiallyUpdated": "2027-01-01",
+      "reviewed": "2027-01-02",
+      "materiallyUpdated": "2027-01-02",
       "validUntil": "2027-01-05",
-      "nextReview": "2027-01-02",
+      "nextReview": "2027-01-03",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Tehran’s push for regional talks and Washington’s statement that no strike is imminent leave room for diplomacy. A concrete process remains uncertain while threats and differences over terms persist.",
+      "assessment": "Renewed US and Israeli strikes and Iranian retaliation make further escalation more likely than an immediate return to talks. The scope and duration of the fighting remain uncertain.",
       "likelyDevelopments": [
         "Iran-aligned groups will continue attacks or threats against shipping, ports and energy infrastructure across the region.",
         "The United States and regional governments will reinforce maritime and energy security while maintaining pressure on Tehran.",
@@ -2934,19 +2938,27 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
         }
       ]
     },
     "Strait-of-Hormuz.md": {
       "topic": "Topics/Strait-of-Hormuz.md",
       "volatility": "high",
-      "reviewed": "2026-12-28",
-      "materiallyUpdated": "2026-12-28",
+      "reviewed": "2027-01-02",
+      "materiallyUpdated": "2027-01-02",
       "validUntil": "2027-01-04",
-      "nextReview": "2026-12-29",
+      "nextReview": "2027-01-03",
       "horizon": "the next week",
       "confidence": "low",
-      "assessment": "Shipping is likely to remain exposed to disruption. A reported US proposal for direct talks offers a possible channel, but Tehran has not responded and continues to tie changes in transit restrictions to broader conditions.",
+      "assessment": "Renewed fighting around Iran raises the risk of further disruption to Gulf shipping. The risk is likely to remain elevated while strikes and retaliation continue, but the available reports do not establish the extent of disruption to traffic.",
       "likelyDevelopments": [
         "Commercial traffic will continue selectively at high insurance and charter costs, using escorts, controlled routes and ship-to-ship transfers.",
         "Regional navies and port authorities will increase surveillance and protective measures around tanker routes.",
@@ -3221,19 +3233,27 @@
         {
           "label": "Reported US overture and Iranian conditions",
           "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
         }
       ]
     },
     "Ukraine.md": {
       "topic": "Topics/Ukraine.md",
       "volatility": "high",
-      "reviewed": "2027-01-01",
-      "materiallyUpdated": "2027-01-01",
+      "reviewed": "2027-01-02",
+      "materiallyUpdated": "2027-01-02",
       "validUntil": "2027-01-08",
-      "nextReview": "2027-01-02",
+      "nextReview": "2027-01-03",
       "horizon": "through the announced holiday pauses",
       "confidence": "low",
-      "assessment": "The latest exchange brought more prisoners home, but competing accusations over the New Year pause suggest that Kyiv will still need to prioritize civilian protection and infrastructure resilience.",
+      "assessment": "Ukraine is likely to continue prioritizing civilian protection and repairs after reporting lethal strikes during the New Year pause. The planned Orthodox Christmas ceasefire offers another limited opening, with compliance uncertain.",
       "likelyDevelopments": [
         "Ukraine will use new European financing and guaranteed gas imports to support winter energy resilience.",
         "Air-defence replenishment and repairs to power, water and residential infrastructure will remain urgent priorities.",
@@ -3373,6 +3393,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53"
         }
       ]
     }
