@@ -6351,6 +6351,20 @@
         "explanation": "The OSCE chair agreement is already confirmed and the available sources do not support a separate measurable expectation within the Outlook horizon.",
         "additionalLookups": 0
       }
+    },
+    {
+      "id": "2027-01-02:creation:Iran.md",
+      "date": "2027-01-02",
+      "kind": "creation",
+      "topicFile": "Iran.md",
+      "lookupLimit": 0,
+      "budget": {
+        "assessmentAttempts": 2,
+        "creationAttempts": 2,
+        "assessments": 2,
+        "creations": 1,
+        "additionalLookups": 3
+      }
     }
   ]
 }
